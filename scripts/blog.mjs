@@ -196,8 +196,8 @@ function articulo(p, todos) {
   const url = `${DOMINIO}/blog/${p.slug}`;
   const ld = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.titulo, description: p.descripcion,
     datePublished: p.fecha, dateModified: p.actualizado || p.fecha, inLanguage: 'es-ES', mainEntityOfPage: url,
-    author: { '@type': 'Organization', name: 'Mrs. Pink Agency', url: DOMINIO },
-    publisher: { '@type': 'Organization', name: 'Mrs. Pink Agency', url: DOMINIO } };
+    author: { '@type': 'Person', name: 'Alba', jobTitle: 'Fundadora de Mrs. Pink Agency', url: `${DOMINIO}/sobre-mi`, worksFor: { '@id': `${DOMINIO}/#agencia` } },
+    publisher: { '@type': 'Organization', '@id': `${DOMINIO}/#agencia`, name: 'Mrs. Pink Agency', url: DOMINIO } };
   const og = p.imagen ? (fs.existsSync(path.join(RAIZ, p.imagen.replace(/\.webp$/, '.jpg'))) ? p.imagen.replace(/\.webp$/, '.jpg') : p.imagen) : '';
   if (og) ld.image = DOMINIO + og;
   const extra = `<meta property="og:image" content="${DOMINIO}${og || '/img/og-es.jpg'}">\n<meta name="twitter:card" content="summary_large_image">\n` + `<meta property="article:published_time" content="${p.fecha}">\n<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`;
@@ -263,6 +263,7 @@ function sitemap(posts) {
   const paginas = [
     ['/', 'es'], ['/servicios'], ['/sobre-mi'], ['/contacto'], ['/el-desayuno'], ['/blog'],
     ['/en'], ['/en/services'], ['/en/about'], ['/en/contact'], ['/en/breakfast'],
+    ['/agencia-marketing-infoproductores'], ['/agencia-marketing-hoteles'], ['/agencia-marketing-ecommerce'], ['/agencia-marketing-clinicas'], ['/agencia-marketing-restaurantes'], ['/agencia-marketing-despachos'], ['/agencia-marketing-academias'],
   ];
   const urls = paginas.map(([u]) => `  <url><loc>${DOMINIO}${u === '/' ? '/' : u}</loc></url>`)
     .concat(posts.map((p) => `  <url><loc>${DOMINIO}/blog/${p.slug}</loc><lastmod>${p.actualizado || p.fecha}</lastmod></url>`));

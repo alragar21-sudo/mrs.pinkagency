@@ -219,3 +219,12 @@ a{color:inherit}a:hover{color:var(--granate)}
   .moviles::-webkit-scrollbar{display:none}
   .movil{flex:0 0 72%;scroll-snap-align:center}
 }
+
+/* Preguntas frecuentes con <details> (páginas por sector) */
+.faq details{border-bottom:1px solid var(--linea)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:24px 0;font-size:19px;font-weight:500;color:var(--cacao)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:32px;height:32px;border-radius:999px;display:grid;place-items:center;font-size:18px;color:var(--cacao)}
+.faq details[open] summary::after{content:"\2212";background:var(--acento)}
+.faq summary:focus-visible{outline:2px solid var(--granate);outline-offset:3px}
+.faq details p{margin:0 0 24px;max-width:600px;font-size:16px;line-height:1.65;color:var(--cacao-suave)}
