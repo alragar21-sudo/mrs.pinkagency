@@ -8,7 +8,7 @@ La tarea programada coge el **primer tema sin marcar**, escribe el artículo y l
 - [x] Por qué tu landing no convierte: 7 fallos que vemos cada semana · 2026-11-23
 - [x] Coste por lead vs. coste por cliente: el número que de verdad importa · 2026-11-25
 - [x] Automatizar el seguimiento de clientes sin perder el trato cercano · 2026-11-27
-- [ ] Meta Ads o Google Ads: cuál elegir según tu negocio
+- [x] Meta Ads o Google Ads: cuál elegir según tu negocio · 2026-11-30
 - [ ] Qué es un funnel de captación, explicado con un ejemplo real
 - [ ] Software de gestión de clientes a medida o herramienta estándar: cómo decidir
 - [ ] Cuánto invertir en publicidad online al empezar
