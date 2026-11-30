@@ -4,6 +4,8 @@ descripcion: Automatizar el seguimiento no significa sonar a robot. Qué mensaje
 fecha: 2026-11-27
 categoria: Clientes
 mano: cercano
+imagen: /img/blog/automatizar-seguimiento-clientes.webp
+imagen_alt: Timbre de mostrador, sobre de agradecimiento, móvil con un chat y café sobre terciopelo granate
 ---
 Te escribe alguien interesado un martes por la tarde. Estás con otro cliente, lo dejas para luego y, cuando te acuerdas, han pasado tres días. Le escribes. Ya ha contratado a otra persona.
 

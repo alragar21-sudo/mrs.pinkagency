@@ -4,6 +4,8 @@ descripcion: Meta Ads o Google Ads: en qué se diferencian, qué negocio encaja 
 fecha: 2026-11-30
 categoria: Publicidad
 mano: elegir
+imagen: /img/blog/meta-ads-o-google-ads.webp
+imagen_alt: Móvil con pantalla rosa, lupa de latón, brújula y café sobre terciopelo granate
 ---
 Es una de las preguntas que más nos hacen en El Desayuno: «¿Dónde me anuncio, en Instagram o en Google?». Y casi siempre llega después de haber probado un poco de cada uno, sin tener claro qué ha funcionado.
 
