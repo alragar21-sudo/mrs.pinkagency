@@ -8,6 +8,7 @@ La tarea programada coge el **primer tema sin marcar**, escribe el artículo y l
 - Ejemplos, problemas y vocabulario de ese sector (ocupación y reservas directas, carrito abandonado, lanzamientos y webinars, citas y ausencias…). Sin nombres de clientes ni cifras inventadas presentadas como reales.
 - Cierre a El Desayuno con el ángulo del sector. Enlaza el artículo general relacionado si ya existe.
 - Se alternan con los temas generales: más o menos uno de sector y uno general.
+- Los temas «Agencia de marketing para …» van a quien busca una agencia especializada en su nicho: qué necesita ese negocio, qué debe hacer una agencia por él, qué preguntar antes de contratar y cómo trabaja Mrs. Pink Agency con ese tipo de negocio (El Plan, El Golpe, Los Diamantes). Palabra clave «agencia de marketing para <nicho>» en el título, la descripción y el primer párrafo.
 
 
 - [x] Cómo saber qué anuncio te trae clientes (y cuál solo gasta) · 2026-11-17
@@ -18,13 +19,13 @@ La tarea programada coge el **primer tema sin marcar**, escribe el artículo y l
 - [x] Automatizar el seguimiento de clientes sin perder el trato cercano · 2026-11-27
 - [x] Meta Ads o Google Ads: cuál elegir según tu negocio · 2026-11-30
 - [ ] Qué es un funnel de captación, explicado con un ejemplo real
-- [ ] Marketing para infoproductores: cómo vender un curso sin depender de un lanzamiento cada mes *[Sector: Infoproductores]*
+- [ ] Agencia de marketing para infoproductores: qué debe hacer por ti (y qué no) *[Sector: Infoproductores]*
 - [ ] Cuánto invertir en publicidad online al empezar
-- [ ] Reservas directas para hoteles: cómo depender menos de Booking *[Sector: Hoteles]*
+- [ ] Agencia de marketing para hoteles: cómo elegir una que te traiga reservas directas *[Sector: Hoteles]*
 - [ ] Software de gestión de clientes a medida o herramienta estándar: cómo decidir
-- [ ] Carrito abandonado en tu ecommerce: qué hacer para recuperar esas ventas *[Sector: Ecommerce]*
+- [ ] Agencia de marketing para ecommerce: qué pedirle para vender más, no solo tener más visitas *[Sector: Ecommerce]*
 - [ ] Creatividades que funcionan en anuncios: lo que hemos aprendido
-- [ ] Clínicas y centros de estética: cómo llenar la agenda sin vivir de ofertas *[Sector: Clínicas y estética]*
+- [ ] Agencia de marketing para clínicas y centros de estética: llenar la agenda sin vivir de ofertas *[Sector: Clínicas y estética]*
 - [ ] Cómo responder a tiempo a todos tus clientes sin vivir pegada al móvil
 - [ ] Webinar, reto o lanzamiento: qué funnel le conviene a tu infoproducto *[Sector: Infoproductores]*
 - [ ] Auditoría de marketing: qué revisar antes de gastar un euro más
@@ -32,16 +33,19 @@ La tarea programada coge el **primer tema sin marcar**, escribe el artículo y l
 - [ ] Recordatorios automáticos de citas: menos ausencias, más ventas
 - [ ] Asistente de WhatsApp con IA para hoteles y alojamientos: reservas y dudas a cualquier hora *[Sector: Hoteles]*
 - [ ] SEO para negocios de servicios: lo básico que sí mueve la aguja
-- [ ] Marketing para restaurantes: cómo llenar entre semana *[Sector: Restauración]*
+- [ ] Agencia de marketing para restaurantes: cómo llenar entre semana *[Sector: Restauración]*
 - [ ] Cómo montar un cuadro de mando que entiendas en dos minutos
-- [ ] Captar clientes para un despacho profesional sin parecer un anuncio *[Sector: Despachos]*
+- [ ] Agencia de marketing para despachos profesionales: captar clientes sin parecer un anuncio *[Sector: Despachos]*
 - [ ] Marketing para marca personal: plan, contenido y anuncios
 - [ ] Email marketing para ecommerce: los 5 correos automáticos que más venden *[Sector: Ecommerce]*
 - [ ] Recompra: cómo hacer que tus clientes vuelvan sin perseguirlos
-- [ ] Academias y formación: cómo conseguir alumnos todo el año, no solo en septiembre *[Sector: Formación]*
+- [ ] Agencia de marketing para academias: alumnos todo el año, no solo en septiembre *[Sector: Formación]*
 - [ ] Errores al lanzar un producto nuevo (y cómo evitarlos)
 - [ ] Temporada baja en hoteles: campañas para llenar cuando nadie viaja *[Sector: Hoteles]*
 - [ ] IA en marketing: qué usar de verdad y qué es humo
 - [ ] Comunidad y recompra para infoproductores: vender el segundo producto a quien ya te compró *[Sector: Infoproductores]*
 - [ ] Ficha de producto que vende: fotos, textos y confianza para tu tienda online *[Sector: Ecommerce]*
 - [ ] Reseñas en Google para clínicas, restaurantes y hoteles: cómo conseguir más (y responder bien) *[Sector: Clínicas y estética]*
+- [ ] Reservas directas para hoteles: cómo depender menos de Booking *[Sector: Hoteles]*
+- [ ] Carrito abandonado en tu ecommerce: qué hacer para recuperar esas ventas *[Sector: Ecommerce]*
+- [ ] Marketing para infoproductores: cómo vender un curso sin depender de un lanzamiento cada mes *[Sector: Infoproductores]*
