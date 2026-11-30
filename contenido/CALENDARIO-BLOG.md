@@ -2,6 +2,14 @@
 
 La tarea programada coge el **primer tema sin marcar**, escribe el artículo y lo marca con [x] y la fecha. Se pueden añadir, quitar o reordenar temas cuando se quiera. Si la lista se acaba, se proponen temas nuevos siguiendo las mismas líneas (servicios de la agencia, problemas del cliente con sus palabras).
 
+**Sectores (pedido por Alba el 30 nov 2026):** el blog también tiene que atraer a distintos tipos de negocio. Los temas marcados con *[Sector: …]* van dirigidos a ese tipo de negocio:
+- Título con el sector dentro (para que lo busque quien tiene ese negocio), p. ej. «… para hoteles».
+- `categoria` = el sector (Infoproductores, Hoteles, Ecommerce, Clínicas y estética, Restauración, Despachos, Formación).
+- Ejemplos, problemas y vocabulario de ese sector (ocupación y reservas directas, carrito abandonado, lanzamientos y webinars, citas y ausencias…). Sin nombres de clientes ni cifras inventadas presentadas como reales.
+- Cierre a El Desayuno con el ángulo del sector. Enlaza el artículo general relacionado si ya existe.
+- Se alternan con los temas generales: más o menos uno de sector y uno general.
+
+
 - [x] Cómo saber qué anuncio te trae clientes (y cuál solo gasta) · 2026-11-17
 - [x] Qué es un asistente de WhatsApp con IA y cuándo le compensa a un negocio · 2026-11-18
 - [x] Plan de marketing para una pyme: qué tiene que tener (y qué sobra) · 2026-11-20
@@ -10,15 +18,30 @@ La tarea programada coge el **primer tema sin marcar**, escribe el artículo y l
 - [x] Automatizar el seguimiento de clientes sin perder el trato cercano · 2026-11-27
 - [x] Meta Ads o Google Ads: cuál elegir según tu negocio · 2026-11-30
 - [ ] Qué es un funnel de captación, explicado con un ejemplo real
-- [ ] Software de gestión de clientes a medida o herramienta estándar: cómo decidir
+- [ ] Marketing para infoproductores: cómo vender un curso sin depender de un lanzamiento cada mes *[Sector: Infoproductores]*
 - [ ] Cuánto invertir en publicidad online al empezar
+- [ ] Reservas directas para hoteles: cómo depender menos de Booking *[Sector: Hoteles]*
+- [ ] Software de gestión de clientes a medida o herramienta estándar: cómo decidir
+- [ ] Carrito abandonado en tu ecommerce: qué hacer para recuperar esas ventas *[Sector: Ecommerce]*
 - [ ] Creatividades que funcionan en anuncios: lo que hemos aprendido
+- [ ] Clínicas y centros de estética: cómo llenar la agenda sin vivir de ofertas *[Sector: Clínicas y estética]*
 - [ ] Cómo responder a tiempo a todos tus clientes sin vivir pegada al móvil
+- [ ] Webinar, reto o lanzamiento: qué funnel le conviene a tu infoproducto *[Sector: Infoproductores]*
 - [ ] Auditoría de marketing: qué revisar antes de gastar un euro más
+- [ ] Publicidad en Meta para ecommerce: campañas que venden y campañas que solo gastan *[Sector: Ecommerce]*
 - [ ] Recordatorios automáticos de citas: menos ausencias, más ventas
+- [ ] Asistente de WhatsApp con IA para hoteles y alojamientos: reservas y dudas a cualquier hora *[Sector: Hoteles]*
 - [ ] SEO para negocios de servicios: lo básico que sí mueve la aguja
+- [ ] Marketing para restaurantes: cómo llenar entre semana *[Sector: Restauración]*
 - [ ] Cómo montar un cuadro de mando que entiendas en dos minutos
+- [ ] Captar clientes para un despacho profesional sin parecer un anuncio *[Sector: Despachos]*
 - [ ] Marketing para marca personal: plan, contenido y anuncios
+- [ ] Email marketing para ecommerce: los 5 correos automáticos que más venden *[Sector: Ecommerce]*
 - [ ] Recompra: cómo hacer que tus clientes vuelvan sin perseguirlos
+- [ ] Academias y formación: cómo conseguir alumnos todo el año, no solo en septiembre *[Sector: Formación]*
 - [ ] Errores al lanzar un producto nuevo (y cómo evitarlos)
+- [ ] Temporada baja en hoteles: campañas para llenar cuando nadie viaja *[Sector: Hoteles]*
 - [ ] IA en marketing: qué usar de verdad y qué es humo
+- [ ] Comunidad y recompra para infoproductores: vender el segundo producto a quien ya te compró *[Sector: Infoproductores]*
+- [ ] Ficha de producto que vende: fotos, textos y confianza para tu tienda online *[Sector: Ecommerce]*
+- [ ] Reseñas en Google para clínicas, restaurantes y hoteles: cómo conseguir más (y responder bien) *[Sector: Clínicas y estética]*
