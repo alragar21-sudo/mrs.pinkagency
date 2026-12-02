@@ -52,7 +52,7 @@ Series parecidas a portadas anteriores (mejor no repetir motivo pronto): `ticket
 | rodaje-4.jpg | vertical 4:5 | Rodaje de anuncio: móvil en trípode, aro de luz y portátil con creatividades | creatividades, anuncios, contenido, vídeo, producción | NO USAR (caras) |
 | embudo-1.jpg | vertical 4:5 | Pared de estrategia con un embudo dibujado, calendario de pósits rosas y anuncios impresos | funnel, embudo, captación, calendario, estrategia | libre |
 | embudo-2.jpg | vertical 4:5 | Pared de estrategia con un embudo dibujado, calendario de pósits rosas y anuncios impresos | funnel, embudo, captación, calendario, estrategia | libre |
-| embudo-3.jpg | vertical 4:5 | Pared de estrategia con un embudo dibujado, calendario de pósits rosas y anuncios impresos | funnel, embudo, captación, calendario, estrategia | libre |
+| embudo-3.jpg | vertical 4:5 | Pared de estrategia con un embudo dibujado, calendario de pósits rosas y anuncios impresos | funnel, embudo, captación, calendario, estrategia | usada: que-es-un-funnel-de-captacion |
 | embudo-4.jpg | vertical 4:5 | Pared de estrategia con un embudo dibujado, calendario de pósits rosas y anuncios impresos | funnel, embudo, captación, calendario, estrategia | libre |
 | panel-1.jpg | vertical 4:5 | Portátil con panel de anuncios, móvil con Instagram, informes y café sobre mesa granate | anuncios, métricas, cuadro de mando, informes, publicidad | libre |
 | panel-2.jpg | vertical 4:5 | Portátil con panel de anuncios, móvil con Instagram, informes y café sobre mesa granate | anuncios, métricas, cuadro de mando, informes, publicidad | libre |

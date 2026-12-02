@@ -18,7 +18,7 @@ La tarea programada coge el **primer tema sin marcar**, escribe el artículo y l
 - [x] Coste por lead vs. coste por cliente: el número que de verdad importa · 2026-11-25
 - [x] Automatizar el seguimiento de clientes sin perder el trato cercano · 2026-11-27
 - [x] Meta Ads o Google Ads: cuál elegir según tu negocio · 2026-11-30
-- [ ] Qué es un funnel de captación, explicado con un ejemplo real
+- [x] Qué es un funnel de captación, explicado con un ejemplo · 2026-12-02
 - [ ] Agencia de marketing para infoproductores: qué debe hacer por ti (y qué no) *[Sector: Infoproductores]*
 - [ ] Cuánto invertir en publicidad online al empezar
 - [ ] Agencia de marketing para hoteles: cómo elegir una que te traiga reservas directas *[Sector: Hoteles]*
