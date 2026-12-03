@@ -264,6 +264,7 @@ function sitemap(posts) {
     ['/', 'es'], ['/servicios'], ['/sobre-mi'], ['/contacto'], ['/el-desayuno'], ['/blog'],
     ['/en'], ['/en/services'], ['/en/about'], ['/en/contact'], ['/en/breakfast'],
     ['/agencia-marketing-infoproductores'], ['/agencia-marketing-hoteles'], ['/agencia-marketing-ecommerce'], ['/agencia-marketing-clinicas'], ['/agencia-marketing-restaurantes'], ['/agencia-marketing-despachos'], ['/agencia-marketing-academias'],
+    ['/agencia-meta-ads'], ['/agencia-google-ads'], ['/agencia-seo'], ['/agencia-linkedin-ads'], ['/diseno-de-landing-pages'], ['/chatbot-whatsapp-ia'], ['/automatizacion-de-marketing'], ['/funnel-de-ventas'], ['/estrategia-marketing-digital'], ['/software-gestion-clientes'],
   ];
   const urls = paginas.map(([u]) => `  <url><loc>${DOMINIO}${u === '/' ? '/' : u}</loc></url>`)
     .concat(posts.map((p) => `  <url><loc>${DOMINIO}/blog/${p.slug}</loc><lastmod>${p.actualizado || p.fecha}</lastmod></url>`));
