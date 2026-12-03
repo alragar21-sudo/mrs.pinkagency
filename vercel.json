@@ -28,5 +28,16 @@
       "destination": "/el-desayuno",
       "permanent": true
     }
+  ],
+  "headers": [
+    {
+      "source": "/rrss/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
   ]
 }
