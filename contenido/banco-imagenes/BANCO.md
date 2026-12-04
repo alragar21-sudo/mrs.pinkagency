@@ -55,7 +55,7 @@ Series parecidas a portadas anteriores (mejor no repetir motivo pronto): `ticket
 | embudo-3.jpg | vertical 4:5 | Pared de estrategia con un embudo dibujado, calendario de pósits rosas y anuncios impresos | funnel, embudo, captación, calendario, estrategia | usada: que-es-un-funnel-de-captacion |
 | embudo-4.jpg | vertical 4:5 | Pared de estrategia con un embudo dibujado, calendario de pósits rosas y anuncios impresos | funnel, embudo, captación, calendario, estrategia | libre |
 | panel-1.jpg | vertical 4:5 | Portátil con panel de anuncios, móvil con Instagram, informes y café sobre mesa granate | anuncios, métricas, cuadro de mando, informes, publicidad | libre |
-| panel-2.jpg | vertical 4:5 | Portátil con panel de anuncios, móvil con Instagram, informes y café sobre mesa granate | anuncios, métricas, cuadro de mando, informes, publicidad | libre |
+| panel-2.jpg | vertical 4:5 | Portátil con panel de anuncios, móvil con Instagram, informes y café sobre mesa granate | anuncios, métricas, cuadro de mando, informes, publicidad | usada: agencia-marketing-infoproductores |
 | panel-3.jpg | vertical 4:5 | Portátil con panel de anuncios, móvil con Instagram, informes y café sobre mesa granate | anuncios, métricas, cuadro de mando, informes, publicidad | libre |
 | panel-4.jpg | vertical 4:5 | Portátil con panel de anuncios, móvil con Instagram, informes y café sobre mesa granate | anuncios, métricas, cuadro de mando, informes, publicidad | libre |
 | muestras-1.jpg | vertical 4:5 | Abanico de muestras de color rosa y granate, lata de pintura, pincel y pétalo sobre terciopelo | marca, color, identidad, diseño, detalles | libre |
