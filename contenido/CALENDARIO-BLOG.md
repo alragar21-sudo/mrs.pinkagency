@@ -20,7 +20,7 @@ La tarea programada coge el **primer tema sin marcar**, escribe el artículo y l
 - [x] Meta Ads o Google Ads: cuál elegir según tu negocio · 2026-11-30
 - [x] Qué es un funnel de captación, explicado con un ejemplo · 2026-12-02
 - [x] Agencia de marketing para infoproductores: qué debe hacer por ti (y qué no) *[Sector: Infoproductores]* · 2026-12-04
-- [ ] Cuánto invertir en publicidad online al empezar
+- [x] Cuánto invertir en publicidad online al empezar · 2026-12-07
 - [ ] Agencia de marketing para hoteles: cómo elegir una que te traiga reservas directas *[Sector: Hoteles]*
 - [ ] Software de gestión de clientes a medida o herramienta estándar: cómo decidir
 - [ ] Agencia de marketing para ecommerce: qué pedirle para vender más, no solo tener más visitas *[Sector: Ecommerce]*

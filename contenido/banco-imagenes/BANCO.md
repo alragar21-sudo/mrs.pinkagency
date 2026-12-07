@@ -24,7 +24,7 @@ Series parecidas a portadas anteriores (mejor no repetir motivo pronto): `ticket
 | seguimiento-4.jpg | horizontal 16:9 | Timbre de mostrador, sobre de agradecimiento, móvil con chat y café sobre terciopelo granate | clientes, seguimiento, atención, mensajes, agradecer | libre |
 | cuentas-1.jpg | horizontal 16:9 | Calculadora, tickets con cifras marcadas en rosa, monedero de latón y café sobre terciopelo granate | dinero, presupuesto, coste, ROI, inversión, números | libre |
 | cuentas-2.jpg | horizontal 16:9 | Calculadora, tickets con cifras marcadas en rosa, monedero de latón y café sobre terciopelo granate | dinero, presupuesto, coste, ROI, inversión, números | usada: coste-por-lead-vs-coste-por-cliente |
-| cuentas-3.jpg | horizontal 16:9 | Calculadora, tickets con cifras marcadas en rosa, monedero de latón y café sobre terciopelo granate | dinero, presupuesto, coste, ROI, inversión, números | libre |
+| cuentas-3.jpg | horizontal 16:9 | Calculadora, tickets con cifras marcadas en rosa, monedero de latón y café sobre terciopelo granate | dinero, presupuesto, coste, ROI, inversión, números | usada: cuanto-invertir-en-publicidad-online |
 | cuentas-4.jpg | horizontal 16:9 | Calculadora, tickets con cifras marcadas en rosa, monedero de latón y café sobre terciopelo granate | dinero, presupuesto, coste, ROI, inversión, números | libre |
 | whatsapp-1.jpg | horizontal 16:9 | Móvil con un chat de WhatsApp, libreta rosa, café y campanilla de latón sobre terciopelo granate | WhatsApp, IA, asistente, responder, mensajes, citas | libre |
 | whatsapp-2.jpg | horizontal 16:9 | Móvil con un chat de WhatsApp, libreta rosa, café y campanilla de latón sobre terciopelo granate | WhatsApp, IA, asistente, responder, mensajes, citas | libre |
