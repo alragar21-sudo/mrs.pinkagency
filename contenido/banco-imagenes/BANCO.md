@@ -65,7 +65,7 @@ Series parecidas a portadas anteriores (mejor no repetir motivo pronto): `ticket
 | desayuno-dos-1.jpg | horizontal 16:9 | Desayuno para dos: dos cafés, cruasán, nota manuscrita y portátil sobre terciopelo granate | El Desayuno, conversación, reunión, cercanía, plan | libre |
 | desayuno-dos-2.jpg | horizontal 16:9 | Desayuno para dos: dos cafés, cruasán, nota manuscrita y portátil sobre terciopelo granate | El Desayuno, conversación, reunión, cercanía, plan | libre |
 | desayuno-dos-3.jpg | horizontal 16:9 | Desayuno para dos: dos cafés, cruasán, nota manuscrita y portátil sobre terciopelo granate | El Desayuno, conversación, reunión, cercanía, plan | libre |
-| desayuno-dos-4.jpg | horizontal 16:9 | Desayuno para dos: dos cafés, cruasán, nota manuscrita y portátil sobre terciopelo granate | El Desayuno, conversación, reunión, cercanía, plan | libre |
+| desayuno-dos-4.jpg | horizontal 16:9 | Desayuno para dos: dos cafés, cruasán, nota manuscrita y portátil sobre terciopelo granate | El Desayuno, conversación, reunión, cercanía, plan | usada: agencia-marketing-hoteles |
 | manos-cafe-1.jpg | vertical 4:5 | Manos con uñas rosas sosteniendo un café sobre un cuaderno abierto, con pluma (salen manos) | reflexión, planificar, escribir, marca personal | libre |
 | manos-cafe-2.jpg | vertical 4:5 | Manos con uñas rosas sosteniendo un café sobre un cuaderno abierto, con pluma (salen manos) | reflexión, planificar, escribir, marca personal | libre |
 | manos-cafe-3.jpg | vertical 4:5 | Manos con uñas rosas sosteniendo un café sobre un cuaderno abierto, con pluma (salen manos) | reflexión, planificar, escribir, marca personal | libre |

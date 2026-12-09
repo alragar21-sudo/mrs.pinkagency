@@ -21,7 +21,7 @@ La tarea programada coge el **primer tema sin marcar**, escribe el artículo y l
 - [x] Qué es un funnel de captación, explicado con un ejemplo · 2026-12-02
 - [x] Agencia de marketing para infoproductores: qué debe hacer por ti (y qué no) *[Sector: Infoproductores]* · 2026-12-04
 - [x] Cuánto invertir en publicidad online al empezar · 2026-12-07
-- [ ] Agencia de marketing para hoteles: cómo elegir una que te traiga reservas directas *[Sector: Hoteles]*
+- [x] Agencia de marketing para hoteles: cómo elegir una que te traiga reservas directas *[Sector: Hoteles]* · 2026-12-09
 - [ ] Software de gestión de clientes a medida o herramienta estándar: cómo decidir
 - [ ] Agencia de marketing para ecommerce: qué pedirle para vender más, no solo tener más visitas *[Sector: Ecommerce]*
 - [ ] Creatividades que funcionan en anuncios: lo que hemos aprendido
