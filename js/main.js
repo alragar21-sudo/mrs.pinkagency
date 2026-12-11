@@ -1,6 +1,17 @@
 // Mrs. Pink Agency · comportamiento de la web
 // 1) Formularios  2) Carrusel de proyectos (auto + arrastrar)  3) Menú móvil  4) WhatsApp
 
+/* ---------- 0) Copias antiguas guardadas en el navegador ---------- */
+// Si un móvil enseña una versión vieja de la página (anterior a nov 2026, sin /css/fuentes.css),
+// la recargamos una vez saltándonos la caché para que vea la web actual.
+(function () {
+  if (document.querySelector('link[href$="/css/fuentes.css"]')) return;
+  try { if (sessionStorage.getItem('mp-recarga')) return; sessionStorage.setItem('mp-recarga', '1'); } catch (e) {}
+  var u = new URL(location.href);
+  u.searchParams.set('v', Date.now());
+  location.replace(u.toString());
+})();
+
 /* ---------- 1) Formularios ---------- */
 // Envían a /api/lead, que manda el aviso por email (Resend).
 // Los mensajes salen en el idioma de la página (<html lang="es|en">).
