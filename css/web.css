@@ -236,11 +236,36 @@ a{color:inherit}a:hover{color:var(--granate)}
 #detalle li a:hover .t-s,#sectores li a:hover .t-s{color:var(--granate)}
 #detalle li a:hover .enlace,#sectores li a:hover .enlace{text-decoration-thickness:2px}
 
+/* Móvil: márgenes verticales de los bloques más compactos (los paddings vienen en línea del lienzo) */
+@media (max-width:860px){
+  [style*="padding-top:136px"],
+  [style*="padding-top:128px"],
+  [style*="padding-top:120px"],
+  [style*="padding-top:112px"],
+  [style*="padding-top:104px"],
+  [style*="padding-top:96px"],
+  [style*="padding-top:88px"],
+  [style*="padding-top:72px"]{padding-top:64px!important}
+  [style*="padding-bottom:136px"],
+  [style*="padding-bottom:128px"],
+  [style*="padding-bottom:120px"],
+  [style*="padding-bottom:112px"],
+  [style*="padding-bottom:104px"],
+  [style*="padding-bottom:96px"],
+  [style*="padding-bottom:88px"],
+  [style*="padding-bottom:72px"]{padding-bottom:64px!important}
+  [style*="padding:120px 0"],[style*="padding:128px 0"],[style*="padding:136px 0"]{padding-top:64px!important;padding-bottom:64px!important}
+  footer[style*="padding:88px 0 40px"]{padding-top:56px!important;padding-bottom:32px!important}
+  [style*="margin-top:80px"]{margin-top:48px!important}
+  [style*="margin-top:72px"],[style*="margin-top:64px"]{margin-top:40px!important}
+  [style*="margin:56px 0 0"]{margin-top:36px!important}
+}
+
 /* Cuentas dirigidas: en móvil, lista fija justo debajo del banner (sin carrusel) */
 .solo-movil{display:none}
 @media (max-width:860px){
   .solo-movil{display:block}
-  .marcas-fijas{padding:0 0 56px;margin-top:-56px}
+  .marcas-fijas{padding:0 0 48px;margin-top:-32px}
   .marcas-fijas .wrap>p{border-top:1px solid var(--linea-clara);padding-top:28px}
   .marcas-fijas ul{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 0}
   .marcas-fijas li{font-size:19px;letter-spacing:-0.02em;line-height:1.3;color:var(--fondo);display:flex;align-items:center}
