@@ -15,7 +15,7 @@ Series parecidas a portadas anteriores (mejor no repetir motivo pronto): `ticket
 | Archivo | Formato | Qué sale | Temas | Estado |
 | --- | --- | --- | --- | --- |
 | elegir-1.jpg | horizontal 16:9 | Móvil con pantalla rosa, lupa de latón, brújula y café sobre terciopelo granate | decidir, comparar, buscar, Meta vs Google, investigar | usada: meta-ads-o-google-ads |
-| elegir-2.jpg | horizontal 16:9 | Móvil con pantalla rosa, lupa de latón, brújula y café sobre terciopelo granate | decidir, comparar, buscar, Meta vs Google, investigar | libre |
+| elegir-2.jpg | horizontal 16:9 | Móvil con pantalla rosa, lupa de latón, brújula y café sobre terciopelo granate | decidir, comparar, buscar, Meta vs Google, investigar | usada: software-gestion-clientes-a-medida-o-estandar |
 | elegir-3.jpg | horizontal 16:9 | Móvil con pantalla rosa, lupa de latón, brújula y café sobre terciopelo granate | decidir, comparar, buscar, Meta vs Google, investigar | libre |
 | elegir-4.jpg | horizontal 16:9 | Móvil con pantalla rosa, lupa de latón, brújula y café sobre terciopelo granate | decidir, comparar, buscar, Meta vs Google, investigar | libre |
 | seguimiento-1.jpg | horizontal 16:9 | Timbre de mostrador, sobre de agradecimiento, móvil con chat y café sobre terciopelo granate | clientes, seguimiento, atención, mensajes, agradecer | libre |
