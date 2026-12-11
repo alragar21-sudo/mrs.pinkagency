@@ -263,7 +263,7 @@ function sitemap(posts) {
   const paginas = [
     ['/', 'es'], ['/servicios'], ['/sobre-mi'], ['/contacto'], ['/el-desayuno'], ['/blog'],
     ['/en'], ['/en/services'], ['/en/about'], ['/en/contact'], ['/en/breakfast'],
-    ['/agencia-marketing-infoproductores'], ['/agencia-marketing-hoteles'], ['/agencia-marketing-ecommerce'], ['/agencia-marketing-clinicas'], ['/agencia-marketing-restaurantes'], ['/agencia-marketing-despachos'], ['/agencia-marketing-academias'],
+    ['/agencia-marketing-infoproductores'], ['/agencia-marketing-hoteles'], ['/agencia-marketing-ecommerce'], ['/agencia-marketing-clinicas'], ['/agencia-marketing-restaurantes'], ['/agencia-marketing-despachos'], ['/agencia-marketing-asesorias-fiscales'], ['/agencia-marketing-academias'],
     ['/agencia-meta-ads'], ['/agencia-google-ads'], ['/agencia-seo'], ['/agencia-linkedin-ads'], ['/diseno-de-landing-pages'], ['/chatbot-whatsapp-ia'], ['/automatizacion-de-marketing'], ['/funnel-de-ventas'], ['/estrategia-marketing-digital'], ['/software-gestion-clientes'], ['/diseno-desarrollo-web'],
   ];
   const urls = paginas.map(([u]) => `  <url><loc>${DOMINIO}${u === '/' ? '/' : u}</loc></url>`)
