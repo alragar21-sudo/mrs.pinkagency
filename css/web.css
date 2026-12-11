@@ -114,8 +114,8 @@ a{color:inherit}a:hover{color:var(--granate)}
 .estado.ok{background:#EEABC52E;color:var(--acento)}
 .estado.off{background:#F6F5EC1A;color:#F6F5ECB3}
 .cifra{font-variant-numeric:tabular-nums;opacity:.85;min-width:110px;text-align:right}
-.embudo{display:flex;flex-direction:column;gap:12px}
-.paso{display:grid;grid-template-columns:96px minmax(0,1fr) 56px;gap:12px;align-items:center}
+.embudo{display:grid;grid-template-columns:max-content minmax(0,1fr) max-content;gap:12px 14px;align-items:center}
+.paso{display:contents}
 .paso strong{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
 .barra{height:10px;border-radius:999px;background:linear-gradient(90deg,#530F0E59 var(--w),#30150E12 var(--w))}
 .barra.fuerte{background:linear-gradient(90deg,var(--granate) var(--w),#30150E12 var(--w))}
@@ -235,3 +235,15 @@ a{color:inherit}a:hover{color:var(--granate)}
 #detalle li a .t-s,#sectores li a .t-s{transition:color .2s}
 #detalle li a:hover .t-s,#sectores li a:hover .t-s{color:var(--granate)}
 #detalle li a:hover .enlace,#sectores li a:hover .enlace{text-decoration-thickness:2px}
+
+/* Cuentas dirigidas: en móvil, lista fija justo debajo del banner (sin carrusel) */
+.solo-movil{display:none}
+@media (max-width:860px){
+  .solo-movil{display:block}
+  .marcas-fijas{padding:0 0 56px;margin-top:-56px}
+  .marcas-fijas .wrap>p{border-top:1px solid var(--linea-clara);padding-top:28px}
+  .marcas-fijas ul{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px 0}
+  .marcas-fijas li{font-size:19px;letter-spacing:-0.02em;line-height:1.3;color:var(--fondo);display:flex;align-items:center}
+  .marcas-fijas li a{color:inherit;text-decoration:none}
+  .marcas-fijas li:not(:last-child)::after{content:"";width:5px;height:5px;border-radius:999px;background:var(--acento);margin:0 12px}
+}
