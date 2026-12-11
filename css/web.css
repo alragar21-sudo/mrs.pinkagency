@@ -228,3 +228,10 @@ a{color:inherit}a:hover{color:var(--granate)}
 .faq details[open] summary::after{content:"\2212";background:var(--acento)}
 .faq summary:focus-visible{outline:2px solid var(--granate);outline-offset:3px}
 .faq details p{margin:0 0 24px;max-width:600px;font-size:16px;line-height:1.65;color:var(--cacao-suave)}
+
+/* Tarjetas enlazadas de servicios (En detalle y Por sector) */
+#detalle li.hair,#sectores li.hair{transition:border-color .2s}
+#detalle li.hair:hover,#sectores li.hair:hover{border-top-color:var(--granate)}
+#detalle li a .t-s,#sectores li a .t-s{transition:color .2s}
+#detalle li a:hover .t-s,#sectores li a:hover .t-s{color:var(--granate)}
+#detalle li a:hover .enlace,#sectores li a:hover .enlace{text-decoration-thickness:2px}
