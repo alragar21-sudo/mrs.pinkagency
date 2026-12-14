@@ -86,7 +86,7 @@ Series parecidas a portadas anteriores (mejor no repetir motivo pronto): `ticket
 | caos-2.jpg | vertical 4:5 | Mesa desordenada: portátil con gráficas, pósits rosas arrugados, café y móvil sobre terciopelo granate | caos, errores, desorden, falta de datos, agobio | libre |
 | caos-3.jpg | vertical 4:5 | Mesa desordenada: portátil con gráficas, pósits rosas arrugados, café y móvil sobre terciopelo granate | caos, errores, desorden, falta de datos, agobio | libre |
 | caos-4.jpg | vertical 4:5 | Mesa desordenada: portátil con gráficas, pósits rosas arrugados, café y móvil sobre terciopelo granate | caos, errores, desorden, falta de datos, agobio | libre |
-| ticket-1.jpg | horizontal 16:9 | Ticket arrugado, café solo y pósits rosas con flechas sobre terciopelo granate | gasto, ticket, coste, decisiones, minimalista | libre |
+| ticket-1.jpg | horizontal 16:9 | Ticket arrugado, café solo y pósits rosas con flechas sobre terciopelo granate | gasto, ticket, coste, decisiones, minimalista | usada: agencia-marketing-ecommerce |
 | ticket-2.jpg | horizontal 16:9 | Ticket arrugado, café solo y pósits rosas con flechas sobre terciopelo granate | gasto, ticket, coste, decisiones, minimalista | libre |
 | ticket-3.jpg | horizontal 16:9 | Ticket arrugado, café solo y pósits rosas con flechas sobre terciopelo granate | gasto, ticket, coste, decisiones, minimalista | libre |
 | ticket-4.jpg | horizontal 16:9 | Ticket arrugado, café solo y pósits rosas con flechas sobre terciopelo granate | gasto, ticket, coste, decisiones, minimalista | libre |
