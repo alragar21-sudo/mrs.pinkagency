@@ -24,7 +24,7 @@ La tarea programada coge el **primer tema sin marcar**, escribe el artículo y l
 - [x] Agencia de marketing para hoteles: cómo elegir una que te traiga reservas directas *[Sector: Hoteles]* · 2026-12-09
 - [x] Software de gestión de clientes a medida o herramienta estándar: cómo decidir · 2026-12-11
 - [x] Agencia de marketing para ecommerce: qué pedirle para vender más, no solo tener más visitas *[Sector: Ecommerce]* · 2026-12-14
-- [ ] Creatividades que funcionan en anuncios: lo que hemos aprendido
+- [x] Creatividades que funcionan en anuncios: lo que hemos aprendido · 2026-12-16
 - [ ] Agencia de marketing para clínicas y centros de estética: llenar la agenda sin vivir de ofertas *[Sector: Clínicas y estética]*
 - [ ] Cómo responder a tiempo a todos tus clientes sin vivir pegada al móvil
 - [ ] Webinar, reto o lanzamiento: qué funnel le conviene a tu infoproducto *[Sector: Infoproductores]*

@@ -46,7 +46,7 @@ Series parecidas a portadas anteriores (mejor no repetir motivo pronto): `ticket
 | asistente-2.jpg | vertical 4:5 | Móvil con un chat y portátil con agenda de citas, tonos rosa y granate | IA, automatización, citas, recordatorios, agenda | libre |
 | asistente-3.jpg | vertical 4:5 | Móvil con un chat y portátil con agenda de citas, tonos rosa y granate | IA, automatización, citas, recordatorios, agenda | libre |
 | asistente-4.jpg | vertical 4:5 | Móvil con un chat y portátil con agenda de citas, tonos rosa y granate | IA, automatización, citas, recordatorios, agenda | libre |
-| rodaje-1.jpg | vertical 4:5 | Rodaje de anuncio: móvil en trípode, aro de luz y portátil con creatividades | creatividades, anuncios, contenido, vídeo, producción | libre |
+| rodaje-1.jpg | vertical 4:5 | Rodaje de anuncio: móvil en trípode, aro de luz y portátil con creatividades | creatividades, anuncios, contenido, vídeo, producción | usada: creatividades-que-funcionan-en-anuncios |
 | rodaje-2.jpg | vertical 4:5 | Rodaje de anuncio: móvil en trípode, aro de luz y portátil con creatividades | creatividades, anuncios, contenido, vídeo, producción | NO USAR (caras) |
 | rodaje-3.jpg | vertical 4:5 | Rodaje de anuncio: móvil en trípode, aro de luz y portátil con creatividades | creatividades, anuncios, contenido, vídeo, producción | NO USAR (caras) |
 | rodaje-4.jpg | vertical 4:5 | Rodaje de anuncio: móvil en trípode, aro de luz y portátil con creatividades | creatividades, anuncios, contenido, vídeo, producción | NO USAR (caras) |
