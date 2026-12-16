@@ -203,3 +203,95 @@ document.querySelectorAll('.nav-toggle').forEach(function (toggle) {
   try { visto = sessionStorage.getItem('wa-visto') === '1'; } catch (_) {}
   if (!visto) setTimeout(function () { if (!wa.classList.contains('abierto')) pon(true); }, 12000);
 })();
+
+/* ---------- 5) Google Tag Manager + banner de cookies ---------- */
+// GTM-P6TJQM9D se carga en todas las páginas con el modo de consentimiento de
+// Google: hasta que el visitante pulsa «Aceptar», analítica y anuncios quedan
+// en «denied» y no se guardan cookies (LSSI). La elección se guarda en
+// localStorage ('mp-cookies' = 'si' | 'no'). Junto al enlace de Privacidad del
+// pie se añade «Cookies» para cambiar de opinión. Estilos incluidos aquí.
+(function () {
+  var GTM_ID = 'GTM-P6TJQM9D';
+  var CLAVE = 'mp-cookies';
+  window.dataLayer = window.dataLayer || [];
+  function gtag() { dataLayer.push(arguments); }
+  window.gtag = window.gtag || gtag;
+
+  var elegido = null;
+  try { elegido = localStorage.getItem(CLAVE); } catch (_) {}
+  var si = elegido === 'si';
+  function estado(ok) {
+    var v = ok ? 'granted' : 'denied';
+    return { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v };
+  }
+  var inicial = estado(si);
+  inicial.functionality_storage = 'granted';
+  inicial.security_storage = 'granted';
+  if (!elegido) inicial.wait_for_update = 500;
+  gtag('consent', 'default', inicial);
+  gtag('set', 'ads_data_redaction', true);
+  gtag('set', 'url_passthrough', true);
+  gtag('js', new Date());
+
+  // Snippet oficial de GTM (equivalente al del <head>).
+  dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtm.js?id=' + GTM_ID;
+  document.head.appendChild(s);
+
+  var T = {
+    es: { texto: 'Usamos cookies para medir qué funciona en la web y en los anuncios. Solo si nos dices que sí.',
+          mas: 'Más información', si: 'Aceptar', no: 'Rechazar', cookies: 'Cookies', priv: '/privacidad' },
+    en: { texto: 'We use cookies to see what works on the site and in our ads. Only if you say yes.',
+          mas: 'More info', si: 'Accept', no: 'Reject', cookies: 'Cookies', priv: '/en/privacy' }
+  }[IDIOMA];
+
+  var css = document.createElement('style');
+  css.textContent =
+    '.ck{position:fixed;left:20px;bottom:20px;z-index:950;width:min(380px,calc(100vw - 40px));background:#F6F5EC;color:#30150E;border:2px solid #530F0E;border-radius:24px;padding:20px 22px;box-shadow:0 16px 40px rgba(48,21,14,.25);font-family:"Plus Jakarta Sans",system-ui,sans-serif}' +
+    '.ck p{margin:0 0 14px;font-size:15px;line-height:1.45}' +
+    '.ck p a{color:#530F0E;text-decoration:underline}' +
+    '.ck-bt{display:flex;gap:10px}' +
+    '.ck-bt button{flex:1;min-height:46px;border-radius:999px;font:600 15px "Plus Jakarta Sans",system-ui,sans-serif;cursor:pointer;border:2px solid #530F0E}' +
+    '.ck-si{background:#EEABC5;color:#30150E;border-color:#EEABC5!important}' +
+    '.ck-si:hover{background:#530F0E;color:#F6F5EC;border-color:#530F0E!important}' +
+    '.ck-no{background:transparent;color:#530F0E}' +
+    '.ck-no:hover{background:#530F0E;color:#F6F5EC}' +
+    '.ck button:focus-visible,.ck a:focus-visible{outline:2px solid #EEABC5;outline-offset:3px}' +
+    '.ck-pie{background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-decoration:inherit;opacity:inherit}' +
+    '@media (max-width:600px){.ck{left:16px;right:16px;bottom:88px;width:auto}}';
+  document.head.appendChild(css);
+
+  var caja = null;
+  function guardar(ok) {
+    try { localStorage.setItem(CLAVE, ok ? 'si' : 'no'); } catch (_) {}
+    gtag('consent', 'update', estado(ok));
+    dataLayer.push({ event: ok ? 'consentimiento_aceptado' : 'consentimiento_rechazado' });
+    if (caja) { caja.remove(); caja = null; }
+  }
+  function mostrar() {
+    if (caja) return;
+    caja = document.createElement('div');
+    caja.className = 'ck';
+    caja.setAttribute('role', 'region');
+    caja.setAttribute('aria-label', T.cookies);
+    caja.innerHTML = '<p>' + T.texto + ' <a href="' + T.priv + '">' + T.mas + '</a></p>' +
+      '<div class="ck-bt"><button type="button" class="ck-no">' + T.no + '</button>' +
+      '<button type="button" class="ck-si">' + T.si + '</button></div>';
+    caja.querySelector('.ck-si').addEventListener('click', function () { guardar(true); });
+    caja.querySelector('.ck-no').addEventListener('click', function () { guardar(false); });
+    document.body.appendChild(caja);
+  }
+  if (!elegido) mostrar();
+
+  // Enlace «Cookies» junto a Privacidad en el pie, para volver a elegir.
+  document.querySelectorAll('footer a[href="' + T.priv + '"], footer a[href="' + T.priv + '.html"]').forEach(function (a) {
+    var b = document.createElement('button');
+    b.type = 'button';
+    b.className = (a.className ? a.className + ' ' : '') + 'ck-pie';
+    b.textContent = T.cookies;
+    b.addEventListener('click', mostrar);
+    a.insertAdjacentElement('afterend', b);
+  });
+})();
