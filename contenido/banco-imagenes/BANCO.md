@@ -42,7 +42,7 @@ Series parecidas a portadas anteriores (mejor no repetir motivo pronto): `ticket
 | desayuno-2.jpg | horizontal 16:9 | Desayuno de trabajo: portátil con gráfica, cafés, cruasán y cuaderno con un plan sobre mesa granate | plan, estrategia, reunión, El Desayuno, auditoría | libre |
 | desayuno-3.jpg | horizontal 16:9 | Desayuno de trabajo: portátil con gráfica, cafés, cruasán y cuaderno con un plan sobre mesa granate | plan, estrategia, reunión, El Desayuno, auditoría | NO USAR (caras) |
 | desayuno-4.jpg | horizontal 16:9 | Desayuno de trabajo: portátil con gráfica, cafés, cruasán y cuaderno con un plan sobre mesa granate | plan, estrategia, reunión, El Desayuno, auditoría | libre |
-| asistente-1.jpg | vertical 4:5 | Móvil con un chat y portátil con agenda de citas, tonos rosa y granate | IA, automatización, citas, recordatorios, agenda | libre |
+| asistente-1.jpg | vertical 4:5 | Móvil con un chat y portátil con agenda de citas, tonos rosa y granate | IA, automatización, citas, recordatorios, agenda | usada: agencia-marketing-clinicas |
 | asistente-2.jpg | vertical 4:5 | Móvil con un chat y portátil con agenda de citas, tonos rosa y granate | IA, automatización, citas, recordatorios, agenda | libre |
 | asistente-3.jpg | vertical 4:5 | Móvil con un chat y portátil con agenda de citas, tonos rosa y granate | IA, automatización, citas, recordatorios, agenda | libre |
 | asistente-4.jpg | vertical 4:5 | Móvil con un chat y portátil con agenda de citas, tonos rosa y granate | IA, automatización, citas, recordatorios, agenda | libre |
