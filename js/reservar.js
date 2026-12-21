@@ -17,6 +17,7 @@
   var IDIOMA = (document.documentElement.lang || 'es').slice(0, 2) === 'en' ? 'en' : 'es';
   // Duración de la llamada: 15 min por defecto; la página puede pedir 30 con data-duracion="30"
   var DURACION = root.getAttribute('data-duracion') === '30' ? '30' : '';
+  var PERFIL = root.getAttribute('data-perfil') || '';
   var MAIL = '<a href="mailto:info@mrspinkagency.com" style="color:var(--acento)">info@mrspinkagency.com</a>';
   var T = {
     es: {
@@ -77,7 +78,7 @@
 
   function cargarHuecos() {
     slotsBox.innerHTML = '<p class="cal-cargando">' + T.cargando + '</p>';
-    fetch('/api/slots?lang=' + IDIOMA + (DURACION ? '&dur=' + DURACION : ''))
+    fetch('/api/slots?lang=' + IDIOMA + (DURACION ? '&dur=' + DURACION : '') + (PERFIL ? '&perfil=' + PERFIL : ''))
       .then(function (r) {
         if (r.status === 503) { return r.json().then(function () { throw { noConfig: true }; }); }
         if (!r.ok) throw 0;

@@ -1,6 +1,8 @@
 // Mrs. Pink Agency · huecos disponibles para El Desayuno
 // Reglas: L-J 17:00-18:00 (Europe/Madrid), 15 min (o 30 con ?dur=30), desde 48h y hasta 7 días vista,
 // descontando lo que ya esté ocupado en el calendario.
+// Perfil «publi» (?perfil=publi, landings de anuncios el-desayuno-opt-paid*): L-V 10:00-15:00 y 16:00-18:00,
+// sin el 24 ni el 25 de diciembre, enseñando los próximos 5 días con huecos (pedido por Alba el 21 dic 2026).
 
 const TZ = 'Europe/Madrid';
 const SLOT_MIN = 15;
@@ -10,6 +12,9 @@ const LEAD_MS = 48 * 3600 * 1000;  // 48 h de antelación mínima
 const WINDOW_DAYS = 7;             // ventana de 7 días
 const DIAS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const LABORABLES = ['Mon', 'Tue', 'Wed', 'Thu'];
+const PERFILES = {
+  publi: { verDias: 5, ventana: 21, dias: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], franjas: [[10 * 60, 15 * 60], [16 * 60, 18 * 60]], sin: ['12-24', '12-25'] },
+};
 
 function partsOf(date, opts) {
   return new Intl.DateTimeFormat('en-US', Object.assign({ timeZone: TZ, hour12: false }, opts))
@@ -47,12 +52,15 @@ async function getAccessToken() {
 export default async function handler(req, res) {
   const en = ((req.query && req.query.lang) || '') === 'en';
   const DUR = String((req.query && req.query.dur) || '') === '30' ? 30 : SLOT_MIN;
+  const PERFIL = PERFILES[String((req.query && req.query.perfil) || '')] ||
+    { dias: LABORABLES, franjas: [[START_H * 60 + START_M, END_H * 60 + END_M]], sin: [] };
   try {
     if (!process.env.GOOGLE_REFRESH_TOKEN) { res.status(503).json({ error: en ? 'Online booking is not set up yet.' : 'Reservas no configuradas todavía.' }); return; }
     const calId = process.env.GOOGLE_CALENDAR_ID || 'primary';
     const now = new Date();
     const earliest = now.getTime() + LEAD_MS;
-    const latest = now.getTime() + WINDOW_DAYS * 24 * 3600 * 1000;
+    const VENTANA = PERFIL.ventana || WINDOW_DAYS;
+    const latest = now.getTime() + VENTANA * 24 * 3600 * 1000;
 
     const token = await getAccessToken();
     const fbRes = await fetch('https://www.googleapis.com/calendar/v3/freeBusy', {
@@ -66,20 +74,23 @@ export default async function handler(req, res) {
       .map((b) => ({ s: new Date(b.start).getTime(), e: new Date(b.end).getTime() }));
 
     const days = [];
-    for (let i = 0; i <= WINDOW_DAYS; i++) {
+    for (let i = 0; i <= VENTANA; i++) {
+      if (PERFIL.verDias && days.length >= PERFIL.verDias) break;
       const probe = new Date(now.getTime() + i * 24 * 3600 * 1000);
       const p = partsOf(probe, { weekday: 'short', year: 'numeric', month: '2-digit', day: '2-digit' });
-      if (LABORABLES.indexOf(p.weekday) === -1) continue;
+      if (PERFIL.dias.indexOf(p.weekday) === -1) continue;
+      if (PERFIL.sin.indexOf(p.month + '-' + p.day) !== -1) continue;
       const y = +p.year, mo = +p.month, d = +p.day;
       const slots = [];
-      let h = START_H, m = START_M;
-      while ((h * 60 + m) + DUR <= (END_H * 60 + END_M)) {
+      for (const [ini, fin] of PERFIL.franjas) {
+      for (let min = ini; min + DUR <= fin; min += DUR) {
+        const h = Math.floor(min / 60), m = min % 60;
         const start = madridToUTC(y, mo, d, h, m);
         const t = start.getTime();
         const endT = t + DUR * 60000;
         const libre = t >= earliest && t <= latest && !busy.some((b) => t < b.e && endT > b.s);
         if (libre) slots.push({ iso: start.toISOString(), label: String(h).padStart(2, '0') + ':' + String(m).padStart(2, '0') });
-        m += DUR; if (m >= 60) { m -= 60; h++; }
+      }
       }
       if (slots.length) {
         const label = new Intl.DateTimeFormat(en ? 'en-GB' : 'es-ES', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' }).format(new Date(slots[0].iso));
