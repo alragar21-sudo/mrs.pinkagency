@@ -2,7 +2,7 @@
 // Reglas: L-J 17:00-18:00 (Europe/Madrid), 15 min (o 30 con ?dur=30), desde 48h y hasta 7 días vista,
 // descontando lo que ya esté ocupado en el calendario.
 // Perfil «publi» (?perfil=publi, landings de anuncios el-desayuno-opt-paid*): L-V 10:00-15:00 y 16:00-18:00,
-// sin el 24 ni el 25 de diciembre, enseñando los próximos 5 días con huecos (pedido por Alba el 21 dic 2026).
+// sin el 24 ni el 25 de diciembre, 24 h de antelación, enseñando los próximos 5 días con huecos (pedido por Alba el 21 dic 2026).
 
 const TZ = 'Europe/Madrid';
 const SLOT_MIN = 15;
@@ -13,7 +13,7 @@ const WINDOW_DAYS = 7;             // ventana de 7 días
 const DIAS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 const LABORABLES = ['Mon', 'Tue', 'Wed', 'Thu'];
 const PERFILES = {
-  publi: { verDias: 5, ventana: 21, dias: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], franjas: [[10 * 60, 15 * 60], [16 * 60, 18 * 60]], sin: ['12-24', '12-25'] },
+  publi: { antelacionH: 24, verDias: 5, ventana: 21, dias: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'], franjas: [[10 * 60, 15 * 60], [16 * 60, 18 * 60]], sin: ['12-24', '12-25'] },
 };
 
 function partsOf(date, opts) {
@@ -58,7 +58,7 @@ export default async function handler(req, res) {
     if (!process.env.GOOGLE_REFRESH_TOKEN) { res.status(503).json({ error: en ? 'Online booking is not set up yet.' : 'Reservas no configuradas todavía.' }); return; }
     const calId = process.env.GOOGLE_CALENDAR_ID || 'primary';
     const now = new Date();
-    const earliest = now.getTime() + LEAD_MS;
+    const earliest = now.getTime() + (PERFIL.antelacionH ? PERFIL.antelacionH * 3600 * 1000 : LEAD_MS);
     const VENTANA = PERFIL.ventana || WINDOW_DAYS;
     const latest = now.getTime() + VENTANA * 24 * 3600 * 1000;
 

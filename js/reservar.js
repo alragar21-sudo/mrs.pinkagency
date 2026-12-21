@@ -18,6 +18,7 @@
   // Duración de la llamada: 15 min por defecto; la página puede pedir 30 con data-duracion="30"
   var DURACION = root.getAttribute('data-duracion') === '30' ? '30' : '';
   var PERFIL = root.getAttribute('data-perfil') || '';
+  var avisado = false;
   var MAIL = '<a href="mailto:info@mrspinkagency.com" style="color:var(--acento)">info@mrspinkagency.com</a>';
   var T = {
     es: {
@@ -70,6 +71,11 @@
     new FormData(form).forEach(function (v, k) { datos[k] = v; });
     datos.idioma = IDIOMA;
     if (DURACION) datos.duracion = DURACION;
+    // Landings de anuncios: avisamos en cuanto deja sus datos, por si luego no elige hora.
+    if (PERFIL === 'publi' && !avisado) {
+      avisado = true;
+      try { fetch('/api/lead', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.assign({}, datos, { origen: 'sin-hora' })) }); } catch (err) {}
+    }
     hide(wrap); show(cal); elegido = null;
     cargarHuecos();
   });
