@@ -27,6 +27,11 @@
       "source": "/el-desayuno-prueba.html",
       "destination": "/el-desayuno",
       "permanent": true
+    },
+    {
+      "source": "/el-desayuno-opt-paid-confianza",
+      "destination": "/el-desayuno-opt-paid",
+      "permanent": false
     }
   ],
   "headers": [
