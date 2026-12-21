@@ -109,6 +109,7 @@ export default async function handler(req, res) {
         'Nombre: ' + nombre,
         'Email: ' + email,
         'Web / Instagram: ' + (d.web || '—'),
+        ...(d.rrss ? ['Redes sociales: ' + d.rrss] : []),
         ...(d.negocio ? ['Negocio: ' + d.negocio] : []),
         ...(d.inversion ? ['Presupuesto para marketing: ' + d.inversion] : []),
         ...(d.reto ? ['Qué le preocupa: ' + d.reto] : []),

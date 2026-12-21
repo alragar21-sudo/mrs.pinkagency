@@ -9,6 +9,7 @@ const CAMPOS = {
   nombre: 'Nombre',
   email: 'Email',
   web: 'Web o Instagram',
+  rrss: 'Redes sociales',
   negocio: '¿Negocio o marca personal?',
   inversion: 'Presupuesto para marketing',
   reto: '¿Qué le preocupa?',
