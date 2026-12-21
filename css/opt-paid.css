@@ -46,3 +46,20 @@
   .dp .op-pie{flex-direction:column;align-items:flex-start;gap:12px;padding-bottom:110px}
   .dp .dp-pasos{gap:14px}
 }
+
+/* Calendario por meses (landings de anuncios) */
+.calv{margin-top:6px}
+.calv-cab{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.calv-mes{margin:0;font-weight:600;font-size:16px;text-transform:capitalize;color:var(--cacao)}
+.calv-nav{appearance:none;border:0;width:36px;height:36px;border-radius:999px;background:#30150E0F;color:var(--cacao);font-size:20px;line-height:1;cursor:pointer;font-family:inherit}
+.calv-nav:disabled{opacity:.3;cursor:default}
+.calv-rejilla{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;text-align:center}
+.calv-sem{font-size:12px;font-weight:600;color:var(--cacao-suave);padding:4px 0}
+.calv-dia{appearance:none;border:0;aspect-ratio:1;border-radius:12px;background:transparent;color:#30150E59;font-family:inherit;font-size:15px;font-variant-numeric:tabular-nums}
+.calv-dia.libre{background:#FBFAF4;color:var(--cacao);font-weight:600;cursor:pointer;box-shadow:0 0 0 1px #30150E26}
+.calv-dia.libre:hover{background:#EEABC540}
+.calv-dia.sel{background:var(--granate);color:var(--fondo);box-shadow:none}
+.calv-dia:focus-visible{outline:2px solid var(--granate);outline-offset:2px}
+.calv-horas{margin-top:18px;border-top:1px solid #30150E1F;padding-top:14px}
+.calv-horas h4{margin:0 0 10px;font-size:14px;font-weight:600;color:var(--cacao);text-transform:none}.calv-horas h4::first-letter{text-transform:uppercase}
+.calv-pista{margin:0;font-size:14px;color:var(--cacao-suave)}

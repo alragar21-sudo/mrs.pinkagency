@@ -117,7 +117,68 @@
       });
   }
 
+  // Vista de calendario (landings de anuncios): primero el día en un mes, luego las horas de ese día.
+  function renderCalendario(days) {
+    var porFecha = {};
+    days.forEach(function (d) { porFecha[d.fecha] = d; });
+    var meses = IDIOMA === 'en' ? ['January','February','March','April','May','June','July','August','September','October','November','December'] : ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+    var sem = IDIOMA === 'en' ? ['Mo','Tu','We','Th','Fr','Sa','Su'] : ['L','M','X','J','V','S','D'];
+    var primero = days[0].fecha.split('-'), ultimo = days[days.length - 1].fecha.split('-');
+    var y = +primero[0], m = +primero[1];
+    var finY = +ultimo[0], finM = +ultimo[1];
+    var diaSel = null;
+    function pad(n) { return (n < 10 ? '0' : '') + n; }
+    function pintar() {
+      var hoy = new Date();
+      var html = '<div class="calv"><div class="calv-cab">' +
+        '<button type="button" class="calv-nav" data-prev aria-label="' + (IDIOMA === 'en' ? 'Previous month' : 'Mes anterior') + '"' + ((y === +primero[0] && m === +primero[1]) ? ' disabled' : '') + '>‹</button>' +
+        '<p class="calv-mes">' + meses[m - 1] + ' ' + y + '</p>' +
+        '<button type="button" class="calv-nav" data-next aria-label="' + (IDIOMA === 'en' ? 'Next month' : 'Mes siguiente') + '"' + ((y === finY && m === finM) ? ' disabled' : '') + '>›</button></div>' +
+        '<div class="calv-rejilla" role="grid">';
+      sem.forEach(function (d) { html += '<span class="calv-sem">' + d + '</span>'; });
+      var inicio = (new Date(y, m - 1, 1).getDay() + 6) % 7;
+      var total = new Date(y, m, 0).getDate();
+      for (var i = 0; i < inicio; i++) html += '<span></span>';
+      for (var d = 1; d <= total; d++) {
+        var key = y + '-' + pad(m) + '-' + pad(d);
+        var ok = !!porFecha[key];
+        html += '<button type="button" class="calv-dia' + (ok ? ' libre' : '') + (key === diaSel ? ' sel' : '') + '" data-fecha="' + key + '"' + (ok ? '' : ' disabled') + ' aria-pressed="' + (key === diaSel) + '">' + d + '</button>';
+      }
+      html += '</div></div><div class="calv-horas" data-horas></div>' +
+        '<div class="cal-acciones"><button type="button" class="btn btn-acento" data-confirm disabled>' + T.confirmar + '</button></div>';
+      slotsBox.innerHTML = html;
+      var confirmBtn = slotsBox.querySelector('[data-confirm]');
+      confirmBtn.addEventListener('click', function () { reservar(confirmBtn); });
+      var prev = slotsBox.querySelector('[data-prev]'), next = slotsBox.querySelector('[data-next]');
+      prev.addEventListener('click', function () { m--; if (m < 1) { m = 12; y--; } pintar(); });
+      next.addEventListener('click', function () { m++; if (m > 12) { m = 1; y++; } pintar(); });
+      slotsBox.querySelectorAll('.calv-dia.libre').forEach(function (b) {
+        b.addEventListener('click', function () { diaSel = b.getAttribute('data-fecha'); elegido = null; pintar(); });
+      });
+      if (diaSel && porFecha[diaSel]) {
+        var day = porFecha[diaSel];
+        var h = '<h4>' + day.label + '</h4><div class="cal-slots">';
+        day.slots.forEach(function (s) { h += '<button type="button" class="cal-slot" data-iso="' + s.iso + '" data-dia="' + escapeAttr(day.label) + '" data-hora="' + s.label + '" aria-pressed="false">' + s.label + '</button>'; });
+        h += '</div>';
+        var cont = slotsBox.querySelector('[data-horas]');
+        cont.innerHTML = h;
+        cont.querySelectorAll('.cal-slot').forEach(function (b) {
+          b.addEventListener('click', function () {
+            cont.querySelectorAll('.cal-slot').forEach(function (x) { x.setAttribute('aria-pressed', 'false'); });
+            b.setAttribute('aria-pressed', 'true');
+            elegido = { iso: b.getAttribute('data-iso'), hora: b.getAttribute('data-hora'), dia: b.getAttribute('data-dia') };
+            confirmBtn.disabled = false;
+          });
+        });
+      } else {
+        slotsBox.querySelector('[data-horas]').innerHTML = '<p class="calv-pista">' + (IDIOMA === 'en' ? 'Pick a day to see the times.' : 'Elige un día para ver las horas libres.') + '</p>';
+      }
+    }
+    pintar();
+  }
+
   function render(days) {
+    if (PERFIL === 'publi') { renderCalendario(days); return; }
     var html = '';
     days.forEach(function (day) {
       html += '<div class="cal-dia"><h4>' + day.label + '</h4><div class="cal-slots">';
