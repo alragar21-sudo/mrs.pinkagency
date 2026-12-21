@@ -1,4 +1,6 @@
-// Mrs. Pink Agency · recepción de formularios -> email (Resend)
+import { enviarAlCRM } from './_crm.js';
+
+// Mrs. Pink Agency · recepción de formularios -> email (Resend) y software de gestión (CRM)
 // Variables de entorno (se configuran en Vercel):
 //   RESEND_API_KEY   (obligatoria)  clave de https://resend.com
 //   LEAD_TO_EMAIL    (obligatoria)  dónde quieres recibir los avisos
@@ -45,6 +47,9 @@ export default async function handler(req, res) {
     res.status(400).json({ error: 'Faltan el nombre o un email válido.' });
     return;
   }
+
+  // Al software de gestión (CRM y Oficina), aunque falle el email.
+  await enviarAlCRM(req, data, '');
 
   const key = process.env.RESEND_API_KEY;
   const to = process.env.LEAD_TO_EMAIL;

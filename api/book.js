@@ -1,3 +1,4 @@
+import { enviarAlCRM } from './_crm.js';
 // Mrs. Pink Agency · crear reserva de El Desayuno en Google Calendar (con Meet)
 const TZ = 'Europe/Madrid';
 const SLOT_MIN = 15;
@@ -131,6 +132,7 @@ export default async function handler(req, res) {
     if (!evRes.ok) { const t = await evRes.text(); console.error('event error', evRes.status, t); res.status(502).json({ error: M.crear }); return; }
     const ev = await evRes.json();
     const fechaLabel = new Intl.DateTimeFormat(en ? 'en-GB' : 'es-ES', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' }).format(start);
+    await enviarAlCRM(req, d, start.toISOString());
     await avisarAlba({ titulo: body.summary, cuando: fechaLabel, descripcion: body.description, meet: ev.hangoutLink, htmlLink: ev.htmlLink, email, nombre });
     res.status(200).json({ ok: true, meet: ev.hangoutLink || null, htmlLink: ev.htmlLink || null, cuando: fechaLabel });
   } catch (e) {
