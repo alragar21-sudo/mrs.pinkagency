@@ -36,7 +36,7 @@ export async function enviarAlCRM(req, d, startISO) {
     });
   }
   const body = {
-    sub: 's-mrspink',
+    sub: 's-mrspink-agency',
     nombre: d.nombre, email: d.email, tel: d.telefono || d.tel || '', empresa: d.empresa || '', web: d.web || d.rrss || '',
     landing: landingDe(req, d), respuestas, cita: citaMadrid(startISO),
     notas: d.mensaje ? String(d.mensaje).slice(0, 2000) : '',
