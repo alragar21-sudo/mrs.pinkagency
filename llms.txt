@@ -13,7 +13,15 @@
 - [Servicios](https://mrspinkagency.com/servicios): El Plan, El Golpe, Los Diamantes, software a medida y diseño y desarrollo web con SEO
 - [Sobre Mrs. Pink](https://mrspinkagency.com/sobre-mi): quién está detrás de la agencia
 - [El Desayuno](https://mrspinkagency.com/el-desayuno): llamada gratuita de 30 minutos y preguntas frecuentes
-- [Contacto](https://mrspinkagency.com/contacto)
+- [Contacto](https://mrspinkagency.com/contacto): formulario, email y WhatsApp; respuesta en menos de 24 horas
+
+## Preguntas frecuentes
+
+- ¿Cómo se empieza? Con El Desayuno, una videollamada gratuita de 30 minutos en la que te llevas tres mejoras por escrito.
+- ¿Se puede contratar un solo servicio? Sí: El Plan, El Golpe y Los Diamantes se contratan juntos o por separado.
+- ¿Cómo se miden los resultados? En clientes y coste por cliente, con un panel propio y una reunión cada 15 días.
+- ¿Dónde trabaja? En remoto, con negocios de toda España, en español e inglés.
+- ¿Quién la dirige? Alba, la fundadora, con un equipo de ocho especialistas; el cliente habla siempre con ella.
 
 ## Servicios en detalle
 
@@ -47,6 +55,8 @@
 
 ## English
 
-- [Home](https://mrspinkagency.com/en)
-- [Services](https://mrspinkagency.com/en/services)
+- [Home](https://mrspinkagency.com/en): what the agency does and how it works
+- [Services](https://mrspinkagency.com/en/services): The Plan, The Heist, The Diamonds, bespoke software and web design with SEO
+- [About](https://mrspinkagency.com/en/about): who is behind the agency
 - [The Breakfast](https://mrspinkagency.com/en/breakfast): free introductory call
+- [Contact](https://mrspinkagency.com/en/contact)

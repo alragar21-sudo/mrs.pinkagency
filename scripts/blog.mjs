@@ -292,7 +292,9 @@ function sitemap(posts) {
     ['/agencia-marketing-infoproductores'], ['/agencia-marketing-hoteles'], ['/agencia-marketing-ecommerce'], ['/agencia-marketing-clinicas'], ['/agencia-marketing-restaurantes'], ['/agencia-marketing-despachos'], ['/agencia-marketing-asesorias-fiscales'], ['/agencia-marketing-academias'],
     ['/agencia-meta-ads'], ['/agencia-google-ads'], ['/agencia-seo'], ['/agencia-linkedin-ads'], ['/diseno-de-landing-pages'], ['/chatbot-whatsapp-ia'], ['/automatizacion-de-marketing'], ['/funnel-de-ventas'], ['/estrategia-marketing-digital'], ['/software-gestion-clientes'], ['/diseno-desarrollo-web'],
   ];
-  const urls = paginas.map(([u]) => `  <url><loc>${DOMINIO}${u === '/' ? '/' : u}</loc></url>`)
+  // Fecha de la última revisión de las páginas fijas (GEO, 23 dic 2026). Cámbiala al tocar su contenido.
+  const revisadas = '2026-12-23';
+  const urls = paginas.map(([u]) => `  <url><loc>${DOMINIO}${u === '/' ? '/' : u}</loc><lastmod>${revisadas}</lastmod></url>`)
     .concat(posts.map((p) => `  <url><loc>${DOMINIO}/blog/${p.slug}</loc><lastmod>${p.actualizado || p.fecha}</lastmod></url>`));
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
 }
