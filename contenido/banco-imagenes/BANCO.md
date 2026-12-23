@@ -50,7 +50,7 @@ Series parecidas a portadas anteriores (mejor no repetir motivo pronto): `ticket
 | rodaje-2.jpg | vertical 4:5 | Rodaje de anuncio: móvil en trípode, aro de luz y portátil con creatividades | creatividades, anuncios, contenido, vídeo, producción | NO USAR (caras) |
 | rodaje-3.jpg | vertical 4:5 | Rodaje de anuncio: móvil en trípode, aro de luz y portátil con creatividades | creatividades, anuncios, contenido, vídeo, producción | NO USAR (caras) |
 | rodaje-4.jpg | vertical 4:5 | Rodaje de anuncio: móvil en trípode, aro de luz y portátil con creatividades | creatividades, anuncios, contenido, vídeo, producción | NO USAR (caras) |
-| embudo-1.jpg | vertical 4:5 | Pared de estrategia con un embudo dibujado, calendario de pósits rosas y anuncios impresos | funnel, embudo, captación, calendario, estrategia | libre |
+| embudo-1.jpg | vertical 4:5 | Pared de estrategia con un embudo dibujado, calendario de pósits rosas y anuncios impresos | funnel, embudo, captación, calendario, estrategia | usada: funnel-para-infoproductos |
 | embudo-2.jpg | vertical 4:5 | Pared de estrategia con un embudo dibujado, calendario de pósits rosas y anuncios impresos | funnel, embudo, captación, calendario, estrategia | libre |
 | embudo-3.jpg | vertical 4:5 | Pared de estrategia con un embudo dibujado, calendario de pósits rosas y anuncios impresos | funnel, embudo, captación, calendario, estrategia | usada: que-es-un-funnel-de-captacion |
 | embudo-4.jpg | vertical 4:5 | Pared de estrategia con un embudo dibujado, calendario de pósits rosas y anuncios impresos | funnel, embudo, captación, calendario, estrategia | libre |

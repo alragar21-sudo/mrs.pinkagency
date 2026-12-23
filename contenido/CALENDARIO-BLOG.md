@@ -27,7 +27,7 @@ La tarea programada coge el **primer tema sin marcar**, escribe el artículo y l
 - [x] Creatividades que funcionan en anuncios: lo que hemos aprendido · 2026-12-16
 - [x] Agencia de marketing para clínicas y centros de estética: llenar la agenda sin vivir de ofertas *[Sector: Clínicas y estética]* · 2026-12-18
 - [x] Cómo responder a tiempo a todos tus clientes sin vivir pegada al móvil · 2026-12-21
-- [ ] Webinar, reto o lanzamiento: qué funnel le conviene a tu infoproducto *[Sector: Infoproductores]*
+- [x] Webinar, reto o lanzamiento: qué funnel le conviene a tu infoproducto *[Sector: Infoproductores]* · 2026-12-23
 - [ ] Auditoría de marketing: qué revisar antes de gastar un euro más
 - [ ] Publicidad en Meta para ecommerce: campañas que venden y campañas que solo gastan *[Sector: Ecommerce]*
 - [ ] Recordatorios automáticos de citas: menos ausencias, más ventas
