@@ -5,7 +5,7 @@ fecha: 2026-12-14
 categoria: Ecommerce
 mano: vender
 imagen: /img/blog/agencia-marketing-ecommerce.webp
-imagen_alt: Ticket arrugado, café solo y pósits rosas con flechas sobre terciopelo granate
+imagen_alt: Almacén a oscuras con cajas de envío apiladas en palés bajo una sola lámpara
 ---
 Si tienes una tienda online, seguro que te ha pasado. Contratas a alguien para «el marketing», a fin de mes te enseña un informe con muchas visitas, muchos clics y muchas impresiones. Y tú miras la cuenta del banco y no ves la diferencia.
 

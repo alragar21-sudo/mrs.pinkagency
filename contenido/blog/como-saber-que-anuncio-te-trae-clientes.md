@@ -5,7 +5,7 @@ fecha: 2026-11-17
 categoria: Publicidad
 mano: clientes
 imagen: /img/blog/como-saber-que-anuncio-te-trae-clientes.webp
-imagen_alt: Un ticket arrugado, una taza de café y notas rosas con flechas sobre un mantel granate
+imagen_alt: Cuarto oscuro con luz roja y fotos de anuncios colgadas con pinzas, cubetas y una lupa en la mesa
 ---
 Pagas anuncios cada mes. Te llegan contactos. Alguno compra. Pero si alguien te pregunta qué anuncio te trajo a ese cliente, la respuesta honesta es «ni idea».
 

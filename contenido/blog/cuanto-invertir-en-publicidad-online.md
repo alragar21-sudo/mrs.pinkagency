@@ -5,7 +5,7 @@ fecha: 2026-12-07
 categoria: Publicidad
 mano: invertir
 imagen: /img/blog/cuanto-invertir-en-publicidad-online.webp
-imagen_alt: Calculadora granate, tickets con cifras marcadas en rosa, una campanilla de latón y un café sobre terciopelo granate
+imagen_alt: Maletero abierto de un coche granate al atardecer, con carpetas de informes dentro
 ---
 «¿Cuánto tengo que gastar en anuncios?» Es la pregunta que más se repite en El Desayuno. Y casi siempre llega con miedo: miedo a tirar el dinero o a quedarse corta y que no funcione nada.
 

@@ -5,7 +5,7 @@ fecha: 2026-11-20
 categoria: Estrategia
 mano: plan
 imagen: /img/blog/plan-de-marketing-pyme.webp
-imagen_alt: Cuaderno de marca abierto, tarjetas de visita y una tableta sobre un terciopelo granate
+imagen_alt: Servilleta con un plan dibujado a boli entre dos cafés en una cafetería, con neón rojo en la ventana
 ---
 Muchas pymes tienen un plan de marketing. Pocas lo usan. Suele ser un documento larguísimo que alguien hizo con mucha ilusión, se presentó una vez y se quedó en una carpeta.
 

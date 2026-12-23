@@ -5,7 +5,7 @@ fecha: 2026-11-25
 categoria: Publicidad
 mano: cliente
 imagen: /img/blog/coste-por-lead-vs-coste-por-cliente.webp
-imagen_alt: Calculadora, tickets con cifras marcadas en rosa, monedero de latón y café sobre terciopelo granate
+imagen_alt: Despacho de noche con un monitor con gráficos de barras, calculadora con tique impreso y sombras de persiana
 ---
 Abres el panel de anuncios y ves que cada contacto te sale a 4 euros. Parece una maravilla. Un mes después miras la caja y no cuadra: has recibido muchos formularios, pero casi ninguno ha acabado en venta.
 

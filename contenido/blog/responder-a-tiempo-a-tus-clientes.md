@@ -5,7 +5,7 @@ fecha: 2026-12-21
 categoria: Clientes
 mano: tiempo
 imagen: /img/blog/responder-a-tiempo-a-tus-clientes.webp
-imagen_alt: Timbre de mostrador, sobre de agradecimiento, móvil con un chat y café sobre terciopelo granate
+imagen_alt: Una mujer de traje oscuro, de espaldas, junto a una cabina de teléfono de carretera al atardecer, con un coche aparcado
 ---
 Te escriben por WhatsApp, por Instagram, por el correo y por el formulario de la web. Algunos a las diez de la mañana. Otros a las once de la noche. Y tú intentas contestar a todos mientras haces tu trabajo.
 

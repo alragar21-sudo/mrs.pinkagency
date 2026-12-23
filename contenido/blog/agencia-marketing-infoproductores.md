@@ -5,7 +5,7 @@ fecha: 2026-12-04
 categoria: Infoproductores
 mano: debe
 imagen: /img/blog/agencia-marketing-infoproductores.webp
-imagen_alt: Portátil con una gráfica de ventas, informes impresos y un café sobre una mesa granate
+imagen_alt: Pequeño estudio casero de noche con micrófono antiguo, cámara de vídeo en trípode, flexo y cintas sobre la mesa
 ---
 Si vendes un curso, una mentoría o un programa, llega un momento en que no puedes con todo. Grabas, das soporte, respondes mensajes, preparas el lanzamiento y encima tienes que pensar en anuncios. Ahí empiezas a buscar una **agencia de marketing para infoproductores**. Y ahí empiezan también las dudas: qué debería hacer por ti, qué es humo y cómo saber si una agencia entiende tu negocio.
 

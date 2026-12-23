@@ -5,7 +5,7 @@ fecha: 2026-11-27
 categoria: Clientes
 mano: cercano
 imagen: /img/blog/automatizar-seguimiento-clientes.webp
-imagen_alt: Timbre de mostrador, sobre de agradecimiento, móvil con un chat y café sobre terciopelo granate
+imagen_alt: Despacho de noche con un monitor antiguo encendido, teléfono de disco y calculadora sobre una mesa de madera
 ---
 Te escribe alguien interesado un martes por la tarde. Estás con otro cliente, lo dejas para luego y, cuando te acuerdas, han pasado tres días. Le escribes. Ya ha contratado a otra persona.
 

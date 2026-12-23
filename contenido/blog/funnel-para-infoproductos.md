@@ -5,7 +5,7 @@ fecha: 2026-12-23
 categoria: Infoproductores
 mano: funnel
 imagen: /img/blog/funnel-para-infoproductos.webp
-imagen_alt: Pared de estrategia con un embudo dibujado a mano, un calendario de pósits rosas y anuncios impresos
+imagen_alt: Tres mujeres de traje oscuro trabajan alrededor de una mesa en un almacén, con un portátil y papeles
 ---
 Tienes un curso, una mentoría o un programa. Sabes que funciona. Ahora te toca venderlo, y todo el mundo te dice una cosa distinta: «haz un webinar», «monta un reto de cinco días», «prepara un lanzamiento como los grandes».
 

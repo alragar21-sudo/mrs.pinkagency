@@ -5,7 +5,7 @@ fecha: 2026-12-18
 categoria: Clínicas
 mano: agenda
 imagen: /img/blog/agencia-marketing-clinicas.webp
-imagen_alt: Móvil con un chat de citas, taza de café y portátil con una agenda en tonos rosa y granate
+imagen_alt: Sala de espera de una clínica al anochecer, con sillas granate, mostrador y sombras de persiana
 ---
 Si tienes una clínica o un centro de estética, seguro que lo has probado. Lanzas una oferta agresiva, la agenda se llena dos semanas y luego vuelve el hueco. Y los que vinieron por el descuento no vuelven a precio normal.
 

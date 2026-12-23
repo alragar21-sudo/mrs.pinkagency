@@ -5,7 +5,7 @@ fecha: 2026-12-02
 categoria: Estrategia
 mano: ejemplo
 imagen: /img/blog/que-es-un-funnel-de-captacion.webp
-imagen_alt: Pared granate con un embudo dibujado a mano, un calendario de pósits rosas y anuncios impresos
+imagen_alt: Una mujer de traje oscuro, de espaldas, dibuja un embudo de ventas con tiza en una pizarra
 ---
 «Funnel» es una de esas palabras que se oyen en todas partes y que casi nadie explica bien. Suena a algo complicado, con flechas, software caro y gente hablando en inglés. Y no hace falta nada de eso.
 

@@ -5,7 +5,7 @@ fecha: 2026-12-09
 categoria: Hoteles
 mano: directas
 imagen: /img/blog/agencia-marketing-hoteles.webp
-imagen_alt: Desayuno para dos con cafés, cruasán y una nota manuscrita sobre terciopelo granate, con un portátil al fondo
+imagen_alt: Recepción de un motel de carretera de noche, con timbre en el mostrador, llaves colgadas y luz roja de neón
 ---
 Si tienes un hotel, unos apartamentos o una casa rural, conoces la sensación: las plataformas te llenan habitaciones, pero cada reserva llega con una comisión que se lleva un buen trozo del margen. Y el huésped, al final, es más de la plataforma que tuyo.
 

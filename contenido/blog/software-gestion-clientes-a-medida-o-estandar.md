@@ -5,7 +5,7 @@ fecha: 2026-12-11
 categoria: Clientes
 mano: decidir
 imagen: /img/blog/software-gestion-clientes-a-medida-o-estandar.webp
-imagen_alt: Móvil con pantalla rosa, lupa de latón, brújula y café sobre terciopelo granate
+imagen_alt: Pared de una habitación cubierta de gráficos, fichas y fotos unidas con hilo rojo, bajo una lámpara
 ---
 Llega un momento en que la hoja de cálculo ya no da más de sí. Tienes leads en el correo, en WhatsApp y en un formulario. Alguien de tu equipo se olvidó de llamar a un cliente. Y te preguntas si necesitas un **software de gestión de clientes**.
 

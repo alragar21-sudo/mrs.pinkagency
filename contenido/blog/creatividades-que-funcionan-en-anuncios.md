@@ -5,7 +5,7 @@ fecha: 2026-12-16
 categoria: Publicidad
 mano: funcionan
 imagen: /img/blog/creatividades-que-funcionan-en-anuncios.webp
-imagen_alt: Móvil en un trípode con aro de luz y un portátil con creatividades de anuncios sobre fondo rosa empolvado
+imagen_alt: Una mujer de traje oscuro, de espaldas, fotografía un frasco sobre una peana roja bajo un foco en un estudio
 ---
 Puedes tener la mejor segmentación, el mejor presupuesto y la mejor página. Si la creatividad no para a nadie, el anuncio no funciona.
 
