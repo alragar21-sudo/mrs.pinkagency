@@ -6,6 +6,8 @@ categoria: Inteligencia artificial
 mano: WhatsApp
 imagen: /img/blog/asistente-whatsapp-con-ia.webp
 imagen_alt: Un móvil que se ilumina sobre la barra de un bar de noche, junto a un vaso y un cuaderno, con reflejos de neón rojo
+resumen: Un asistente de WhatsApp con IA responde al momento, a cualquier hora, las preguntas repetidas de tus clientes; pide los datos que necesitas, agenda citas y hace los seguimientos que se quedan en el tintero. Compensa cuando recibes muchos mensajes parecidos o pierdes clientes por tardar en contestar. No sustituye tu criterio ni arregla una mala oferta.
+actualizado: 2026-12-23
 ---
 Son las once de la noche. Te escribe alguien por WhatsApp preguntando precios. Lo ves a la mañana siguiente, contestas a las diez y… nada. Ya ha hablado con otro.
 
@@ -86,3 +88,21 @@ Cabeza fría: si los números no mejoran, se ajusta. Si mejoran, se escala.
 Un asistente de WhatsApp con IA responde al momento, cualifica a cada contacto, agenda citas y hace los seguimientos que se quedan en el tintero. No sustituye tu criterio ni arregla una mala oferta, pero evita que pierdas clientes por llegar tarde.
 
 Si quieres saber si le compensa a tu negocio, lo vemos en El Desayuno: 30 minutos gratis, miramos cómo te llegan hoy los clientes y te llevas tres mejoras por escrito.
+
+## Preguntas frecuentes
+
+### ¿Qué es un asistente de WhatsApp con IA?
+
+Un sistema que contesta en tu WhatsApp de empresa con tu información real: resuelve dudas frecuentes, pide datos, propone citas y pasa a una persona las conversaciones que lo necesitan.
+
+### ¿Cuándo le compensa a un negocio?
+
+Cuando recibes muchos mensajes con las mismas preguntas, te escriben fuera de horario o pierdes clientes por tardar en contestar. Si recibes pocos mensajes y los atiendes bien, quizá no lo necesitas todavía.
+
+### ¿Va a sonar a robot?
+
+No tiene por qué. Se configura con tu tono, tus respuestas y tus límites, y deriva a una persona cuando la conversación lo pide. Conviene probarlo con conversaciones reales antes de ponerlo en marcha.
+
+### ¿Qué se mide en un asistente de WhatsApp?
+
+Tiempo de primera respuesta, conversaciones que acaban en cita o venta, cuántas pasan a una persona y qué preguntas no sabe contestar, para ir mejorándolo.

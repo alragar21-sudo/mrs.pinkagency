@@ -6,6 +6,8 @@ categoria: Infoproductores
 mano: funnel
 imagen: /img/blog/funnel-para-infoproductos.webp
 imagen_alt: Tres mujeres de traje oscuro trabajan alrededor de una mesa en un almacén, con un portátil y papeles
+resumen: El funnel que le conviene a tu infoproducto depende de su precio, de tu audiencia y de tu tiempo. El webinar vende productos que necesitan explicación; el reto crea compromiso y comunidad en pocos días; el lanzamiento concentra muchas ventas, pero pide audiencia, tiempo y presupuesto. Con precio bajo y poca audiencia, suele ir mejor un funnel sencillo y siempre abierto.
+actualizado: 2026-12-23
 ---
 Tienes un curso, una mentoría o un programa. Sabes que funciona. Ahora te toca venderlo, y todo el mundo te dice una cosa distinta: «haz un webinar», «monta un reto de cinco días», «prepara un lanzamiento como los grandes».
 
@@ -102,3 +104,21 @@ Empieza por el formato que mejor encaja con tu producto y tu energía. Pruébalo
 El webinar vende productos que necesitan explicación. El reto crea compromiso y comunidad. El lanzamiento concentra muchas ventas en pocos días, pero pide audiencia, tiempo y presupuesto. Elige según tu precio, tu audiencia y tu energía, y mide cada paso.
 
 Si quieres que miremos cuál encaja con tu infoproducto, reserva [El Desayuno](/el-desayuno): 30 minutos gratis por videollamada. Revisamos tu oferta y tu audiencia y te llevas una propuesta de funnel por escrito.
+
+## Preguntas frecuentes
+
+### ¿Qué es mejor para vender un curso, un webinar o un reto?
+
+El webinar funciona mejor con productos de precio medio o alto que necesitan explicación. El reto, cuando tu producto consigue un cambio que se empieza a notar en pocos días y te gusta acompañar a un grupo.
+
+### ¿Necesito audiencia para hacer un lanzamiento?
+
+Conviene tenerla, o tener presupuesto para construirla antes. Sin audiencia, un lanzamiento depende por completo de los anuncios y el riesgo es alto.
+
+### ¿Qué números hay que medir en un funnel de infoproducto?
+
+Coste por registro, asistencia real, ventas por cada cien registros y coste por venta. Si uno falla, sabes en qué paso está el problema.
+
+### ¿Cuál es el error más común al elegir funnel?
+
+Copiar el de alguien con diez veces tu audiencia. Empieza por el formato que encaja con tu producto y tu energía, mide y mejora antes de escalar.

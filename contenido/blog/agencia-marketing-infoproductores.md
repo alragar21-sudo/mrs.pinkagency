@@ -6,6 +6,8 @@ categoria: Infoproductores
 mano: debe
 imagen: /img/blog/agencia-marketing-infoproductores.webp
 imagen_alt: Pequeño estudio casero de noche con micrófono antiguo, cámara de vídeo en trípode, flexo y cintas sobre la mesa
+resumen: Una agencia de marketing para infoproductores tiene que entender que vendes confianza y transformación, no un producto físico. Debe ayudarte a elegir cómo vender (webinar, reto, lanzamiento o venta siempre abierta), traerte gente que compra y no solo registros, contestar a tiempo a quien pregunta y enseñarte números claros. Y no prometerte facturaciones de récord.
+actualizado: 2026-12-23
 ---
 Si vendes un curso, una mentoría o un programa, llega un momento en que no puedes con todo. Grabas, das soporte, respondes mensajes, preparas el lanzamiento y encima tienes que pensar en anuncios. Ahí empiezas a buscar una **agencia de marketing para infoproductores**. Y ahí empiezan también las dudas: qué debería hacer por ti, qué es humo y cómo saber si una agencia entiende tu negocio.
 
@@ -91,3 +93,21 @@ Si quieres ver el detalle, tienes nuestra página de [marketing para infoproduct
 Una agencia de marketing para infoproductores tiene que entender que vendes confianza y transformación, ayudarte a elegir cómo vender, llevarte gente que compra, contestar a tiempo y enseñarte números claros. Y no prometerte milagros.
 
 Si quieres mirar tu caso, reserva [El Desayuno](/el-desayuno): 30 minutos gratis por videollamada. Revisamos tu oferta, tu embudo y tus números, y te llevas tres mejoras por escrito. Contrates o no.
+
+## Preguntas frecuentes
+
+### ¿Qué debe hacer una agencia por un infoproductor?
+
+Ayudarte a elegir el funnel que encaja con tu producto, llevar los anuncios, preparar las páginas y los correos, responder a los interesados y medir el coste por venta, no solo el coste por registro.
+
+### ¿Qué no debería prometerme una agencia?
+
+Cifras de facturación aseguradas, lanzamientos de seis cifras sin conocer tu audiencia ni tu oferta, o resultados sin que tú tengas que aparecer. Nadie puede garantizar ventas.
+
+### ¿Qué funnel conviene a un infoproducto?
+
+Depende del precio, de tu audiencia y de tu tiempo. El webinar vende lo que necesita explicación, el reto crea compromiso y el lanzamiento concentra ventas si ya tienes audiencia. Lo explicamos en [webinar, reto o lanzamiento](/blog/funnel-para-infoproductos).
+
+### ¿Qué preguntar antes de contratar?
+
+Cómo van a medir las ventas, qué funnel propondrían y por qué, qué harán con quien se registra y no compra, y quién contesta los mensajes de los interesados.

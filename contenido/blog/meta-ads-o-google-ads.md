@@ -6,6 +6,8 @@ categoria: Publicidad
 mano: elegir
 imagen: /img/blog/meta-ads-o-google-ads.webp
 imagen_alt: Mesa de una cafetería al amanecer con dos cafés, una servilleta con un plan dibujado y lluvia en el cristal
+resumen: Google Ads es para que te encuentren quienes ya te buscan; Meta Ads, para que te conozcan quienes todavía no saben que te necesitan. Elige según cómo compra tu cliente: si busca activamente tu servicio, empieza por Google; si hay que despertarle la necesidad o tu producto entra por los ojos, por Meta. Empieza por una, mide clientes y no clics, y añade la otra con datos.
+actualizado: 2026-12-23
 ---
 Es una de las preguntas que más nos hacen en El Desayuno: «¿Dónde me anuncio, en Instagram o en Google?». Y casi siempre llega después de haber probado un poco de cada uno, sin tener claro qué ha funcionado.
 
@@ -87,3 +89,21 @@ Como en un buen golpe, cada uno tiene su papel. El problema empieza cuando todos
 Google Ads es para que te encuentren quienes ya te buscan. Meta Ads es para que te conozcan quienes todavía no saben que te necesitan. Elige según cómo compra tu cliente, empieza por una plataforma, mide clientes y no clics, y añade la otra cuando tengas datos.
 
 ¿Quieres que lo miremos juntas? En El Desayuno revisamos tu negocio, cómo te buscan tus clientes y qué has probado hasta ahora, en 30 minutos. Te llevas tres mejoras por escrito, nos contrates o no.
+
+## Preguntas frecuentes
+
+### ¿Qué diferencia hay entre Meta Ads y Google Ads?
+
+En Google apareces cuando alguien busca algo concreto. En Meta (Instagram y Facebook) apareces mientras la gente pasa el rato, según sus intereses. Uno recoge demanda, el otro la crea.
+
+### ¿Cuál es mejor para captar clientes?
+
+Ninguno es mejor siempre. Google suele ir mejor para servicios que la gente busca con urgencia. Meta, para productos visuales o necesidades que hay que despertar.
+
+### ¿Puedo hacer Meta Ads y Google Ads a la vez?
+
+Sí, pero mejor cuando una de las dos ya funciona y tienes datos. Empezar con las dos y poco presupuesto suele dejar ambas sin información suficiente.
+
+### ¿Cuánto tengo que invertir para empezar?
+
+Lo que te permita sacar conclusiones en unas semanas. Lo explicamos paso a paso en [cuánto invertir en publicidad online al empezar](/blog/cuanto-invertir-en-publicidad-online).

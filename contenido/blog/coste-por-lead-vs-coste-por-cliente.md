@@ -6,6 +6,8 @@ categoria: Publicidad
 mano: cliente
 imagen: /img/blog/coste-por-lead-vs-coste-por-cliente.webp
 imagen_alt: Despacho de noche con un monitor con gráficos de barras, calculadora con tique impreso y sombras de persiana
+resumen: El coste por lead es lo que pagas por cada contacto; el coste por cliente, lo que pagas por cada venta. El primero sirve para vigilar las campañas día a día. El segundo decide si tus anuncios te hacen ganar dinero, porque un lead barato que nunca compra sale caro. Para medirlo, guarda el origen de cada contacto y marca las ventas.
+actualizado: 2026-12-23
 ---
 Abres el panel de anuncios y ves que cada contacto te sale a 4 euros. Parece una maravilla. Un mes después miras la caja y no cuadra: has recibido muchos formularios, pero casi ninguno ha acabado en venta.
 
@@ -95,3 +97,21 @@ El coste por lead te dice cuánto pagas por un contacto. El coste por cliente te
 Si no sabes cuál es tu coste por cliente, ese es el primer número que tienes que conseguir. Es justo lo que montamos en [Los Diamantes](/servicios): software de gestión de clientes, seguimiento y un panel que entiendes en dos minutos.
 
 ¿Quieres que lo miremos juntas? En El Desayuno revisamos tus anuncios, tu web y tus datos en 30 minutos, y te llevas tres mejoras por escrito, nos contrates o no.
+
+## Preguntas frecuentes
+
+### ¿Qué diferencia hay entre coste por lead y coste por cliente?
+
+El coste por lead divide lo gastado entre los contactos conseguidos. El coste por cliente lo divide entre las ventas cerradas. El segundo siempre es mayor y es el que dice si la campaña es rentable.
+
+### ¿Cómo se calcula el coste por cliente?
+
+Inversión en anuncios del periodo dividida entre clientes nuevos que vinieron de esos anuncios. Para hacerlo bien tienes que saber de qué campaña viene cada cliente.
+
+### ¿Cuánto debería costarme un cliente?
+
+Depende de lo que te deja. Calcula el margen que te da un cliente, mejor en un año que en la primera compra, y decide qué parte puedes invertir en conseguirlo sin perder dinero.
+
+### ¿Cómo bajo el coste por cliente sin subir el presupuesto?
+
+Respondiendo antes a los contactos, filtrando mejor a quién atraes, mejorando la página y haciendo seguimiento de quien no contesta. Muchas veces el problema está después del anuncio.

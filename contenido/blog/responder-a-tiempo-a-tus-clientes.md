@@ -6,6 +6,8 @@ categoria: Clientes
 mano: tiempo
 imagen: /img/blog/responder-a-tiempo-a-tus-clientes.webp
 imagen_alt: Una mujer de traje oscuro, de espaldas, junto a una cabina de teléfono de carretera al atardecer, con un coche aparcado
+resumen: Responder a tiempo a todos tus clientes no es estar disponible siempre. Es juntar los mensajes de WhatsApp, Instagram y correo en un solo sitio, tener respuestas preparadas para lo que siempre te preguntan, avisar con un mensaje automático de cuándo vas a contestar, marcar horas fijas para responder y dejar que un asistente haga la parte repetitiva.
+actualizado: 2026-12-23
 ---
 Te escriben por WhatsApp, por Instagram, por el correo y por el formulario de la web. Algunos a las diez de la mañana. Otros a las once de la noche. Y tú intentas contestar a todos mientras haces tu trabajo.
 
@@ -85,3 +87,21 @@ Con eso verás enseguida si el cambio funciona. Y si quieres llevar el control d
 Responder a tiempo no es estar disponible siempre. Es juntar los mensajes en un sitio, tener respuestas preparadas, avisar de cuándo vas a contestar, marcar horas fijas y dejar que la parte repetitiva la haga un asistente. Así respondes antes y mejor, y recuperas tus horas.
 
 Si quieres ver cómo montarlo en tu negocio, reserva [El Desayuno](/el-desayuno): 30 minutos gratis por videollamada. Miramos cómo te llegan hoy los mensajes y te llevas tres mejoras por escrito para no perder ni uno.
+
+## Preguntas frecuentes
+
+### ¿Cuánto debería tardar en responder a un cliente?
+
+Cuanto antes, mejor, porque quien pregunta suele escribir a varios negocios. Si no puedes contestar al momento, al menos que reciba un aviso de cuándo tendrá respuesta y que lo cumplas.
+
+### ¿Cómo junto WhatsApp, Instagram y el correo en un solo sitio?
+
+Con una bandeja de mensajes unificada. Hay herramientas que reúnen esas conversaciones en una misma pantalla, para no ir abriendo aplicaciones una por una.
+
+### ¿Las respuestas automáticas quedan frías?
+
+Solo si suenan a robot. Escríbelas con tu tono, cortas y útiles, y deja claro cuándo y cómo va a responder una persona.
+
+### ¿Cuándo me conviene un asistente con IA?
+
+Cuando recibes muchos mensajes con preguntas parecidas o te escriben fuera de horario. Te lo contamos en [qué es un asistente de WhatsApp con IA](/blog/asistente-whatsapp-con-ia).

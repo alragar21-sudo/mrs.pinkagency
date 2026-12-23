@@ -6,6 +6,8 @@ categoria: Publicidad
 mano: clientes
 imagen: /img/blog/como-saber-que-anuncio-te-trae-clientes.webp
 imagen_alt: Cuarto oscuro con luz roja y fotos de anuncios colgadas con pinzas, cubetas y una lupa en la mesa
+resumen: Para saber qué anuncio te trae clientes necesitas cuatro cosas: enlaces marcados con su origen (UTM), ese origen guardado en cada contacto, las ventas marcadas cuando se cierran y la cuenta del coste por cliente de cada anuncio. Con eso dejas de adivinar, apagas lo que solo gasta y pones el dinero donde rinde.
+actualizado: 2026-12-23
 ---
 Pagas anuncios cada mes. Te llegan contactos. Alguno compra. Pero si alguien te pregunta qué anuncio te trajo a ese cliente, la respuesta honesta es «ni idea».
 
@@ -73,3 +75,21 @@ Cabeza fría. Primero los datos, después las opiniones.
 Para saber qué anuncio te trae clientes necesitas cuatro cosas: enlaces con UTM, el origen guardado en cada contacto, marcar las ventas y hacer la cuenta del coste por cliente. Con eso dejas de adivinar y empiezas a invertir donde rinde.
 
 Si quieres que lo miremos juntas en tu caso, en El Desayuno revisamos tus anuncios y tus datos y te llevas tres mejoras por escrito. Y sí, nosotras siempre dejamos propina.
+
+## Preguntas frecuentes
+
+### ¿Qué son los UTM?
+
+Etiquetas que se añaden al final de un enlace para saber de qué anuncio, campaña o red viene cada visita. Se leen en tu analítica y se pueden guardar con los datos del contacto.
+
+### ¿Por qué no basta con lo que dice Meta o Google?
+
+Porque cada plataforma cuenta a su manera y suele atribuirse ventas de más. Lo fiable es cruzar el origen de cada contacto con las ventas reales de tu negocio.
+
+### ¿Qué número debo mirar para decidir?
+
+El coste por cliente de cada anuncio: lo que gastaste en él dividido entre los clientes que trajo. El coste por clic o por contacto ayuda a vigilar, pero no dice si ganas dinero.
+
+### ¿Cuánto tiempo hay que esperar antes de apagar un anuncio?
+
+Lo suficiente para tener datos: varios días y un gasto mínimo que permita sacar conclusiones. Un solo día no dice nada.

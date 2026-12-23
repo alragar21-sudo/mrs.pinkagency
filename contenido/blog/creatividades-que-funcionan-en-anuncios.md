@@ -6,6 +6,8 @@ categoria: Publicidad
 mano: funcionan
 imagen: /img/blog/creatividades-que-funcionan-en-anuncios.webp
 imagen_alt: Una mujer de traje oscuro, de espaldas, fotografía un frasco sobre una peana roja bajo un foco en un estudio
+resumen: Una creatividad que funciona en anuncios engancha en los primeros segundos, dice una sola cosa, parece contenido y no publicidad, está hecha para su formato (vertical para historias y reels) y se prueba con datos, no con gustos. Además se renueva antes de que se canse y lleva a una página que cumple lo que el anuncio promete.
+actualizado: 2026-12-23
 ---
 Puedes tener la mejor segmentación, el mejor presupuesto y la mejor página. Si la creatividad no para a nadie, el anuncio no funciona.
 
@@ -101,3 +103,21 @@ Lo que dice el anuncio tiene que estar arriba en la página, con las mismas pala
 Una creatividad que funciona engancha en los primeros segundos, dice una sola cosa, parece contenido y no publicidad, está hecha para su formato y se prueba con datos, no con gustos. Y se renueva antes de que se canse.
 
 Si quieres que miremos tus anuncios con calma, reserva [El Desayuno](/el-desayuno): 30 minutos gratis por videollamada. Revisamos tus creatividades y te llevas ideas concretas para tus próximos anuncios.
+
+## Preguntas frecuentes
+
+### ¿Qué es una creatividad en publicidad?
+
+Lo que la gente ve del anuncio: la imagen o el vídeo y el texto que lo acompaña. En Google Ads de búsqueda, la creatividad es sobre todo el texto del anuncio.
+
+### ¿Cuántas creatividades debo probar a la vez?
+
+Tres o cuatro con ángulos distintos es un buen punto de partida. Así ves qué mensaje funciona sin repartir tanto el presupuesto que ninguna tenga datos suficientes.
+
+### ¿Cómo sé si una creatividad está cansada?
+
+La frecuencia sube, el porcentaje de clics baja semana a semana y el coste por contacto sube sin que hayas cambiado nada más. Es el momento de sacar nuevas versiones de lo que funcionaba.
+
+### ¿Qué formato funciona mejor en Meta Ads?
+
+El vertical: 9:16 para historias y reels, y 4:5 para el feed. Si solo puedes hacer uno, empieza por el vídeo vertical con subtítulos.

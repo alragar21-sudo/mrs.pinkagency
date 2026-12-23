@@ -6,6 +6,8 @@ categoria: Estrategia
 mano: ejemplo
 imagen: /img/blog/que-es-un-funnel-de-captacion.webp
 imagen_alt: Una mujer de traje oscuro, de espaldas, dibuja un embudo de ventas con tiza en una pizarra
+resumen: Un funnel de captación es el camino que recorre una persona desde que te descubre hasta que se hace cliente. Casi siempre tiene cuatro pasos: atraer (anuncios, SEO, redes), captar (un formulario o un WhatsApp), convencer (respuesta rápida, pruebas, una oferta clara) y cerrar y repetir. Midiendo cada paso sabes dónde se pierde la gente.
+actualizado: 2026-12-23
 ---
 «Funnel» es una de esas palabras que se oyen en todas partes y que casi nadie explica bien. Suena a algo complicado, con flechas, software caro y gente hablando en inglés. Y no hace falta nada de eso.
 
@@ -90,3 +92,21 @@ Donde tengas la respuesta más floja, ahí está tu primer arreglo. Muchas veces
 Dibujar ese camino es justo lo primero que hacemos en [El Plan](/servicios#plan): auditoría, plan de crecimiento y funnel de captación, cada paso medido.
 
 Si quieres que lo miremos juntas, reserva [El Desayuno](/el-desayuno): 30 minutos gratis por videollamada. Revisamos cómo te llegan hoy los clientes, buscamos dónde se pierden y te llevas tres mejoras por escrito. Sin rodeos y con café.
+
+## Preguntas frecuentes
+
+### ¿Qué es un funnel de captación?
+
+Es el recorrido ordenado que lleva a una persona desconocida a convertirse en cliente: primero te descubre, luego te deja sus datos, después se convence y por último compra.
+
+### ¿Qué pasos tiene un funnel?
+
+Atraer, captar, convencer y cerrar y repetir. Cambian los nombres según quién lo explique, pero casi todos siguen esta lógica.
+
+### ¿Qué hay que medir en un funnel?
+
+Cuánta gente pasa de un paso al siguiente y cuánto cuesta cada paso. Así ves si el problema está en los anuncios, en la página, en la respuesta o en la venta.
+
+### ¿Necesito un funnel si tengo un negocio pequeño?
+
+Ya tienes uno aunque no lo llames así. Ponerlo por escrito y medirlo te ayuda a saber dónde pierdes clientes y qué mejorar primero.

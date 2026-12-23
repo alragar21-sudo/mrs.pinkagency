@@ -6,6 +6,8 @@ categoria: Publicidad
 mano: invertir
 imagen: /img/blog/cuanto-invertir-en-publicidad-online.webp
 imagen_alt: Maletero abierto de un coche granate al atardecer, con carpetas de informes dentro
+resumen: Para saber cuánto invertir en publicidad online al empezar, calcula cuánto puedes pagar por un cliente sin perder dinero y haz la cuenta al revés: clientes que quieres por lo que puedes pagar por cada uno. Separa un presupuesto para aprender del de crecer, empieza con un canal y una oferta, revisa página y medición antes de gastar, y sube solo cuando los números acompañen.
+actualizado: 2026-12-23
 ---
 «¿Cuánto tengo que gastar en anuncios?» Es la pregunta que más se repite en El Desayuno. Y casi siempre llega con miedo: miedo a tirar el dinero o a quedarse corta y que no funcione nada.
 
@@ -96,3 +98,21 @@ Para saber cuánto invertir en publicidad online al empezar:
 - Sube poco a poco, solo cuando los números acompañen.
 
 Si quieres hacer esta cuenta con tus números, reserva [El Desayuno](/el-desayuno): 30 minutos gratis por videollamada. Calculamos juntas cuánto tiene sentido invertir en tu caso y te llevas tres mejoras por escrito. Y si quieres ver cómo trabajamos los anuncios, tienes el detalle en [El Golpe](/servicios#golpe).
+
+## Preguntas frecuentes
+
+### ¿Cuál es el presupuesto mínimo para hacer publicidad online?
+
+No hay un mínimo oficial. El mínimo práctico es el que te permite sacar conclusiones: que alcance para conseguir varios contactos a lo que calculaste que puedes pagar por cada uno.
+
+### ¿Cómo calculo cuánto puedo pagar por un cliente?
+
+Mira lo que te deja un cliente y decide qué parte de ese margen estás dispuesta a invertir en conseguirlo. Ese es tu techo por cliente.
+
+### ¿Es mejor empezar en Meta o en Google?
+
+Depende de si tu cliente ya te busca o hay que despertarle la necesidad. Lo explicamos en [Meta Ads o Google Ads](/blog/meta-ads-o-google-ads). En cualquier caso, mejor un canal bien hecho que tres a medias.
+
+### ¿Cuándo debo subir el presupuesto?
+
+Cuando el coste por cliente está por debajo de tu techo durante varias semanas. Sube poco a poco y vigila que se mantenga.

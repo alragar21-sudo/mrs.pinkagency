@@ -6,6 +6,8 @@ categoria: Clientes
 mano: decidir
 imagen: /img/blog/software-gestion-clientes-a-medida-o-estandar.webp
 imagen_alt: Pared de una habitación cubierta de gráficos, fichas y fotos unidas con hilo rojo, bajo una lámpara
+resumen: Si tu venta es sencilla y sois pocos, una herramienta estándar de gestión de clientes bien configurada es suficiente. Si tu proceso es propio, el equipo crece, la información está repartida o necesitas conectar web, agenda y facturación, un software de gestión de clientes a medida suele salir más a cuenta en tres años. Decide con el coste total y las horas que ahorras.
+actualizado: 2026-12-23
 ---
 Llega un momento en que la hoja de cálculo ya no da más de sí. Tienes leads en el correo, en WhatsApp y en un formulario. Alguien de tu equipo se olvidó de llamar a un cliente. Y te preguntas si necesitas un **software de gestión de clientes**.
 
@@ -86,3 +88,21 @@ Así no pagas por desarrollar algo que todavía no entiendes. Y cuando das el sa
 Si tu venta es sencilla y sois pocos, una herramienta estándar bien configurada es suficiente. Si tu proceso es propio, el equipo crece y la información está repartida, un software de gestión de clientes a medida suele salir más a cuenta en tres años. Decide con tus números, no con la cuota del primer mes.
 
 Si quieres ver cómo sería uno hecho para tu negocio, aquí tienes lo que hacemos en [software de gestión de clientes a medida](/software-gestion-clientes). Y si prefieres contárnoslo directamente, reserva [El Desayuno](/el-desayuno): 30 minutos, gratis, y sales sabiendo qué opción te conviene.
+
+## Preguntas frecuentes
+
+### ¿Qué es un software de gestión de clientes?
+
+Un programa donde guardas a tus contactos y clientes, en qué punto está cada uno, qué habéis hablado y qué toca hacer después. Sirve para que ningún cliente se pierda.
+
+### ¿Cuándo compensa un software de gestión de clientes a medida?
+
+Cuando tu proceso tiene pasos que ninguna herramienta contempla bien, pagas por muchos usuarios, la información está repartida o necesitas que se conecte con tus otros sistemas.
+
+### ¿Cómo comparo el coste de las dos opciones?
+
+Suma el coste total en tres años (cuotas, complementos o desarrollo y mantenimiento) y las horas que cada opción te ahorra o te hace perder.
+
+### ¿Puedo empezar con una herramienta estándar y pasar a medida después?
+
+Sí, y muchas veces es lo más sensato. Primero ordenas el proceso con una herramienta estándar y, cuando lo tienes claro, das el salto sabiendo qué necesitas.

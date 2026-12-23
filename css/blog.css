@@ -25,3 +25,13 @@
 .blog-tarjeta-img{display:block;width:100%;aspect-ratio:1200/630;height:auto;object-fit:cover;margin-bottom:6px}
 .blog-tarjeta .enlace{align-self:flex-start}
 @media (max-width:700px){.blog-portada-wrap{margin-top:-24px}.blog-portada{border-radius:20px}.blog-tarjeta > :not(.blog-tarjeta-img){margin-left:24px;margin-right:24px}}
+.blog-resumen{margin:0 0 32px;padding:28px 32px;border-radius:24px;background:#EEABC533;box-shadow:inset 4px 0 0 var(--granate)}
+.blog-resumen p{margin:0}
+.blog-caja-titulo{margin:0 0 10px !important;font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--granate)}
+.blog-indice{margin:0 0 48px;padding:24px 32px;border-radius:24px;box-shadow:inset 0 0 0 1px var(--linea);font-size:16px;line-height:1.5}
+.blog-indice ol{margin:0;padding-left:1.3em}
+.blog-indice li{margin:0 0 6px}
+.blog-indice a{text-decoration:none}
+.blog-indice a:hover{text-decoration:underline}
+.blog-texto h2{scroll-margin-top:96px}
+@media (max-width:700px){.blog-resumen,.blog-indice{padding:22px 22px}}

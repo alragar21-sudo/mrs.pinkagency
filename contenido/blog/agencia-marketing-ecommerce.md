@@ -6,6 +6,8 @@ categoria: Ecommerce
 mano: vender
 imagen: /img/blog/agencia-marketing-ecommerce.webp
 imagen_alt: Almacén a oscuras con cajas de envío apiladas en palés bajo una sola lámpara
+resumen: A una agencia de marketing para ecommerce no le pidas visitas: pídele ventas con margen. Tiene que medir cada pedido que traen sus campañas, trabajar con tu margen por producto, elegir qué productos empujar, revisar la tienda además de los anuncios, recuperar carritos abandonados, conseguir que te vuelvan a comprar y planificar las fechas fuertes con tiempo.
+actualizado: 2026-12-23
 ---
 Si tienes una tienda online, seguro que te ha pasado. Contratas a alguien para «el marketing», a fin de mes te enseña un informe con muchas visitas, muchos clics y muchas impresiones. Y tú miras la cuenta del banco y no ves la diferencia.
 
@@ -85,3 +87,21 @@ Cada mes ves en un panel cuántas ventas trajimos, cuánto costó cada una y cu�
 A una agencia de marketing para ecommerce no le pidas visitas: pídele ventas con margen. Que mida cada pedido, que trabaje con tus números, que arregle la tienda además de los anuncios, que recupere carritos y que te ayude a que te vuelvan a comprar.
 
 Si quieres mirar tu caso, reserva [El Desayuno](/el-desayuno): 30 minutos gratis por videollamada. Revisamos tu tienda y tus campañas y te llevas tres mejoras por escrito para vender más.
+
+## Preguntas frecuentes
+
+### ¿Qué debe hacer una agencia de marketing para una tienda online?
+
+Conectar los anuncios con los pedidos reales, calcular cuánto puedes pagar por cada venta, elegir los productos con mejor margen, mejorar fichas y pago, recuperar carritos y hacer que los clientes repitan.
+
+### ¿Qué números tiene que enseñarme cada mes?
+
+Ventas y facturación que vienen de sus campañas, coste por pedido, retorno de la inversión publicitaria, ticket medio y qué parte de las ventas viene de clientes que repiten.
+
+### ¿Por qué tengo muchas visitas y pocas ventas?
+
+Suele ser la tienda, no los anuncios: fichas flojas, gastos de envío que aparecen al final, un pago lento o pocas formas de pagar. También puede ser que el anuncio prometa algo distinto de lo que la persona encuentra.
+
+### ¿Sirve el retorno de la inversión publicitaria para decidir?
+
+Ayuda, pero sin mirar el margen engaña. Puedes tener un buen retorno vendiendo productos que casi no te dejan beneficio. Por eso hay que mirarlo junto al coste por pedido y al margen de cada producto.

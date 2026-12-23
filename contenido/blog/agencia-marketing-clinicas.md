@@ -6,6 +6,8 @@ categoria: Clínicas
 mano: agenda
 imagen: /img/blog/agencia-marketing-clinicas.webp
 imagen_alt: Sala de espera de una clínica al anochecer, con sillas granate, mostrador y sombras de persiana
+resumen: Una buena agencia de marketing para clínicas y centros de estética llena tu agenda sin depender de descuentos. Mide citas reales, no clics; vende confianza antes que precio; hace fácil reservar y responde rápido; reduce las citas que se caen con recordatorios; trae de vuelta a quien ya vino; y conoce las normas de la publicidad sanitaria y de estética.
+actualizado: 2026-12-23
 ---
 Si tienes una clínica o un centro de estética, seguro que lo has probado. Lanzas una oferta agresiva, la agenda se llena dos semanas y luego vuelve el hueco. Y los que vinieron por el descuento no vuelven a precio normal.
 
@@ -95,3 +97,25 @@ Cada mes ves cuántas citas trajimos, cuánto costó cada una y cuántas se pres
 Una buena agencia de marketing para clínicas y centros de estética no te hace vivir de ofertas. Mide citas, vende confianza, hace fácil reservar, responde rápido, evita las citas que se caen y trae de vuelta a quien ya vino. Y conoce las normas de tu sector.
 
 Si quieres mirar tu caso, reserva [El Desayuno](/el-desayuno): 30 minutos gratis por videollamada. Revisamos cómo te llegan hoy los pacientes y te llevas tres mejoras por escrito para llenar la agenda.
+
+## Preguntas frecuentes
+
+### ¿Qué hace una agencia de marketing para clínicas?
+
+Consigue citas nuevas con campañas en Meta y Google, mejora cómo se reserva, ayuda a responder rápido, cuida las opiniones y trae de vuelta a los pacientes con recordatorios y avisos. Y mide cada mes cuántas citas trajo y cuánto costó cada una.
+
+### ¿Es malo hacer ofertas en una clínica de estética?
+
+No, si son puntuales y tienen un objetivo, como dar a conocer un tratamiento nuevo. El problema es depender de ellas: atraen a quien busca precio, enseñan a esperar al descuento y dejan poco margen.
+
+### ¿Qué números debo pedir a la agencia cada mes?
+
+Citas nuevas que vienen de sus campañas, coste por cita, citas que se presentan, pacientes que repiten y lo que te deja un paciente en un año. Likes y alcance no sirven para decidir.
+
+### ¿Cómo reduzco las citas que no se presentan?
+
+Con recordatorios automáticos el día antes, por WhatsApp o mensaje, y con la opción de cambiar la cita sin tener que llamar. Así quien no puede venir libera el hueco a tiempo.
+
+### ¿Se pueden usar fotos de antes y después en anuncios?
+
+Depende del tratamiento y de la normativa que aplique a tu centro. Hay límites en lo que se puede prometer y enseñar en publicidad sanitaria y de estética, así que conviene revisarlo antes de publicarlas.

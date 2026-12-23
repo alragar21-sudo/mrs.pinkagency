@@ -6,6 +6,8 @@ categoria: Publicidad
 mano: landing
 imagen: /img/blog/por-que-tu-landing-no-convierte.webp
 imagen_alt: Oficina a oscuras de noche con un ordenador antiguo encendido y un teléfono sobre la mesa
+resumen: Si tu landing recibe visitas pero no contactos, suele ser por uno de estos siete fallos: no se entiende en cinco segundos qué ofreces, no cuenta lo mismo que el anuncio, tiene demasiadas salidas, el formulario pide demasiado, no hay pruebas de que funcionas, el botón no dice lo que pasa o va mal en el móvil.
+actualizado: 2026-12-23
 ---
 Los anuncios funcionan. La gente hace clic. Llega a tu página. Y ahí se acaba todo: nadie rellena el formulario, nadie escribe, nadie reserva.
 
@@ -106,3 +108,21 @@ Si tu landing recibe visitas pero no contactos, revisa estos siete puntos: que s
 Las landings que convierten no son las más bonitas. Son las más claras. Si quieres ver cómo trabajamos las páginas y las campañas, está todo en [El Golpe](/servicios).
 
 ¿Prefieres que la miremos juntas? En El Desayuno revisamos tu landing, tus anuncios y tus datos en 30 minutos, y te llevas tres mejoras por escrito. Sin compromiso.
+
+## Preguntas frecuentes
+
+### ¿Qué es una landing page?
+
+Una página pensada para una sola acción, como reservar una llamada, pedir presupuesto o descargar algo. A diferencia de la web general, quita distracciones para que la persona dé ese paso.
+
+### ¿Cuál es una buena tasa de conversión de una landing?
+
+Depende mucho del sector, de la oferta y de lo que pidas. Más útil que compararte con una cifra general es medir la tuya y ver si mejora con cada cambio.
+
+### ¿Cuántos campos debe tener el formulario?
+
+Los mínimos para poder atender a la persona. Cada campo que no necesitas de verdad hace que alguien se vaya.
+
+### ¿Cómo sé qué fallo tiene mi landing?
+
+Mira cuánta gente baja por la página, cuánta empieza el formulario y cuánta lo termina, y revísala en el móvil. Cada dato te señala uno de los siete fallos.

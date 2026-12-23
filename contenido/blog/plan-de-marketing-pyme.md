@@ -6,6 +6,8 @@ categoria: Estrategia
 mano: plan
 imagen: /img/blog/plan-de-marketing-pyme.webp
 imagen_alt: Servilleta con un plan dibujado a boli entre dos cafés en una cafetería, con neón rojo en la ventana
+resumen: Un plan de marketing para una pyme tiene que tener seis piezas: un objetivo de negocio con número y fecha, un cliente bien definido, una razón clara para elegirte, dos o tres canales, un presupuesto con calendario y unos pocos números para medir. Todo lo demás es opcional. Se puede hacer en una tarde y se revisa cada mes.
+actualizado: 2026-12-23
 ---
 Muchas pymes tienen un plan de marketing. Pocas lo usan. Suele ser un documento larguísimo que alguien hizo con mucha ilusión, se presentó una vez y se quedó en una carpeta.
 
@@ -109,3 +111,21 @@ Si quieres ver cómo lo trabajamos nosotras, está todo en [El Plan](/servicios)
 Un buen plan de marketing para una pyme tiene seis piezas: un objetivo con número, un cliente bien definido, una razón para elegirte, dos o tres canales, presupuesto con calendario y unos pocos números para medir. Todo lo demás es opcional.
 
 ¿Prefieres no hacerlo sola? En El Desayuno revisamos juntas tu web, tus anuncios y tus datos en 30 minutos, y te llevas tres mejoras por escrito para empezar tu plan con buen pie.
+
+## Preguntas frecuentes
+
+### ¿Qué debe incluir un plan de marketing para una pyme?
+
+Objetivo con número y fecha, cliente ideal, propuesta de valor, canales, presupuesto con calendario y métricas. Con esas seis piezas ya tienes un plan útil.
+
+### ¿Qué sobra en un plan de marketing?
+
+Documentos de decenas de páginas, análisis que nadie vuelve a leer, demasiados canales a la vez y métricas que no ayudan a decidir.
+
+### ¿Cada cuánto hay que revisar el plan?
+
+Los números, cada mes. El plan completo, cada trimestre o cuando cambie algo importante en el negocio.
+
+### ¿Puedo hacer el plan de marketing yo sola?
+
+Sí. Con las seis piezas y una tarde tranquila puedes tener un primer plan. Una mirada externa ayuda a ver lo que desde dentro cuesta ver.

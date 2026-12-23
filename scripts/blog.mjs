@@ -8,7 +8,12 @@
 //   categoria: Estrategia
 //   mano: plan                   (palabra del título que va en manuscrita, opcional)
 //   borrador: true               (opcional: no se publica)
+//   resumen: Respuesta rápida de 40-70 palabras que sale arriba del artículo (GEO)
+//   actualizado: 2026-12-23      (opcional: fecha de la última revisión)
 //   ---
+// Al final del cuerpo, «## Preguntas frecuentes» con cada pregunta en «### ¿…?» y su respuesta
+// en un párrafo: se pintan visibles y además salen como FAQPage en los datos estructurados.
+// Con dos o más «##» se pone arriba un índice «En este artículo».
 // El nombre del archivo es la URL: contenido/blog/mi-articulo.md → /blog/mi-articulo
 import fs from 'node:fs';
 import path from 'node:path';
@@ -33,6 +38,8 @@ function enLinea(t) {
     .replace(/(^|[^*])\*([^*\s][^*]*)\*/g, '$1<em>$2</em>');
 }
 
+const ancla = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
 function markdown(md) {
   const out = []; let lista = null, parrafo = [];
   const cierraP = () => { if (parrafo.length) { out.push(`<p>${enLinea(parrafo.join(' '))}</p>`); parrafo = []; } };
@@ -41,7 +48,7 @@ function markdown(md) {
     const l = linea.trimEnd();
     let m;
     if (!l.trim()) { cierraP(); cierraL(); continue; }
-    if ((m = l.match(/^(#{2,3})\s+(.*)/))) { cierraP(); cierraL(); const n = m[1].length; out.push(`<h${n} class="${n === 2 ? 't-m' : 't-s'}">${enLinea(m[2])}</h${n}>`); continue; }
+    if ((m = l.match(/^(#{2,3})\s+(.*)/))) { cierraP(); cierraL(); const n = m[1].length; out.push(`<h${n} class="${n === 2 ? 't-m' : 't-s'}"${n === 2 ? ` id="${ancla(m[2])}"` : ''}>${enLinea(m[2])}</h${n}>`); continue; }
     if ((m = l.match(/^>\s?(.*)/))) { cierraP(); cierraL(); out.push(`<blockquote>${enLinea(m[1])}</blockquote>`); continue; }
     if ((m = l.match(/^[-*]\s+(.*)/))) { cierraP(); if (lista && lista.tipo !== 'ul') cierraL(); lista = lista || { tipo: 'ul', items: [] }; lista.items.push(m[1]); continue; }
     if ((m = l.match(/^\d+\.\s+(.*)/))) { cierraP(); if (lista && lista.tipo !== 'ol') cierraL(); lista = lista || { tipo: 'ol', items: [] }; lista.items.push(m[1]); continue; }
@@ -192,6 +199,17 @@ const cta = `
   <a href="/el-desayuno" class="btn btn-acento">Reserva tus 30 minutos gratis</a>
 </aside>`;
 
+// Preguntas frecuentes: la sección «## Preguntas frecuentes» del cuerpo, con «### pregunta» + respuesta.
+function preguntas(cuerpo) {
+  const m = cuerpo.match(/^## Preguntas frecuentes\s*\n([\s\S]*?)(?=^## |(?![\s\S]))/m);
+  if (!m) return [];
+  return m[1].split(/^### /m).slice(1).map((b) => {
+    const [q, ...r] = b.split('\n');
+    return { q: q.trim(), a: r.join(' ').replace(/\s+/g, ' ').trim() };
+  }).filter((f) => f.q && f.a);
+}
+const textoPlano = (t) => t.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/\*\*?([^*]+)\*\*?/g, '$1');
+
 function articulo(p, todos) {
   const url = `${DOMINIO}/blog/${p.slug}`;
   const ld = { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: p.titulo, description: p.descripcion,
@@ -200,20 +218,28 @@ function articulo(p, todos) {
     publisher: { '@type': 'Organization', '@id': `${DOMINIO}/#agencia`, name: 'Mrs. Pink Agency', url: DOMINIO } };
   const og = p.imagen ? (fs.existsSync(path.join(RAIZ, p.imagen.replace(/\.webp$/, '.jpg'))) ? p.imagen.replace(/\.webp$/, '.jpg') : p.imagen) : '';
   if (og) ld.image = DOMINIO + og;
-  const extra = `<meta property="og:image" content="${DOMINIO}${og || '/img/og-es.jpg'}">\n<meta name="twitter:card" content="summary_large_image">\n` + `<meta property="article:published_time" content="${p.fecha}">\n<script type="application/ld+json">${JSON.stringify(ld)}</script>\n`;
+  if (p.resumen) ld.abstract = textoPlano(p.resumen);
+  const faqs = preguntas(p.cuerpo);
+  const ldFaq = faqs.length ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: textoPlano(f.q), acceptedAnswer: { '@type': 'Answer', text: textoPlano(f.a) } })) })}</script>\n` : '';
+  const h2s = [...p.cuerpo.matchAll(/^## (.*)$/gm)].map((x) => x[1].trim());
+  const indice = h2s.length >= 2 ? `<nav class="blog-indice" aria-label="En este artículo"><p class="blog-caja-titulo">En este artículo</p><ol>${h2s.map((h) => `<li><a href="#${ancla(h)}">${enLinea(h)}</a></li>`).join('')}</ol></nav>` : '';
+  const resumen = p.resumen ? `<div class="blog-resumen"><p class="blog-caja-titulo">Respuesta rápida</p><p>${enLinea(p.resumen)}</p></div>` : '';
+  const extra = `<meta property="og:image" content="${DOMINIO}${og || '/img/og-es.jpg'}">\n<meta name="twitter:card" content="summary_large_image">\n` + `<meta property="article:published_time" content="${p.fecha}">\n<script type="application/ld+json">${JSON.stringify(ld)}</script>\n` + ldFaq;
   const mas = todos.filter((o) => o.slug !== p.slug).slice(0, 3);
   return cabecera(`${p.titulo} · Mrs. Pink Agency`, p.descripcion, url, extra) + `
 <div class="oscuro grano">
   <section class="wrap" style="padding-top:72px;padding-bottom:112px">
     <p class="kicker" style="color:var(--acento)"><a href="/blog" style="text-decoration:none">Blog</a>${p.categoria ? ' · ' + esc(p.categoria) : ''}</p>
     <h1 class="t-xl" style="max-width:900px;margin-top:20px">${tituloConMano(p)}</h1>
-    <p class="small suave" style="margin-top:28px"><time datetime="${p.fecha}">${fechaLarga(p.fecha)}</time> · ${p.minutos} min de lectura</p>
+    <p class="small suave" style="margin-top:28px"><time datetime="${p.fecha}">${fechaLarga(p.fecha)}</time>${p.actualizado && p.actualizado !== p.fecha ? ` · Actualizado el <time datetime="${p.actualizado}">${fechaLarga(p.actualizado)}</time>` : ''} · ${p.minutos} min de lectura · Por <a href="/sobre-mi" style="color:inherit">Alba, fundadora de Mrs. Pink Agency</a></p>
   </section>
 </div>
 
 <div class="wrap blog-portada-wrap">${portadaArte(p, 'blog-portada')}</div>
 
 <article class="wrap blog-texto">
+${resumen}
+${indice}
 ${markdown(p.cuerpo)}
 ${cta}
 </article>
