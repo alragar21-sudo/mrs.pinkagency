@@ -273,13 +273,13 @@ a{color:inherit}a:hover{color:var(--granate)}
   .marcas-fijas li:not(:last-child)::after{content:"";width:5px;height:5px;border-radius:999px;background:var(--acento);margin:0 12px}
 }
 
-/* Banner de la home con foto de fondo (21 dic 2026) */
+/* Banner de la home con foto de fondo (21 dic 2026; foto de cine de los 90 elegida por Alba el 23 dic) */
 .hero-foto{position:relative;overflow:hidden;background:#530F0E}
-.hero-foto-img{position:absolute;inset:0;background:url(/img/home/banner-desayuno.webp) center/cover no-repeat}
+.hero-foto-img{position:absolute;inset:0;background:url(/img/home/banner-cine.webp) center/cover no-repeat}
 .hero-foto-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#530F0EF5 0%,#530F0EE0 42%,#530F0E55 75%,#530F0E30)}
 .hero-foto>section{position:relative}
 @media(max-width:860px){
   .hero-foto>section{min-height:0!important}
-  .hero-foto-img{background-image:url(/img/home/banner-desayuno-900.webp);background-position:70% center}
+  .hero-foto-img{background-image:url(/img/home/banner-cine-900.webp);background-position:center}
   .hero-foto-img::after{background:linear-gradient(180deg,#530F0EE6 0%,#530F0ED0 55%,#530F0EB0 100%)}
 }
