@@ -110,3 +110,8 @@ a{color:inherit}a:hover{color:var(--granate)}
 .idioma a[aria-current]:hover{color:var(--granate)}
 .idioma a:focus-visible{outline:2px solid var(--acento);outline-offset:2px}
 @media (max-width:760px){.nav-acciones{gap:6px}}
+
+/* Fotos de cine (23 dic 2026), igual que .foto-servicio de web.css */
+.foto-servicio{display:block;margin:0 0 64px;border-radius:24px;overflow:hidden;background:#30150E}
+.foto-servicio img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
+@media(max-width:760px){.foto-servicio{margin-bottom:40px;border-radius:18px}.foto-servicio img{aspect-ratio:4/3}}

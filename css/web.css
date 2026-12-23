@@ -288,3 +288,7 @@ a{color:inherit}a:hover{color:var(--granate)}
 .foto-servicio{display:block;margin:0 0 64px;border-radius:24px;overflow:hidden;background:#30150E}
 .foto-servicio img{display:block;width:100%;height:auto;aspect-ratio:1568/672;object-fit:cover}
 @media(max-width:760px){.foto-servicio{margin-bottom:40px;border-radius:18px}.foto-servicio img{aspect-ratio:4/3}}
+
+/* Fotos de cine en formato 2:1 (23 dic 2026) */
+.foto-ancha img{aspect-ratio:2/1}
+@media(max-width:760px){.foto-ancha img{aspect-ratio:4/3}}
