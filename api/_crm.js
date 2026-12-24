@@ -3,7 +3,7 @@
 // Nunca rompe el formulario: si el CRM no responde, el lead sigue llegando por email y al calendario.
 
 const ETIQ = {
-  negocio: '¿Negocio o marca personal?', inversion: 'Presupuesto para marketing', plazo: '¿Cuándo quiere empezar?', reto: '¿Qué le preocupa?',
+  negocio: '¿Negocio o marca personal?', inversion: 'Presupuesto para marketing', plazo: '¿Cuándo quiere empezar?', quien: '¿Quién lleva su marketing?', reto: '¿Qué le preocupa?',
   servicio: '¿Qué necesita?', mensaje: 'Mensaje', rrss: 'Redes sociales', resultado: 'Resultado del formulario', idioma: 'Idioma',
 };
 
