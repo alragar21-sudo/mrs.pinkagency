@@ -30,7 +30,8 @@
 .pd-servicios{display:flex;flex-direction:column}
 .pd-servicio{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;padding:56px 0;border-top:1px solid #30150E26}
 .pd-servicio:last-child{padding-bottom:0}
-.pd-foto img{display:block;width:100%;height:100%;min-height:320px;object-fit:cover;border-radius:24px;background:var(--cacao)}
+.pd-foto{display:block}
+.pd-foto img{display:block;width:100%;height:100%;min-height:320px;max-height:440px;object-position:50% 85%;object-fit:cover;border-radius:24px;background:var(--cacao)}
 .pd-texto{display:flex;flex-direction:column;gap:12px;min-width:0}
 .pd-problema{margin:0;font-size:clamp(26px,2.8vw,36px);font-weight:500;letter-spacing:-0.03em;line-height:1.15;color:var(--granate)}
 .oscuro .pd-problema{color:var(--acento)}
@@ -50,7 +51,7 @@
 @media (max-width:860px){
   .pd-servicio,.pd-software{grid-template-columns:minmax(0,1fr);gap:24px}
   .pd-servicio{padding:40px 0}
-  .pd-foto img{height:auto;min-height:0;aspect-ratio:4/3;border-radius:18px}
+  .pd-foto img{height:auto;min-height:0;max-height:none;aspect-ratio:4/3;border-radius:18px}
 }
 @media (max-width:760px){
   .pd .dp-fijo{right:88px} /* deja sitio al botón de WhatsApp */
