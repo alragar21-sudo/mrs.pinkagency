@@ -11,6 +11,8 @@
   if (!pagina || !form || !wrap || !ok) return;
 
   var tipo = form.getAttribute('data-pasos');
+  var en = (document.documentElement.lang || 'es').slice(0, 2) === 'en';
+  var pixel = !form.hasAttribute('data-sin-pixel');
   var tarjeta = wrap.parentElement;
   var pasos = Array.prototype.slice.call(form.querySelectorAll('[data-paso]'));
   var total = pasos.length, actual = 1, enviando = false;
@@ -22,7 +24,7 @@
     pasos.forEach(function (p, i) { p.hidden = i !== n - 1; });
     wrap.querySelectorAll('[data-solo-datos]').forEach(function (e) { e.hidden = n !== 1; });
     wrap.querySelector('[data-solo-preguntas]').hidden = n !== 2;
-    wrap.querySelector('[data-paso-txt]').textContent = 'Paso ' + n + ' de ' + total;
+    wrap.querySelector('[data-paso-txt]').textContent = (en ? 'Step ' : 'Paso ') + n + (en ? ' of ' : ' de ') + total;
     wrap.querySelector('[data-paso-barra]').style.width = Math.round(n / total * 100) + '%';
     error.hidden = true;
     var foco = pasos[n - 1].querySelector('.dp-opcion[aria-pressed="true"], .dp-opcion, input');
@@ -36,11 +38,11 @@
     enviando = true;
     error.hidden = true;
     var texto = boton.textContent;
-    boton.disabled = true; boton.textContent = 'Enviando…';
+    boton.disabled = true; boton.textContent = en ? 'Sending…' : 'Enviando…';
     var datos = {};
     new FormData(form).forEach(function (v, k) { datos[k] = v; });
     Object.keys(respuestas).forEach(function (k) { datos[k] = respuestas[k].join(' · '); });
-    datos.origen = origen; datos.resultado = resultado; datos.idioma = 'es';
+    datos.origen = origen; datos.resultado = resultado; datos.idioma = en ? 'en' : 'es';
     datos.fuente = form.getAttribute('data-fuente');
     fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(datos) })
       .then(function (r) { if (!r.ok) throw new Error('envio'); return true; })
@@ -48,7 +50,7 @@
       .then(function (bien) {
         enviando = false; boton.disabled = false; boton.textContent = texto;
         if (bien) { despues(); return; }
-        error.textContent = 'Ups, no se ha podido enviar. Prueba otra vez o escríbenos a info@mrspinkagency.com.';
+        error.textContent = en ? 'Oops, it didn’t go through. Try again or email us at info@mrspinkagency.com.' : 'Ups, no se ha podido enviar. Prueba otra vez o escríbenos a info@mrspinkagency.com.';
         error.hidden = false;
       });
   }
@@ -61,7 +63,7 @@
     if (!boton) return;
     if (actual === 1) {
       enviar(tipo, 'Ha dejado sus datos, aún no ha respondido las preguntas', boton, function () {
-        fbq('track', 'Lead', { content_name: tipo });
+        if (window.fbq) fbq('track', 'Lead', { content_name: tipo });
         var nombre = form.elements.nombre.value.trim().split(/\s+/)[0];
         wrap.querySelector('[data-nombre]').textContent = nombre ? ', ' + nombre : '';
         ir(2);
@@ -93,9 +95,10 @@
   form.querySelectorAll('[data-atras]').forEach(function (b) { b.addEventListener('click', function () { ir(actual - 1); }); });
 
   // Vienen del formulario instantáneo de Meta: ya tenemos sus datos.
-  if (new URLSearchParams(location.search).has('gracias')) {
+  var yaRecibido = document.querySelector('[data-ya-recibido]');
+  if (yaRecibido && new URLSearchParams(location.search).has('gracias')) {
     wrap.hidden = true;
-    document.querySelector('[data-ya-recibido]').hidden = false;
+    yaRecibido.hidden = false;
     pagina.classList.add('ya-enviado');
   }
 
@@ -112,6 +115,7 @@
 
   // Píxel de Meta: PageView al cargar y Lead al dejar los datos (paso 1).
   // Respeta el banner de cookies de main.js: no manda nada hasta que se pulsa «Aceptar».
+  if (!pixel) return;
   var acepta = false;
   try { acepta = localStorage.getItem('mp-cookies') === 'si'; } catch (e) {}
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');

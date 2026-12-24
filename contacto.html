@@ -23,6 +23,9 @@
 <link rel="preload" href="/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/fuentes.css">
 <link rel="stylesheet" href="css/web.css">
+<link rel="stylesheet" href="/css/desayuno-prueba.css">
+<link rel="stylesheet" href="/css/pedir.css">
+<link rel="stylesheet" href="/css/contacto.css">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="es" href="https://mrspinkagency.com/contacto">
 <link rel="alternate" hreflang="en" href="https://mrspinkagency.com/en/contact">
@@ -60,33 +63,57 @@
         <dt style="color:var(--acento);font-weight:600">Redes</dt><dd style="margin:0;display:flex;gap:20px"><a href="https://www.instagram.com/mrs.pinkagency/">Instagram</a><a href="https://www.linkedin.com/company/mrs-pink-agency/">LinkedIn</a></dd>
       </dl>
     </div>
-    <div style="flex:1 1 480px;min-width:0;border-radius:32px;padding:clamp(24px,4vw,44px);background:var(--granate-hondo)">
-      <div data-form-wrap>
-        <form data-form="contacto" style="display:flex;flex-direction:column;gap:20px">
-          <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-          <div class="row" style="gap:20px">
-            <div class="campo" style="flex:1 1 180px"><label for="c-nombre">Tu nombre</label><input id="c-nombre" name="nombre" required type="text" autocomplete="name" placeholder="Marta García"></div>
-            <div class="campo" style="flex:1 1 180px"><label for="c-email">Tu email</label><input id="c-email" name="email" required type="email" autocomplete="email" placeholder="marta@tuempresa.com"></div>
-          </div>
-          <div class="campo"><label for="c-empresa">Tu web o tu Instagram</label><input id="c-empresa" name="web" type="text" placeholder="tuempresa.com"></div>
-          <div class="campo">
-            <label for="c-servicio">¿Qué te hace falta?</label>
-            <select id="c-servicio" name="servicio">
-              <option>Un plan: no sé por dónde tirar</option>
-              <option>Más clientes: necesito publicidad que funcione</option>
-              <option>Que repitan: software de gestión de clientes, email y datos</option>
-              <option>Un poco de todo</option>
-            </select>
-          </div>
-          <div class="campo"><label for="c-msg">Cuéntanos en dos frases</label><textarea id="c-msg" name="mensaje" rows="4" placeholder="Qué vendes, a quién y qué te preocupa ahora mismo"></textarea></div>
-          <label style="display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.5;color:var(--fondo)"><input type="checkbox" name="privacidad" required style="width:18px;height:18px;margin-top:2px;accent-color:#EEABC5"> He leído y acepto la <a href="/privacidad" style="color:var(--acento)">política de privacidad</a>.</label>
-          <div><button type="submit" class="btn btn-acento">Enviar mensaje</button></div>
-        </form>
-      </div>
-      <div data-form-ok hidden>
-        <div style="display:flex;flex-direction:column;gap:16px;padding:8px 0">
-          <p class="t-l">Mensaje&nbsp;&nbsp;<span class="mano" style="color:var(--acento)">enviado.</span></p>
-          <p class="lead">Lo leemos hoy mismo y te respondemos en menos de 24 horas.</p>
+    <div class="dp-hero-form pd" style="flex:1 1 480px;min-width:0">
+      <div class="dp-quiz dp-quiz-claro">
+        <div data-form-wrap>
+          <p class="dp-quiz-titulo" data-solo-datos>Escríbenos</p>
+          <p class="dp-quiz-sub" data-solo-datos>Tus datos y dos preguntas rápidas. Un minuto.</p>
+          <p class="pd-gracias" data-solo-preguntas hidden><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10.5l4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Listo<b data-nombre></b>, ya tenemos tus datos. Dos preguntas rápidas y te contestamos mejor.</span></p>
+          <div class="dp-progreso"><span class="dp-progreso-txt" data-paso-txt aria-live="polite">Paso 1 de 3</span><span class="dp-barra" aria-hidden="true"><i data-paso-barra style="width:33%"></i></span></div>
+          <form data-pasos="contacto" data-fuente="Web · contacto" data-sin-pixel novalidate>
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+            <fieldset class="dp-paso" data-paso="1">
+              <legend class="dp-pregunta">¿A quién contestamos?</legend>
+              <div class="dp-campos">
+                <div class="campo"><label for="c-nombre">Tu nombre</label><input id="c-nombre" name="nombre" required type="text" autocomplete="name" placeholder="Marta García"></div>
+                <div class="campo"><label for="c-email">Tu email</label><input id="c-email" name="email" required type="email" autocomplete="email" placeholder="marta@tuempresa.com"></div>
+                <div class="campo"><label for="c-tel">Tu móvil o WhatsApp</label><input id="c-tel" name="telefono" required type="tel" autocomplete="tel" inputmode="tel" placeholder="+34 600 000 000"></div>
+                <label class="dp-check"><input type="checkbox" name="privacidad" required><span>Acepto la <a href="/privacidad">política de privacidad</a> y que Mrs. Pink Agency me escriba sobre este mensaje.</span></label>
+              </div>
+              <div class="dp-acciones"><button type="submit" class="btn btn-oscuro">Enviar y seguir →</button></div>
+            </fieldset>
+            <fieldset class="dp-paso" data-paso="2" hidden>
+              <legend class="dp-pregunta">¿Qué te gustaría arreglar?</legend>
+              <p class="dp-ayuda">Elige lo que más se parezca a lo tuyo.</p>
+              <div class="dp-opciones">
+                <button type="button" class="dp-opcion" data-set="servicio" data-valor="Más clientes"><span class="dp-letra">A</span>Necesito más clientes</button>
+                <button type="button" class="dp-opcion" data-set="servicio" data-valor="Web nueva o mejorar la que tiene"><span class="dp-letra">B</span>No tengo web, o la mía no me gusta</button>
+                <button type="button" class="dp-opcion" data-set="servicio" data-valor="Que le encuentren en Google (SEO)"><span class="dp-letra">C</span>No me encuentran en Google</button>
+                <button type="button" class="dp-opcion" data-set="servicio" data-valor="Responder antes: WhatsApp con IA"><span class="dp-letra">D</span>No llego a contestar a todo el mundo</button>
+                <button type="button" class="dp-opcion" data-set="servicio" data-valor="Procesos con IA"><span class="dp-letra">E</span>Pierdo horas repitiendo las mismas tareas</button>
+                <button type="button" class="dp-opcion" data-set="servicio" data-valor="Ordenar sus clientes: software de gestión"><span class="dp-letra">F</span>Tengo a mis clientes desordenados</button>
+                <button type="button" class="dp-opcion" data-set="servicio" data-valor="No lo sabe, quiere orientación"><span class="dp-letra">G</span>No lo sé, necesito que me orientéis</button>
+              </div>
+              <button type="button" class="dp-atras" data-atras>← Atrás</button>
+            </fieldset>
+            <fieldset class="dp-paso" data-paso="3" hidden>
+              <legend class="dp-pregunta">Última: cuéntanos un poco más</legend>
+              <p class="dp-ayuda">Así te contestamos con algo útil para ti y no con una respuesta tipo.</p>
+              <div class="dp-campos">
+                <div class="campo"><label for="c-web">Tu web o tu Instagram <span class="pd-opc">(si tienes)</span></label><input id="c-web" name="web" type="text" placeholder="tuempresa.com o @tunegocio"></div>
+                <div class="campo"><label for="c-msg">Cuéntanos en dos frases <span class="pd-opc">(opcional)</span></label><textarea id="c-msg" name="mensaje" rows="3" placeholder="Qué vendes, a quién y qué te preocupa ahora mismo"></textarea></div>
+              </div>
+              <div class="dp-acciones"><button type="submit" class="btn btn-oscuro">Enviar mensaje →</button><button type="button" class="dp-atras" data-atras>← Atrás</button></div>
+            </fieldset>
+          </form>
+          <p class="pd-error" data-error role="alert" hidden></p>
+          <p class="dp-quiz-pie"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="4" y="9" width="12" height="8.5" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M7 9V6.5a3 3 0 016 0V9" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>Sin spam. Tus datos solo sirven para responderte.</p>
+        </div>
+        <div data-form-ok hidden class="pd-ok">
+          <p class="pd-ok-titulo">Mensaje <span class="mano" style="color:var(--granate)">enviado.</span></p>
+          <p>Lo leemos hoy mismo y te respondemos en menos de 24 horas.</p>
+          <p>¿Prefieres hablarlo ya? Reserva una videollamada gratis de 30 minutos.</p>
+          <a href="/el-desayuno" class="btn btn-oscuro">Reserva 30 minutos gratis</a>
         </div>
       </div>
     </div>
@@ -142,5 +169,6 @@
 
 </div>
 <script src="js/main.js"></script>
+<script src="/js/pedir.js"></script>
 </body>
 </html>
