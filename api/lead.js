@@ -14,6 +14,8 @@ const CAMPOS = {
   rrss: 'Redes sociales',
   negocio: '¿Negocio o marca personal?',
   inversion: 'Presupuesto para marketing',
+  plazo: '¿Cuándo quiere empezar?',
+  quien: '¿Quién lleva su marketing?',
   reto: '¿Qué le preocupa?',
   servicio: '¿Qué necesita?',
   mensaje: 'Mensaje',
@@ -62,7 +64,7 @@ export default async function handler(req, res) {
 
   const origen = (data.origen || 'web').toString();
   if (data.idioma) data.idioma = data.idioma === 'en' ? 'Inglés (responder en inglés)' : 'Español';
-  const titulo = (origen === 'sin-hora' ? 'Lead sin reserva: dejó sus datos y aún no ha elegido hora' : origen === 'reserva' ? 'Nueva reserva de El Desayuno' : origen === 'optin' ? 'Nuevo lead del formulario opt-in' : 'Nuevo mensaje de contacto') + (data.idioma && data.idioma.startsWith('Inglés') ? ' (EN)' : '');
+  const titulo = (origen === 'sin-hora' ? 'Lead sin reserva: dejó sus datos y aún no ha elegido hora' : origen === 'reserva' ? 'Nueva reserva de El Desayuno' : origen === 'optin' ? 'Nuevo lead del formulario opt-in' : origen === 'informacion' ? 'Nueva petición de información' : origen === 'presupuesto' ? 'Nueva petición de presupuesto' : origen === 'informacion-respuestas' ? 'Respuestas de su petición de información' : origen === 'presupuesto-respuestas' ? 'Respuestas de su petición de presupuesto' : 'Nuevo mensaje de contacto') + (data.idioma && data.idioma.startsWith('Inglés') ? ' (EN)' : '');
 
   const filas = Object.keys(CAMPOS)
     .filter((k) => data[k])
