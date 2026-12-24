@@ -60,3 +60,5 @@
 - [About](https://mrspinkagency.com/en/about): who is behind the agency
 - [The Breakfast](https://mrspinkagency.com/en/breakfast): free introductory call
 - [Contact](https://mrspinkagency.com/en/contact)
+- [Blog](https://mrspinkagency.com/en/blog): articles on winning customers, advertising, automation and marketing by sector (English versions of the Spanish blog)
+- [RSS feed](https://mrspinkagency.com/en/blog/feed.xml)
