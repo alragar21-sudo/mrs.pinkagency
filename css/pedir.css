@@ -7,7 +7,7 @@
 
 /* ---------- Formulario ---------- */
 .pd .dp-hero{align-items:flex-start}
-.pd .dp-sub{font-size:clamp(19px,1.8vw,24px);line-height:1.4}
+.pd .dp-sub{margin-top:8px;font-size:clamp(19px,1.8vw,24px);line-height:1.4}
 .pd .dp-quiz-claro .dp-quiz-sub{margin:8px 0 22px}
 .pd-grupo{border:0;margin:0;padding:0;min-width:0}
 .pd-grupo legend{padding:0;margin:0 0 10px;font-size:13px;font-weight:600}
