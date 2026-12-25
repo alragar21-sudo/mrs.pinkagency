@@ -3,6 +3,8 @@ titulo: Marketing audit: what to check before you spend another euro
 descripcion: What to check in a marketing audit before you put more money into ads: your numbers, sales, website, ads, follow-up and social media, step by step.
 fecha: 2026-12-25
 categoria: Strategy
+imagen: /img/blog/auditoria-de-marketing.webp
+imagen_alt: Office desk at night with bar-chart reports and a figure circled in red under a desk lamp
 mano: euro
 es: auditoria-de-marketing
 resumen: A marketing audit means checking what works and what doesn't before you spend more. Look at six things: your numbers (what each customer costs you and what they bring in), where your sales come from, whether your website converts, which ads bring real customers, what happens to contacts after the first message and whether your social media helps you sell.

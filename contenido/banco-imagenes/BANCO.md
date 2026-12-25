@@ -90,3 +90,24 @@ Series parecidas a portadas anteriores (mejor no repetir motivo pronto): `ticket
 | ticket-2.jpg | horizontal 16:9 | Ticket arrugado, café solo y pósits rosas con flechas sobre terciopelo granate | gasto, ticket, coste, decisiones, minimalista | libre |
 | ticket-3.jpg | horizontal 16:9 | Ticket arrugado, café solo y pósits rosas con flechas sobre terciopelo granate | gasto, ticket, coste, decisiones, minimalista | libre |
 | ticket-4.jpg | horizontal 16:9 | Ticket arrugado, café solo y pósits rosas con flechas sobre terciopelo granate | gasto, ticket, coste, decisiones, minimalista | libre |
+
+## Serie cine (25 dic 2026): la que toca usar
+
+Desde el 23 dic 2026 las portadas son fotogramas de cine de crímenes de los 90 (luz dura, grano, granate y ámbar, sin gente). Las de terciopelo de arriba ya no encajan con ese estilo: usa estas primero. Generadas el 25 dic a petición de Alba, con cosas de marketing. Variantes descartadas: las que salían borrosas o con aspecto muy falso.
+
+| Archivo | Formato | Qué sale | Temas | Estado |
+| --- | --- | --- | --- | --- |
+| cine-graficas-1.jpg | horizontal 16:9 | Mesa de despacho con informes de barras, una cifra rodeada en rojo, taza y sombras de persiana | resultados, informes, datos, métricas, auditoría | libre |
+| cine-graficas-2.jpg | horizontal 16:9 | Igual, con flexo encendido y más papeles | resultados, informes, datos, métricas, auditoría | usada: auditoria-de-marketing |
+| cine-graficas-3.jpg | horizontal 16:9 | Igual, encuadre cenital con flexo y taza crema | resultados, informes, datos, métricas, ROI | libre |
+| cine-graficas-4.jpg | horizontal 16:9 | Informes de barras bajo un flexo, luz roja de fondo | resultados, informes, datos, comparar, crecer | libre |
+| cine-anuncios-1.jpg | horizontal 16:9 | Pruebas de anuncios impresos, lupa y lápiz rojo bajo persiana roja | anuncios, creatividades, revisar, copy, Meta Ads | libre |
+| cine-anuncios-3.jpg | horizontal 16:9 | Mesa de motel con anuncios y fotos esparcidos, persiana roja | anuncios, creatividades, campañas, ideas | libre |
+| cine-anuncios-4.jpg | horizontal 16:9 | Anuncios y lupa en un despacho, luz ámbar y neón rojo al fondo | anuncios, revisar, detalles, investigar | libre |
+| cine-bar-2.jpg | horizontal 16:9 | Portátil antiguo con una gráfica que sube, whisky, móvil y libreta en la barra de un bar | crecimiento, ventas, Google Ads, resultados, noche | libre |
+| cine-bar-4.jpg | horizontal 16:9 | Portátil con gráfica, libreta con apuntes y whisky en un bar de hotel | crecimiento, analítica, seguimiento, ventas | libre |
+| cine-maletero-2.jpg | horizontal 16:9 | Maletero abierto en una gasolinera con un maletín lleno de informes y folletos | botín, resultados, material, cierre de ventas, propuesta | libre |
+| cine-embudo-2.jpg | horizontal 16:9 | Almacén oscuro con un tablón de corcho con un embudo dibujado y notas, mesa plegable | embudo, funnel, plan, estrategia, proceso | libre |
+| cine-embudo-3.jpg | horizontal 16:9 | Igual, encuadre lateral con silla y bombilla | embudo, funnel, plan, estrategia, captación | libre |
+| cine-storyboard-3.jpg | horizontal 16:9 | Cámara de 8 mm, dos tazas y un storyboard en la mesa de un diner con lluvia | vídeo, contenido, reels, guion, creatividad | libre |
+| cine-storyboard-4.jpg | horizontal 16:9 | Igual, más abierto: ventana con lluvia y neones, banco rojo | vídeo, contenido, redes, guion, idea | libre |

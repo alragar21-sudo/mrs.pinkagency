@@ -3,6 +3,8 @@ titulo: Auditoría de marketing: qué revisar antes de gastar un euro más
 descripcion: Qué revisar en una auditoría de marketing antes de meter más dinero en anuncios: números, ventas, web, anuncios, seguimiento y redes, paso a paso.
 fecha: 2026-12-25
 categoria: Estrategia
+imagen: /img/blog/auditoria-de-marketing.webp
+imagen_alt: Mesa de despacho de noche con informes de barras y una cifra rodeada en rojo bajo un flexo
 mano: euro
 resumen: Una auditoría de marketing es revisar qué funciona y qué no antes de gastar más. Mira seis cosas: tus números (cuánto te cuesta cada cliente y cuánto deja), de dónde vienen las ventas, si tu web convierte, qué anuncios traen clientes de verdad, qué pasa con los contactos después del primer mensaje y si tus redes ayudan a vender.
 ---
