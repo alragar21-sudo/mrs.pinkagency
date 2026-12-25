@@ -40,6 +40,10 @@ export async function enviarAlCRM(req, d, startISO) {
     nombre: d.nombre, email: d.email, tel: d.telefono || d.tel || '', empresa: d.empresa || '', web: d.web || d.rrss || '',
     landing: landingDe(req, d), respuestas, cita: citaMadrid(startISO),
     notas: d.mensaje ? String(d.mensaje).slice(0, 2000) : '',
+    // De qué anuncio viene (utm del enlace): el CRM lo guarda como campaña, conjunto y anuncio.
+    utm_campaign: String(d.utm_campaign || '').slice(0, 200),
+    utm_term: String(d.utm_term || '').slice(0, 200),
+    utm_content: String(d.utm_content || '').slice(0, 200),
   };
   try {
     const r = await fetch(url, {

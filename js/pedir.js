@@ -18,6 +18,16 @@
   var total = pasos.length, actual = 1, enviando = false;
   var respuestas = {};
   var error = wrap.querySelector('[data-error]');
+  // De qué anuncio viene: los anuncios de Meta llevan utm_campaign, utm_term (conjunto) y utm_content (anuncio).
+  // Se guardan en la sesión para no perderlos si navega por la página antes de enviar.
+  var UTM = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+  var utm = {};
+  try {
+    var q = new URLSearchParams(location.search);
+    var guardado = JSON.parse(sessionStorage.getItem('mp_utm') || '{}');
+    UTM.forEach(function (k) { var v = q.get(k) || guardado[k]; if (v) utm[k] = String(v).slice(0, 200); });
+    if (Object.keys(utm).length) sessionStorage.setItem('mp_utm', JSON.stringify(utm));
+  } catch (e) { /* sin sessionStorage */ }
 
   function ir(n) {
     actual = n;
@@ -44,6 +54,7 @@
     Object.keys(respuestas).forEach(function (k) { datos[k] = respuestas[k].join(' · '); });
     datos.origen = origen; datos.resultado = resultado; datos.idioma = en ? 'en' : 'es';
     datos.fuente = form.getAttribute('data-fuente');
+    Object.keys(utm).forEach(function (k) { datos[k] = utm[k]; });
     fetch('/api/lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(datos) })
       .then(function (r) { if (!r.ok) throw new Error('envio'); return true; })
       .catch(function () { return false; })
