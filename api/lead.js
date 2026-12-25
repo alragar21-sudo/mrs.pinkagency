@@ -23,6 +23,8 @@ const CAMPOS = {
   empresa: 'Empresa',
   resultado: 'Resultado del formulario',
   fuente: 'Viene de',
+  utm_campaign: 'Campaña',
+  utm_content: 'Anuncio',
   respuestas: 'Respuestas',
   idioma: 'Idioma de la web',
 };
