@@ -28,7 +28,7 @@ La tarea programada coge el **primer tema sin marcar**, escribe el artículo y l
 - [x] Agencia de marketing para clínicas y centros de estética: llenar la agenda sin vivir de ofertas *[Sector: Clínicas y estética]* · 2026-12-18
 - [x] Cómo responder a tiempo a todos tus clientes sin vivir pegada al móvil · 2026-12-21
 - [x] Webinar, reto o lanzamiento: qué funnel le conviene a tu infoproducto *[Sector: Infoproductores]* · 2026-12-23
-- [ ] Auditoría de marketing: qué revisar antes de gastar un euro más
+- [x] Auditoría de marketing: qué revisar antes de gastar un euro más · 2026-12-25
 - [ ] Publicidad en Meta para ecommerce: campañas que venden y campañas que solo gastan *[Sector: Ecommerce]*
 - [ ] Recordatorios automáticos de citas: menos ausencias, más ventas
 - [ ] Asistente de WhatsApp con IA para hoteles y alojamientos: reservas y dudas a cualquier hora *[Sector: Hoteles]*
