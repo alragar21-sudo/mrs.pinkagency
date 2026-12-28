@@ -101,7 +101,7 @@ Desde el 23 dic 2026 las portadas son fotogramas de cine de crímenes de los 90 
 | cine-graficas-2.jpg | horizontal 16:9 | Igual, con flexo encendido y más papeles | resultados, informes, datos, métricas, auditoría | usada: auditoria-de-marketing |
 | cine-graficas-3.jpg | horizontal 16:9 | Igual, encuadre cenital con flexo y taza crema | resultados, informes, datos, métricas, ROI | libre |
 | cine-graficas-4.jpg | horizontal 16:9 | Informes de barras bajo un flexo, luz roja de fondo | resultados, informes, datos, comparar, crecer | libre |
-| cine-anuncios-1.jpg | horizontal 16:9 | Pruebas de anuncios impresos, lupa y lápiz rojo bajo persiana roja | anuncios, creatividades, revisar, copy, Meta Ads | libre |
+| cine-anuncios-1.jpg | horizontal 16:9 | Pruebas de anuncios impresos, lupa y lápiz rojo bajo persiana roja | anuncios, creatividades, revisar, copy, Meta Ads | usada: meta-ads-para-ecommerce |
 | cine-anuncios-3.jpg | horizontal 16:9 | Mesa de motel con anuncios y fotos esparcidos, persiana roja | anuncios, creatividades, campañas, ideas | libre |
 | cine-anuncios-4.jpg | horizontal 16:9 | Anuncios y lupa en un despacho, luz ámbar y neón rojo al fondo | anuncios, revisar, detalles, investigar | libre |
 | cine-bar-2.jpg | horizontal 16:9 | Portátil antiguo con una gráfica que sube, whisky, móvil y libreta en la barra de un bar | crecimiento, ventas, Google Ads, resultados, noche | libre |
