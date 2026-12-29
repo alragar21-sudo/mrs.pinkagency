@@ -386,7 +386,7 @@ function sitemap(posts, postsEn) {
   ];
   // Fecha de la última revisión de las páginas fijas (GEO, 23 dic 2026). Cámbiala al tocar su contenido.
   const revisadas = '2026-12-23';
-  const revisadasPagina = { '/agencia-marketing-infoproductores': '2026-12-29', '/agencia-meta-ads': '2026-12-29', '/agencia-meta-ads-valencia': '2026-12-29', '/el-desayuno': '2026-12-29', '/en/breakfast': '2026-12-29' };
+  const revisadasPagina = { '/agencia-marketing-infoproductores': '2026-12-30', '/agencia-meta-ads': '2026-12-30', '/agencia-meta-ads-valencia': '2026-12-30', '/el-desayuno': '2026-12-30', '/en/breakfast': '2026-12-30' };
   const urls = paginas.map(([u]) => `  <url><loc>${DOMINIO}${u === '/' ? '/' : u}</loc><lastmod>${revisadasPagina[u] || revisadas}</lastmod></url>`)
     .concat(posts.map((p) => `  <url><loc>${DOMINIO}/blog/${p.slug}</loc><lastmod>${p.actualizado || p.fecha}</lastmod></url>`))
     .concat(postsEn.map((p) => `  <url><loc>${DOMINIO}/en/blog/${p.slug}</loc><lastmod>${p.actualizado || p.fecha}</lastmod></url>`));
