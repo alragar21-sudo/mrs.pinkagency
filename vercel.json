@@ -8,6 +8,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.mrspinkagency.com"
+        }
+      ],
+      "destination": "https://mrspinkagency.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -32,6 +43,11 @@
       "source": "/el-desayuno-opt-paid-confianza",
       "destination": "/el-desayuno-opt-paid",
       "permanent": false
+    },
+    {
+      "source": "/blog/agencia-marketing-infoproductores",
+      "destination": "/agencia-marketing-infoproductores",
+      "permanent": true
     }
   ],
   "headers": [

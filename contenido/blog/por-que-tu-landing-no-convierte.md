@@ -13,7 +13,7 @@ Los anuncios funcionan. La gente hace clic. Llega a tu página. Y ahí se acaba 
 
 Cuando esto pasa, lo normal es echarle la culpa a los anuncios. Se cambia la creatividad, se toca el público, se sube el presupuesto. Pero muchas veces el problema no está en el anuncio. **Está en la página a la que lleva.**
 
-Una landing es la página donde aterriza alguien que ya ha mostrado interés. Su único trabajo es convertir ese interés en una acción: un contacto, una reserva, una compra. Si no lo consigue, estás pagando por traer gente a una puerta cerrada.
+Una [landing](/diseno-de-landing-pages) es la página donde aterriza alguien que ya ha mostrado interés. Su único trabajo es convertir ese interés en una acción: un contacto, una reserva, una compra. Si no lo consigue, estás pagando por traer gente a una puerta cerrada.
 
 Estos son los siete fallos que más nos encontramos cuando revisamos landings. La buena noticia es que casi todos se arreglan sin rehacer la página entera.
 

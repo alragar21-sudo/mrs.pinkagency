@@ -10,7 +10,10 @@
 //   borrador: true               (opcional: no se publica)
 //   resumen: Respuesta rápida de 40-70 palabras que sale arriba del artículo (GEO)
 //   actualizado: 2026-12-23      (opcional: fecha de la última revisión)
+//   redirige: /pagina           (opcional: el artículo se fusionó con esa página; no se publica.
+//                                Pon también la redirección 301 en vercel.json)
 //   ---
+// Una línea {{calculadora}} en el cuerpo pinta la calculadora de coste por cliente (js/calculadora.js).
 // Al final del cuerpo, «## Preguntas frecuentes» con cada pregunta en «### ¿…?» y su respuesta
 // en un párrafo: se pintan visibles y además salen como FAQPage en los datos estructurados.
 // Con dos o más «##» se pone arriba un índice «En este artículo».
@@ -58,7 +61,17 @@ function enLinea(t) {
 
 const ancla = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-function markdown(md) {
+// Calculadora de coste por cliente. Las cuentas las hace js/calculadora.js en el navegador; no se envía nada.
+function calculadora(L = IDIOMAS.es) {
+  const T = L.lang === 'en'
+    ? { gasto: 'Ad spend (€)', leads: 'Contacts', clientes: 'New customers', margen: 'Margin per customer (€)', cpl: 'Cost per lead', cpc: 'Cost per customer', cierre: 'Contacts who buy', nota: 'Example figures. Change them for yours: nothing is sent or saved.' }
+    : { gasto: 'Inversión en anuncios (€)', leads: 'Contactos', clientes: 'Clientes nuevos', margen: 'Margen por cliente (€)', cpl: 'Coste por lead', cpc: 'Coste por cliente', cierre: 'Contactos que compran', nota: 'Cifras de ejemplo. Cámbialas por las tuyas: no se envía ni se guarda nada.' };
+  const campo = (k, v) => `<label>${T[k]}<input type="number" inputmode="decimal" min="0" step="any" name="${k}" value="${v}"></label>`;
+  return `<form class="calc" data-calculadora><div class="calc-campos">${campo('gasto', 1000)}${campo('leads', 100)}${campo('clientes', 5)}${campo('margen', 600)}</div>`
+    + `<div class="calc-res" aria-live="polite"><p><span>${T.cpl}</span><strong data-r="cpl">10 €</strong></p><p><span>${T.cpc}</span><strong data-r="cpc">200 €</strong></p><p><span>${T.cierre}</span><strong data-r="cierre">5 %</strong></p><p class="calc-frase" data-r="frase"></p></div><p class="calc-nota">${T.nota}</p></form>\n<script src="/js/calculadora.js" defer></script>`;
+}
+
+function markdown(md, L = IDIOMAS.es) {
   const out = []; let lista = null, parrafo = [];
   const cierraP = () => { if (parrafo.length) { out.push(`<p>${enLinea(parrafo.join(' '))}</p>`); parrafo = []; } };
   const cierraL = () => { if (lista) { out.push(`<${lista.tipo}>${lista.items.map((i) => `<li>${enLinea(i)}</li>`).join('')}</${lista.tipo}>`); lista = null; } };
@@ -66,6 +79,7 @@ function markdown(md) {
     const l = linea.trimEnd();
     let m;
     if (!l.trim()) { cierraP(); cierraL(); continue; }
+    if (l.trim() === '{{calculadora}}') { cierraP(); cierraL(); out.push(calculadora(L)); continue; }
     if ((m = l.match(/^(#{2,3})\s+(.*)/))) { cierraP(); cierraL(); const n = m[1].length; out.push(`<h${n} class="${n === 2 ? 't-m' : 't-s'}"${n === 2 ? ` id="${ancla(m[2])}"` : ''}>${enLinea(m[2])}</h${n}>`); continue; }
     if ((m = l.match(/^>\s?(.*)/))) { cierraP(); cierraL(); out.push(`<blockquote>${enLinea(m[1])}</blockquote>`); continue; }
     if ((m = l.match(/^[-*]\s+(.*)/))) { cierraP(); if (lista && lista.tipo !== 'ul') cierraL(); lista = lista || { tipo: 'ul', items: [] }; lista.items.push(m[1]); continue; }
@@ -309,7 +323,7 @@ function articulo(p, todos, L = IDIOMAS.es, pares) {
 <article class="wrap blog-texto">
 ${resumen}
 ${indice}
-${markdown(p.cuerpo)}
+${markdown(p.cuerpo, L)}
 ${cta(L)}
 </article>
 ${mas.length ? `
@@ -368,20 +382,21 @@ function sitemap(posts, postsEn) {
     ['/', 'es'], ['/servicios'], ['/sobre-mi'], ['/contacto'], ['/el-desayuno'], ['/blog'],
     ['/en'], ['/en/services'], ['/en/about'], ['/en/contact'], ['/en/breakfast'], ['/en/blog'],
     ['/agencia-marketing-infoproductores'], ['/agencia-marketing-hoteles'], ['/agencia-marketing-ecommerce'], ['/agencia-marketing-clinicas'], ['/agencia-marketing-restaurantes'], ['/agencia-marketing-despachos'], ['/agencia-marketing-asesorias-fiscales'], ['/agencia-marketing-academias'],
-    ['/agencia-meta-ads'], ['/agencia-google-ads'], ['/agencia-seo'], ['/agencia-linkedin-ads'], ['/diseno-de-landing-pages'], ['/chatbot-whatsapp-ia'], ['/automatizacion-de-marketing'], ['/funnel-de-ventas'], ['/estrategia-marketing-digital'], ['/software-gestion-clientes'], ['/diseno-desarrollo-web'],
+    ['/agencia-meta-ads'], ['/agencia-meta-ads-valencia'], ['/agencia-google-ads'], ['/agencia-seo'], ['/agencia-linkedin-ads'], ['/diseno-de-landing-pages'], ['/chatbot-whatsapp-ia'], ['/automatizacion-de-marketing'], ['/funnel-de-ventas'], ['/estrategia-marketing-digital'], ['/software-gestion-clientes'], ['/diseno-desarrollo-web'],
   ];
   // Fecha de la última revisión de las páginas fijas (GEO, 23 dic 2026). Cámbiala al tocar su contenido.
   const revisadas = '2026-12-23';
-  const urls = paginas.map(([u]) => `  <url><loc>${DOMINIO}${u === '/' ? '/' : u}</loc><lastmod>${revisadas}</lastmod></url>`)
+  const revisadasPagina = { '/agencia-marketing-infoproductores': '2026-12-29', '/agencia-meta-ads': '2026-12-29', '/agencia-meta-ads-valencia': '2026-12-29', '/el-desayuno': '2026-12-29', '/en/breakfast': '2026-12-29' };
+  const urls = paginas.map(([u]) => `  <url><loc>${DOMINIO}${u === '/' ? '/' : u}</loc><lastmod>${revisadasPagina[u] || revisadas}</lastmod></url>`)
     .concat(posts.map((p) => `  <url><loc>${DOMINIO}/blog/${p.slug}</loc><lastmod>${p.actualizado || p.fecha}</lastmod></url>`))
     .concat(postsEn.map((p) => `  <url><loc>${DOMINIO}/en/blog/${p.slug}</loc><lastmod>${p.actualizado || p.fecha}</lastmod></url>`));
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
 }
 
-const publica = (lista) => lista.filter((p) => p.borrador !== 'true' && p.fecha <= hoy).sort((a, b) => (a.fecha < b.fecha ? 1 : -1));
+const publica = (lista) => lista.filter((p) => p.borrador !== 'true' && !p.redirige && p.fecha <= hoy).sort((a, b) => (a.fecha < b.fecha ? 1 : -1));
 const todos = fs.readdirSync(FUENTES).filter((f) => f.endsWith('.md')).map((f) => lee(f));
 const publicados = publica(todos);
-const pendientes = todos.filter((p) => !publicados.includes(p));
+const pendientes = todos.filter((p) => !publicados.includes(p) && !p.redirige);
 const todosEn = fs.existsSync(FUENTES_EN) ? fs.readdirSync(FUENTES_EN).filter((f) => f.endsWith('.md')).map((f) => lee(f, FUENTES_EN)) : [];
 const publicadosEn = publica(todosEn);
 for (const p of todosEn) if (p.es && !todos.some((o) => o.slug === p.es)) throw new Error(`blog-en/${p.slug}.md: «es: ${p.es}» no existe en contenido/blog`);

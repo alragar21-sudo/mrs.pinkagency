@@ -8,7 +8,7 @@ es: coste-por-lead-vs-coste-por-cliente
 imagen: /img/blog/coste-por-lead-vs-coste-por-cliente.webp
 imagen_alt: An office at night with a monitor showing bar charts, a calculator with a printed receipt and blind shadows
 resumen: Cost per lead is what you pay for each contact; cost per customer is what you pay for each sale. The first helps you keep an eye on campaigns day to day. The second decides whether your ads make you money, because a cheap lead that never buys ends up expensive. To measure it, record where each contact came from and mark the sales.
-actualizado: 2026-12-23
+actualizado: 2026-12-29
 ---
 You open your ads dashboard and see that each contact costs you 4 euros. It looks brilliant. A month later you check the till and it doesn't add up: you've had lots of form submissions, but hardly any turned into a sale.
 
@@ -34,6 +34,12 @@ Both sums are simple.
 A made-up example to make it clear. You spend 1,000 euros in a month and get 100 contacts. Your cost per lead is 10 euros. Of those 100, 5 end up buying. Your cost per customer is 200 euros.
 
 Same money, two very different numbers. And only the second tells you whether the campaign is worth it.
+
+## Work out your cost per customer
+
+Enter your numbers for one month. Margin is what a customer leaves you after the cost of serving them.
+
+{{calculadora}}
 
 ## Why a cheap lead can end up costing you
 

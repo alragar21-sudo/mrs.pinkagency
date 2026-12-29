@@ -13,7 +13,7 @@ Te escriben por WhatsApp, por Instagram, por el correo y por el formulario de la
 
 El resultado lo conoces: o vives pegada al móvil, o se te escapan mensajes. Y un mensaje sin respuesta muchas veces es un cliente que se va a otro sitio.
 
-La buena noticia es que hay un punto medio. Puedes responder rápido sin estar disponible las 24 horas. Solo hace falta un poco de orden y alguna ayuda automática.
+La buena noticia es que hay un punto medio. Puedes responder rápido sin estar disponible las 24 horas. Solo hace falta un poco de orden y alguna [ayuda automática](/automatizacion-de-marketing).
 
 ## Por qué responder rápido importa tanto
 

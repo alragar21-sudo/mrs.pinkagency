@@ -11,7 +11,7 @@ actualizado: 2026-12-23
 ---
 Si tienes una clínica o un centro de estética, seguro que lo has probado. Lanzas una oferta agresiva, la agenda se llena dos semanas y luego vuelve el hueco. Y los que vinieron por el descuento no vuelven a precio normal.
 
-Vivir de ofertas cansa y deja poco margen. Por eso muchas clínicas buscan una **agencia de marketing para clínicas** que les traiga pacientes de verdad: gente que confía, que paga lo que vale el tratamiento y que repite. Esta guía te ayuda a elegir bien.
+Vivir de ofertas cansa y deja poco margen. Por eso muchas clínicas buscan una [agencia de marketing para clínicas](/agencia-marketing-clinicas) que les traiga pacientes de verdad: gente que confía, que paga lo que vale el tratamiento y que repite. Esta guía te ayuda a elegir bien.
 
 ## Lo que hace distinto el marketing de una clínica
 

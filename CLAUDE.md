@@ -12,7 +12,7 @@ Lee `docs/guia-de-marca.md`. Resumen de lo que no se negocia:
 - **Fotos (23 dic 2026):** Alba cambia la imagen a cine de crímenes de los 90, «no tan rosa cursi»: fotos de Midjourney con luz dura, grano y tonos granate y ámbar, con mujeres de traje oscuro trabajando (no son el equipo real ni Alba). Están en la portada (`img/home/banner-cine*.webp`), en Servicios (`img/servicios/<servicio>.webp` + `-movil.webp`, clase `.foto-servicio`) y en Sobre (`img/sobre/plan-mural`, `maletero-portatil`, `cabina`). `img/sobre/maletero-atardecer` está en las landings `pedir-*`. Sin libres aún: `img/sobre/oficina-ventas` y `equipo-mesa`.
 - **Tono:** de tú, frases cortas, sin jerga. Guiños a *Reservoir Dogs* (Señor Rosa, propina, golpe, botín), como mucho uno por pieza, y nunca imágenes de películas reales.
 - **Sin «CRM»:** en los textos se dice «software de gestión de clientes» (EN: «customer management software»), decidido por Alba el 25 nov 2026. Los nombres de archivo `img/crm/` se quedan.
-- **Nombre:** siempre "Mrs. Pink Agency" (en diálogos y la ficha, "Mrs. Pink" es el personaje). No se menciona ninguna ciudad.
+- **Nombre:** siempre "Mrs. Pink Agency" (en diálogos y la ficha, "Mrs. Pink" es el personaje). No se menciona ninguna ciudad, salvo en `agencia-meta-ads-valencia.html` (29 dic 2026, para captar búsquedas locales).
 
 ## Estructura
 
@@ -52,7 +52,8 @@ Los estilos van en parte en línea (`style="…"`) porque vienen de un diseño h
 ## Hecho (oct 2026)
 
 - **Landing:** sustituidos los marcadores `[Foto de Alba]` (hero) y `[Retrato de Alba]` por la cuenta de El Desayuno y el póster de marca. Componentes `.cuenta` y `.poster` portados a `css/landing.css`. Carga de fuentes recortada a Plus Jakarta Sans + Cedarville Cursive.
-- **Testimonios:** rellenados con 3 testimonios **ficticios** (Laura Méndez · Flora & Co., Diego Narváez · Casa Oliva, Patricia Alonso · Estudio Brota). ⚠️ Sustituir por reales cuando los haya.
+- **Testimonios:** los 3 de relleno eran ficticios y se quitaron el 29 dic 2026 de El Desayuno (ES, EN y optin). No volver a poner testimonios que no sean reales y con permiso; los estilos `.dp-citas` siguen en `css/desayuno-prueba.css`.
+- **SEO orgánico (29 dic 2026):** el artículo «Agencia de marketing para infoproductores» se fusionó con su página de sector (cabecera `redirige` + redirección 301 en `vercel.json`) porque competían en Google. Calculadora de coste por cliente (`{{calculadora}}` + `js/calculadora.js`). Eventos en `dataLayer`: `reserva_desayuno`, `formulario_enviado` y `clic_whatsapp`; falta crear sus etiquetas de GA4 en Tag Manager.
 - **Redes:** enlaces apuntados a `instagram.com/mrs.pinkagency` (confirmado por Alba) y `linkedin.com/company/mrs-pink-agency`. La página de LinkedIn existe (Alba es administradora; resumen escrito el 30 nov 2026) y está en el `sameAs` de la home.
 - **Legal:** creada `privacidad.html` (base) y enlazada desde pies y casillas de los formularios. ⚠️ Faltan datos legales entre corchetes (nombre/NIF/dirección).
 - **SEO:** añadidos `favicon.svg` y `robots.txt`.

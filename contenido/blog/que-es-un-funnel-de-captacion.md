@@ -13,7 +13,7 @@ actualizado: 2026-12-23
 
 Un funnel de captación es, simplemente, **el camino que recorre alguien desde que no te conoce hasta que te compra**. Funnel significa embudo: entra mucha gente por arriba y, en cada paso, se queda una parte. Abajo llegan los que compran.
 
-Tu negocio ya tiene un funnel, aunque no lo hayas dibujado nunca. La pregunta es si está pensado o si ha salido solo.
+Tu negocio ya tiene un funnel, aunque no lo hayas dibujado nunca. La pregunta es si está pensado o si ha salido solo. Si quieres pensarlo con ayuda, es lo que hacemos en [funnel de ventas](/funnel-de-ventas).
 
 ## Los cuatro pasos de cualquier funnel
 

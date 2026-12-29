@@ -13,7 +13,7 @@ Te escribe alguien interesado un martes por la tarde. Estás con otro cliente, l
 
 No fue por precio ni por calidad. Fue por tiempo.
 
-A casi todos los negocios de servicios les pasa lo mismo: el problema no es conseguir contactos, es atenderlos a tiempo y no perderles la pista. Y ahí es donde automatizar ayuda. El miedo habitual es que, al automatizar, el negocio empiece a sonar frío, como una centralita. No tiene por qué. Bien hecho, pasa justo lo contrario: te deja más tiempo para la parte que sí tiene que ser tuya.
+A casi todos los negocios de servicios les pasa lo mismo: el problema no es conseguir contactos, es atenderlos a tiempo y no perderles la pista. Y ahí es donde [automatizar](/automatizacion-de-marketing) ayuda. El miedo habitual es que, al automatizar, el negocio empiece a sonar frío, como una centralita. No tiene por qué. Bien hecho, pasa justo lo contrario: te deja más tiempo para la parte que sí tiene que ser tuya.
 
 ## Qué es automatizar el seguimiento (y qué no)
 

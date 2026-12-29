@@ -218,6 +218,8 @@
           if (res.status === 409) cargarHuecos();
           return;
         }
+        // Evento para Google Tag Manager (sin datos personales)
+        (window.dataLayer = window.dataLayer || []).push({ event: 'reserva_desayuno' });
         cuandoEl.textContent = res.j.cuando || (elegido.dia + T.a + elegido.hora);
         meetEl.innerHTML = '<a href="' + escapeAttr(enlaceCalendario(elegido.iso, res.j.meet)) + '" target="_blank" rel="noopener" class="btn btn-acento" style="margin-top:4px">' + T.meet + '</a>';
         hide(cal); show(okBox); okBox.setAttribute('tabindex', '-1'); okBox.focus();

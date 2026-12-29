@@ -13,7 +13,7 @@ Tienes un curso, una mentoría o un programa. Sabes que funciona. Ahora te toca 
 
 Las tres cosas funcionan. Pero no funcionan igual para todos. Elegir mal el funnel es una de las formas más rápidas de gastar dinero en anuncios y quedarte con pocas ventas y mucho cansancio.
 
-Si todavía no tienes claro qué es un funnel, empieza por [qué es un funnel de captación, explicado con un ejemplo](/blog/que-es-un-funnel-de-captacion). Aquí vamos a lo práctico: cuál te conviene a ti.
+Si todavía no tienes claro qué es un funnel, empieza por [qué es un funnel de captación, explicado con un ejemplo](/blog/que-es-un-funnel-de-captacion). Aquí vamos a lo práctico: cuál te conviene a ti. Y si prefieres que lo montemos contigo, mira cómo trabajamos como [agencia de marketing para infoproductores](/agencia-marketing-infoproductores).
 
 ## Antes de elegir: tres preguntas
 

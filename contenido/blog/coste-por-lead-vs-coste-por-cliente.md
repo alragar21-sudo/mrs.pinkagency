@@ -7,13 +7,13 @@ mano: cliente
 imagen: /img/blog/coste-por-lead-vs-coste-por-cliente.webp
 imagen_alt: Despacho de noche con un monitor con gráficos de barras, calculadora con tique impreso y sombras de persiana
 resumen: El coste por lead es lo que pagas por cada contacto; el coste por cliente, lo que pagas por cada venta. El primero sirve para vigilar las campañas día a día. El segundo decide si tus anuncios te hacen ganar dinero, porque un lead barato que nunca compra sale caro. Para medirlo, guarda el origen de cada contacto y marca las ventas.
-actualizado: 2026-12-23
+actualizado: 2026-12-29
 ---
 Abres el panel de anuncios y ves que cada contacto te sale a 4 euros. Parece una maravilla. Un mes después miras la caja y no cuadra: has recibido muchos formularios, pero casi ninguno ha acabado en venta.
 
 Pasa muchísimo. La mayoría de los negocios miden sus anuncios por el **coste por lead**, que es el número que te enseñan todas las plataformas. Pero ese número no te dice si estás ganando dinero. El que te lo dice es el **coste por cliente**.
 
-En este artículo te contamos qué es cada uno, cómo calcularlos sin complicarte y por qué conviene mirar los dos a la vez.
+En este artículo te contamos qué es cada uno, cómo calcularlos sin complicarte (hay una [calculadora](#calcula-tu-coste-por-cliente)) y por qué conviene mirar los dos a la vez. Es el mismo número con el que medimos las [campañas de Meta Ads](/agencia-meta-ads) que llevamos.
 
 ## Qué es un lead y qué es un cliente
 
@@ -33,6 +33,12 @@ Las dos cuentas son sencillas.
 Un ejemplo inventado para verlo claro. Gastas 1.000 euros en un mes y consigues 100 contactos. Tu coste por lead es de 10 euros. De esos 100, acaban comprando 5. Tu coste por cliente es de 200 euros.
 
 El mismo dinero, dos números muy distintos. Y solo el segundo te dice si la campaña te compensa.
+
+## Calcula tu coste por cliente
+
+Pon tus números de un mes. El margen es lo que te deja un cliente después de pagar lo que te cuesta atenderle.
+
+{{calculadora}}
 
 ## Por qué un lead barato puede salirte caro
 

@@ -13,7 +13,7 @@ Pagas anuncios cada mes. Te llegan contactos. Alguno compra. Pero si alguien te 
 
 No te pasa solo a ti. Es lo más habitual que vemos cuando una marca nos cuenta qué le quita el sueño: **se gasta en publicidad y nadie sabe qué parte funciona.** El resultado es siempre el mismo. Se apaga lo que no había que apagar y se sigue pagando lo que no trae nada.
 
-La buena noticia: tiene arreglo, y no hace falta ser analista para entenderlo.
+La buena noticia: tiene arreglo, y no hace falta ser analista para entenderlo. Es lo primero que montamos cuando llevamos [campañas de Meta Ads](/agencia-meta-ads) o de [Google Ads](/agencia-google-ads).
 
 ## El número que importa no es el que te enseñan
 

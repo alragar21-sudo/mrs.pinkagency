@@ -10,7 +10,7 @@ resumen: Una campaña de Meta que vende en una tienda online tiene el objetivo d
 ---
 Tienes una tienda online. Pones dinero en Meta (Facebook e Instagram). Llegan visitas, algún «me gusta», algún comentario. Y a final de mes miras la cuenta del banco y no cuadra.
 
-No es mala suerte. Casi siempre hay campañas que venden y campañas que solo gastan, mezcladas en la misma cuenta. El problema es que desde fuera se parecen mucho. Aquí te contamos cómo distinguirlas y qué hacer con cada una.
+No es mala suerte. Casi siempre hay campañas que venden y campañas que solo gastan, mezcladas en la misma cuenta. El problema es que desde fuera se parecen mucho. Aquí te contamos cómo distinguirlas y qué hacer con cada una. Es lo que hacemos como [agencia de marketing para ecommerce](/agencia-marketing-ecommerce).
 
 ## Lo que tiene una campaña que vende
 

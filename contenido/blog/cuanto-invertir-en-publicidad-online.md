@@ -11,7 +11,7 @@ actualizado: 2026-12-23
 ---
 «¿Cuánto tengo que gastar en anuncios?» Es la pregunta que más se repite en El Desayuno. Y casi siempre llega con miedo: miedo a tirar el dinero o a quedarse corta y que no funcione nada.
 
-La respuesta honesta es que no hay una cifra mágica. Pero sí hay una forma de calcularla que no depende de lo que haga tu competencia ni de lo que te diga un vendedor. Depende de **lo que vale un cliente para ti**. Vamos a verlo paso a paso.
+La respuesta honesta es que no hay una cifra mágica. Pero sí hay una forma de calcularla que no depende de lo que haga tu competencia ni de lo que te diga un vendedor. Depende de **lo que vale un cliente para ti**. Vamos a verlo paso a paso, tanto si piensas en [Meta Ads](/agencia-meta-ads) como en [Google Ads](/agencia-google-ads).
 
 ## Empieza por el final: cuánto puedes pagar por un cliente
 

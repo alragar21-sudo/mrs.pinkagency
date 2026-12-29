@@ -13,7 +13,7 @@ Puedes tener la mejor segmentación, el mejor presupuesto y la mejor página. Si
 
 La creatividad es lo que la gente ve: la imagen, el vídeo, el texto que lo acompaña. Y hoy pesa más que nunca, porque las plataformas eligen a quién enseñar tu anuncio en buena parte según cómo reacciona la gente a él. Un buen anuncio encuentra solo a su público. Uno flojo se queda en nada, por mucho dinero que le pongas.
 
-Esto es lo que hemos ido aprendiendo al hacer y probar creatividades para negocios muy distintos. No son reglas mágicas. Son patrones que se repiten.
+Esto es lo que hemos ido aprendiendo al hacer y probar creatividades para negocios muy distintos en [Meta Ads](/agencia-meta-ads). No son reglas mágicas. Son patrones que se repiten.
 
 ## Los primeros segundos lo deciden todo
 

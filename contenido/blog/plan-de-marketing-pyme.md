@@ -13,7 +13,7 @@ Muchas pymes tienen un plan de marketing. Pocas lo usan. Suele ser un documento 
 
 Y luego está la otra mitad, la que no tiene plan. Va mes a mes: un poco de redes, unos anuncios cuando baja la agenda, una promoción cuando sobra stock. Funciona a ratos y nadie sabe muy bien por qué.
 
-**Un buen plan de marketing para una pyme cabe en pocas páginas y se consulta cada mes.** Si no lo abres, no es un plan. Es decoración.
+**Un buen plan de marketing para una pyme cabe en pocas páginas y se consulta cada mes.** Así hacemos el nuestro, [El Plan](/estrategia-marketing-digital). Si no lo abres, no es un plan. Es decoración.
 
 ## Para qué sirve de verdad un plan
 

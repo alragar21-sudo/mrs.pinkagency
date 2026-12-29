@@ -39,6 +39,8 @@ document.querySelectorAll('[data-form]').forEach(function (form) {
       body: JSON.stringify(payload),
     }).then(function (r) {
       if (!r.ok) throw new Error('bad');
+      // Evento para Google Tag Manager (sin datos personales)
+      (window.dataLayer = window.dataLayer || []).push({ event: 'formulario_enviado', formulario: payload.origen });
       var wrap = form.closest('[data-form-wrap]');
       var ok = wrap && wrap.parentElement.querySelector('[data-form-ok]');
       if (wrap) wrap.hidden = true;
@@ -197,6 +199,8 @@ document.querySelectorAll('.nav-toggle').forEach(function (toggle) {
   btn.addEventListener('click', function () { wa.classList.add('tocado'); pon(!wa.classList.contains('abierto')); });
   wa.querySelector('.wa-cerrar').addEventListener('click', function () { pon(false); btn.focus(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && wa.classList.contains('abierto')) pon(false); });
+
+  ir.addEventListener('click', function () { (window.dataLayer = window.dataLayer || []).push({ event: 'clic_whatsapp' }); });
 
   // Se abre solo una vez por visita, a los 12 segundos.
   var visto = false;

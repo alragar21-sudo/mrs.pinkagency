@@ -12,7 +12,7 @@ Cuando las ventas no llegan, lo primero que pide el cuerpo es meter más dinero 
 
 A veces funciona. Muchas veces no. Porque si hay un agujero en el camino, más dinero solo hace el agujero más grande.
 
-Por eso, antes de gastar un euro más, toca mirar. Eso es una auditoría de marketing: revisar con calma qué está pasando, dónde se pierde la gente y qué merece la pena arreglar primero.
+Por eso, antes de gastar un euro más, toca mirar. Eso es una auditoría de marketing, el primer paso de cualquier [estrategia de marketing](/estrategia-marketing-digital): revisar con calma qué está pasando, dónde se pierde la gente y qué merece la pena arreglar primero.
 
 ## Qué es (y qué no es) una auditoría de marketing
 

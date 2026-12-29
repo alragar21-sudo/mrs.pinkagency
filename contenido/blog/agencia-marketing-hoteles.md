@@ -11,7 +11,7 @@ actualizado: 2026-12-23
 ---
 Si tienes un hotel, unos apartamentos o una casa rural, conoces la sensación: las plataformas te llenan habitaciones, pero cada reserva llega con una comisión que se lleva un buen trozo del margen. Y el huésped, al final, es más de la plataforma que tuyo.
 
-Por eso muchos alojamientos acaban buscando una **agencia de marketing para hoteles** con un objetivo claro: más reservas directas. El problema es que hay agencias que saben de anuncios, pero no de hoteles. Esta guía te ayuda a distinguirlas.
+Por eso muchos alojamientos acaban buscando una [agencia de marketing para hoteles](/agencia-marketing-hoteles) con un objetivo claro: más reservas directas. El problema es que hay agencias que saben de anuncios, pero no de hoteles. Esta guía te ayuda a distinguirlas.
 
 ## Lo que hace distinto el marketing de un hotel
 

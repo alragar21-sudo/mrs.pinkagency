@@ -11,7 +11,7 @@ actualizado: 2026-12-23
 ---
 Si tienes una tienda online, seguro que te ha pasado. Contratas a alguien para «el marketing», a fin de mes te enseña un informe con muchas visitas, muchos clics y muchas impresiones. Y tú miras la cuenta del banco y no ves la diferencia.
 
-Las visitas no pagan facturas. Las ventas sí, y solo si dejan margen. Por eso, cuando buscas una **agencia de marketing para ecommerce**, lo primero es saber qué tienes que pedirle. Esta guía te ayuda a hacerlo.
+Las visitas no pagan facturas. Las ventas sí, y solo si dejan margen. Por eso, cuando buscas una [agencia de marketing para ecommerce](/agencia-marketing-ecommerce), lo primero es saber qué tienes que pedirle. Esta guía te ayuda a hacerlo.
 
 ## Lo que hace distinto el marketing de una tienda online
 

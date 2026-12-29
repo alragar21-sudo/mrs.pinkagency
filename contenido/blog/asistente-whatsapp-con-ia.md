@@ -13,7 +13,7 @@ Son las once de la noche. Te escribe alguien por WhatsApp preguntando precios. L
 
 Si te suena, no es mala suerte. Es que hoy la gente espera respuesta **ya**. Y cuando no llega, sigue buscando.
 
-Un asistente de WhatsApp con IA existe para que esa conversación no se pierda. Te contamos qué es, qué hace bien, qué no deberías pedirle y cómo saber si a tu negocio le compensa.
+Un [asistente de WhatsApp con IA](/chatbot-whatsapp-ia) existe para que esa conversación no se pierda. Te contamos qué es, qué hace bien, qué no deberías pedirle y cómo saber si a tu negocio le compensa.
 
 ## Qué es, sin jerga
 

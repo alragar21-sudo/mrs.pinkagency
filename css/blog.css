@@ -35,3 +35,15 @@
 .blog-indice a:hover{text-decoration:underline}
 .blog-texto h2{scroll-margin-top:96px}
 @media (max-width:700px){.blog-resumen,.blog-indice{padding:22px 22px}}
+/* Calculadora de coste por cliente */
+.calc{margin:0 0 32px;padding:32px;border-radius:24px;background:var(--granate);color:var(--fondo)}
+.calc-campos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.calc label{display:flex;flex-direction:column;gap:8px;font-size:15px;line-height:1.4;font-weight:600}
+.calc input{width:100%;min-height:48px;box-sizing:border-box;padding:0 16px;border-radius:14px;border:0;background:var(--fondo);color:var(--cacao);font:inherit;font-size:17px;font-weight:500}
+.calc input:focus-visible{outline:2px solid var(--acento);outline-offset:3px}
+.calc-res{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px;padding-top:24px;border-top:1px solid var(--linea-clara)}
+.calc-res p{margin:0;display:flex;flex-direction:column;gap:4px;font-size:15px;line-height:1.4}
+.calc-res strong{font-size:28px;line-height:1.2;color:var(--acento)}
+.calc-res .calc-frase{grid-column:1/-1;font-size:18px}
+.calc-nota{margin:18px 0 0;font-size:14px;line-height:1.5;opacity:.8}
+@media (max-width:700px){.calc{padding:24px 22px}.calc-res{grid-template-columns:1fr;gap:14px}}
