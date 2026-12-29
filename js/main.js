@@ -200,7 +200,8 @@ document.querySelectorAll('.nav-toggle').forEach(function (toggle) {
   wa.querySelector('.wa-cerrar').addEventListener('click', function () { pon(false); btn.focus(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && wa.classList.contains('abierto')) pon(false); });
 
-  ir.addEventListener('click', function () { (window.dataLayer = window.dataLayer || []).push({ event: 'clic_whatsapp' }); });
+  // Cualquier enlace a WhatsApp de la página (el del popup y los que van en el texto).
+  document.addEventListener('click', function (e) { if (e.target.closest('a[href^="https://wa.me/"]')) (window.dataLayer = window.dataLayer || []).push({ event: 'clic_whatsapp' }); });
 
   // Se abre solo una vez por visita, a los 12 segundos.
   var visto = false;
