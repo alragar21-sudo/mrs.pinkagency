@@ -105,7 +105,7 @@ Desde el 23 dic 2026 las portadas son fotogramas de cine de crímenes de los 90 
 | cine-anuncios-3.jpg | horizontal 16:9 | Mesa de motel con anuncios y fotos esparcidos, persiana roja | anuncios, creatividades, campañas, ideas | libre |
 | cine-anuncios-4.jpg | horizontal 16:9 | Anuncios y lupa en un despacho, luz ámbar y neón rojo al fondo | anuncios, revisar, detalles, investigar | libre |
 | cine-bar-2.jpg | horizontal 16:9 | Portátil antiguo con una gráfica que sube, whisky, móvil y libreta en la barra de un bar | crecimiento, ventas, Google Ads, resultados, noche | libre |
-| cine-bar-4.jpg | horizontal 16:9 | Portátil con gráfica, libreta con apuntes y whisky en un bar de hotel | crecimiento, analítica, seguimiento, ventas | libre |
+| cine-bar-4.jpg | horizontal 16:9 | Portátil con gráfica, libreta con apuntes y whisky en un bar de hotel | crecimiento, analítica, seguimiento, ventas | usada: recordatorios-automaticos-de-citas |
 | cine-maletero-2.jpg | horizontal 16:9 | Maletero abierto en una gasolinera con un maletín lleno de informes y folletos | botín, resultados, material, cierre de ventas, propuesta | libre |
 | cine-embudo-2.jpg | horizontal 16:9 | Almacén oscuro con un tablón de corcho con un embudo dibujado y notas, mesa plegable | embudo, funnel, plan, estrategia, proceso | libre |
 | cine-embudo-3.jpg | horizontal 16:9 | Igual, encuadre lateral con silla y bombilla | embudo, funnel, plan, estrategia, captación | libre |
