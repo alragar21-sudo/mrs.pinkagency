@@ -110,4 +110,4 @@ Desde el 23 dic 2026 las portadas son fotogramas de cine de crímenes de los 90 
 | cine-embudo-2.jpg | horizontal 16:9 | Almacén oscuro con un tablón de corcho con un embudo dibujado y notas, mesa plegable | embudo, funnel, plan, estrategia, proceso | libre |
 | cine-embudo-3.jpg | horizontal 16:9 | Igual, encuadre lateral con silla y bombilla | embudo, funnel, plan, estrategia, captación | libre |
 | cine-storyboard-3.jpg | horizontal 16:9 | Cámara de 8 mm, dos tazas y un storyboard en la mesa de un diner con lluvia | vídeo, contenido, reels, guion, creatividad | libre |
-| cine-storyboard-4.jpg | horizontal 16:9 | Igual, más abierto: ventana con lluvia y neones, banco rojo | vídeo, contenido, redes, guion, idea | libre |
+| cine-storyboard-4.jpg | horizontal 16:9 | Igual, más abierto: ventana con lluvia y neones, banco rojo | vídeo, contenido, redes, guion, idea | usada: whatsapp-ia-para-hoteles |

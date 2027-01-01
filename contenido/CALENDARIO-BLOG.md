@@ -31,7 +31,7 @@ La tarea programada coge el **primer tema sin marcar**, escribe el artículo y l
 - [x] Auditoría de marketing: qué revisar antes de gastar un euro más · 2026-12-25
 - [x] Publicidad en Meta para ecommerce: campañas que venden y campañas que solo gastan *[Sector: Ecommerce]* · 2026-12-28
 - [x] Recordatorios automáticos de citas: menos ausencias, más ventas · 2026-12-30
-- [ ] Asistente de WhatsApp con IA para hoteles y alojamientos: reservas y dudas a cualquier hora *[Sector: Hoteles]*
+- [x] Asistente de WhatsApp con IA para hoteles y alojamientos: reservas y dudas a cualquier hora *[Sector: Hoteles]* · 2027-01-01
 - [ ] SEO para negocios de servicios: lo básico que sí mueve la aguja
 - [ ] Agencia de marketing para restaurantes: cómo llenar entre semana *[Sector: Restauración]*
 - [ ] Cómo montar un cuadro de mando que entiendas en dos minutos
